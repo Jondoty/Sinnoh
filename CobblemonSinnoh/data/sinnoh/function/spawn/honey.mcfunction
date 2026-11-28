@@ -1,0 +1,1 @@
+give @s cobblemon:roasted_leek[custom_name='[{"text":"Honey","italic":false,"color":"#f5c211"}]',lore=['[{"text":"A sweet honey with a lush aroma that attracts","italic":false}]','[{"text":"wild Pokémon when it is used on special trees. ","italic":false}]']]

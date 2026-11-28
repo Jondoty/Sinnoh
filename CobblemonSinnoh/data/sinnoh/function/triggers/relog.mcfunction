@@ -39,7 +39,7 @@ advancement revoke @s only sinnoh:click/strengthrock
 advancement revoke @s only sinnoh:click/box1
 advancement revoke @s only sinnoh:click/box2
 advancement revoke @s only sinnoh:click/box3
-
+advancement revoke @s only sinnoh:click/honeytree
 
 
 
