@@ -37,6 +37,18 @@ execute as @s[x=391,y=102,z=-2085,distance=..20] at @e[x=391,y=102,z=-2085,dista
 execute as @s[x=391,y=102,z=-2085,distance=..20] as @e[x=391,y=102,z=-2085,distance=..10,type=minecraft:armor_stand,tag=CutTree] run data merge entity @s {ArmorItems:[{},{},{},{id:"air",Count:1}]}
 execute as @s[x=391,y=102,z=-2085,distance=..20] run kill @e[x=391,y=102,z=-2085,distance=..10,tag=CutTree,type=interaction]
 
+#Route 206 (EW)
+execute as @s[x=423,y=85,z=-1133,distance=..20] run fill 428 85 -1133 418 87 -1133 air
+execute as @s[x=423,y=85,z=-1133,distance=..20] at @e[x=423,y=85,z=-1133,distance=..10,type=minecraft:armor_stand,tag=CutTree] run particle minecraft:explosion ~ ~ ~ 1 1 1 1 10 normal
+execute as @s[x=423,y=85,z=-1133,distance=..20] as @e[x=423,y=85,z=-1133,distance=..10,type=minecraft:armor_stand,tag=CutTree] run data merge entity @s {ArmorItems:[{},{},{},{id:"air",Count:1}]}
+execute as @s[x=423,y=85,z=-1133,distance=..20] run kill @e[x=423,y=85,z=-1133,distance=..10,tag=CutTree,type=interaction]
+
+#Route 206 (NS)
+execute as @s[x=427,y=79,z=-1223,distance=..20] run fill 427 79 -1222 427 81 -1224 air
+execute as @s[x=427,y=79,z=-1223,distance=..20] at @e[x=427,y=79,z=-1223,distance=..10,type=minecraft:armor_stand,tag=CutTree] run particle minecraft:explosion ~ ~ ~ 1 1 1 1 10 normal
+execute as @s[x=427,y=79,z=-1223,distance=..20] as @e[x=427,y=79,z=-1223,distance=..10,type=minecraft:armor_stand,tag=CutTree] run data merge entity @s {ArmorItems:[{},{},{},{id:"air",Count:1}]}
+execute as @s[x=427,y=79,z=-1223,distance=..20] run kill @e[x=427,y=79,z=-1223,distance=..10,tag=CutTree,type=interaction]
+
 #Route 209 (EW)
 execute as @s[x=1811,y=72,z=-1123,distance=..20] run fill 1812 74 -1123 1810 72 -1123 air
 execute as @s[x=1811,y=72,z=-1123,distance=..20] at @e[x=1811,y=72,z=-1123,distance=..6,type=minecraft:armor_stand,tag=CutTree] run particle minecraft:explosion ~ ~ ~ 1 1 1 1 10 normal

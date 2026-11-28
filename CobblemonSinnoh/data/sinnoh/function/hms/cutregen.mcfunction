@@ -25,10 +25,20 @@ execute as @a[x=-83,y=93,z=-2226,distance=30..150] run fill -85 96 -2226 -82 93 
 execute as @a[x=-83,y=93,z=-2226,distance=30..150] as @e[x=-83,y=93,z=-2226,distance=..6,type=minecraft:armor_stand,tag=CutTree] run data merge entity @s {ArmorItems:[{},{},{},{id:"nether_gold_ore",Count:1}]}
 execute as @a[x=-83,y=93,z=-2226,distance=30..150] as @e[x=-83,y=93,z=-2226,distance=..6,type=minecraft:armor_stand,tag=CutTree] at @s unless entity @e[type=interaction,distance=..1] run summon minecraft:interaction ~ ~ ~ {width:1.5,height:2.75,response:1,Tags:[CutTree]}
 
-#Eterna Forest (EW)
+#Eterna City (EW)
 execute as @a[x=391,y=102,z=-2085,distance=30..150] run fill 384 102 -2085 398 103 -2085 barrier
 execute as @a[x=391,y=102,z=-2085,distance=30..150] as @e[x=391,y=102,z=-2085,distance=..10,type=minecraft:armor_stand,tag=CutTree] run data merge entity @s {ArmorItems:[{},{},{},{id:"nether_gold_ore",Count:1}]}
 execute as @a[x=391,y=102,z=-2085,distance=30..150] as @e[x=391,y=102,z=-2085,distance=..10,type=minecraft:armor_stand,tag=CutTree] at @s unless entity @e[type=interaction,distance=..1] run summon minecraft:interaction ~ ~ ~ {width:1.5,height:2.75,response:1,Tags:[CutTree]}
+
+#Route 206 (EW)
+execute as @a[x=423,y=85,z=-1133,distance=30..150] run fill 428 85 -1133 418 87 -1133 barrier
+execute as @a[x=423,y=85,z=-1133,distance=30..150] as @e[x=423,y=85,z=-1133,distance=..10,type=minecraft:armor_stand,tag=CutTree] run data merge entity @s {ArmorItems:[{},{},{},{id:"nether_gold_ore",Count:1}]}
+execute as @a[x=423,y=85,z=-1133,distance=30..150] as @e[x=423,y=85,z=-1133,distance=..10,type=minecraft:armor_stand,tag=CutTree] at @s unless entity @e[type=interaction,distance=..1] run summon minecraft:interaction ~ ~ ~ {width:1.5,height:2.75,response:1,Tags:[CutTree]}
+
+#Route 206 (NS)
+execute as @a[x=427,y=79,z=-1223,distance=30..150] run fill 427 79 -1222 427 81 -1224 barrier
+execute as @a[x=427,y=79,z=-1223,distance=30..150] as @e[x=427,y=79,z=-1223,distance=..10,type=minecraft:armor_stand,tag=CutTree] run data merge entity @s {ArmorItems:[{},{},{},{id:"nether_gold_ore",Count:1}]}
+execute as @a[x=427,y=79,z=-1223,distance=30..150] as @e[x=427,y=79,z=-1223,distance=..10,type=minecraft:armor_stand,tag=CutTree] at @s unless entity @e[type=interaction,distance=..1] run summon minecraft:interaction ~ ~ ~ {width:1.5,height:2.75,response:1,Tags:[CutTree]}
 
 #Route 209 (EW)
 execute as @a[x=1811,y=72,z=-1123,distance=30..150] run fill 1812 74 -1123 1810 72 -1123 barrier
