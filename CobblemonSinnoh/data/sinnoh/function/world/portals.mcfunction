@@ -2209,19 +2209,61 @@ execute as @s[x=894,y=36,z=-2700,dz=6,dy=3] run tp @s 1041 108 -2843
 
 
 
+#------------
+#Iron Island
+
+#Small NPC House
+execute as @s[x=-591,y=73,z=-2979,dx=3,dy=3] run playsound door ambient @s ~ ~ ~ 1 1 1
+execute as @s[x=-591,y=73,z=-2979,dx=3,dy=3] run tp @s -590 91 -2978
+
+execute as @s[x=-591,y=91,z=-2979,dx=3,dy=3] run playsound door ambient @s ~ ~ ~ 1 1 1
+execute as @s[x=-591,y=91,z=-2979,dx=3,dy=3] run tp @s -589 73 -2980
+
+
+#Main Entrance
+execute as @s[x=-643,y=3,z=-3270,dx=8,dy=3] run playsound door ambient @s ~ ~ ~ 1 1 1
+execute as @s[x=-643,y=3,z=-3270,dx=8,dy=3] run tp @s -559 118 -3046
+
+execute as @s[x=-563,y=118,z=-3047,dx=8,dy=3] run playsound door ambient @s ~ ~ ~ 1 1 1
+execute as @s[x=-563,y=118,z=-3047,dx=8,dy=3] run tp @s -640 3 -3271
+
+
+#Lower Exit
+execute as @s[x=-424,y=40,z=-2929,dz=8,dy=3] run playsound door ambient @s ~ ~ ~ 1 1 1
+execute as @s[x=-424,y=40,z=-2929,dz=8,dy=3] run tp @s -623 67 -3035
+
+execute as @s[x=-622,y=67,z=-3039,dz=8,dy=3] run playsound door ambient @s ~ ~ ~ 1 1 1
+execute as @s[x=-622,y=67,z=-3039,dz=8,dy=3] run tp @s -423 40 -2925
 
 
 
+#B1F 2 Lift
+execute as @s[x=-362,y=3,z=-3199,dx=3,dy=3] run playsound door ambient @s ~ ~ ~ 1 1 1
+execute as @s[x=-362,y=3,z=-3199,dx=3,dy=3] run tp @s -360 45 -3213 180 ~
 
+execute as @s[x=-362,y=45,z=-3212,dx=3,dy=3] run playsound door ambient @s ~ ~ ~ 1 1 1
+execute as @s[x=-362,y=45,z=-3212,dx=3,dy=3] run tp @s -361 3 -3198 0 ~
 
+#B2F 2 Lift
+execute as @s[x=-583,y=4,z=-2949,dx=1,dy=3] run playsound door ambient @s ~ ~ ~ 1 1 1
+execute as @s[x=-583,y=4,z=-2949,dx=1,dy=3] run tp @s -582 45 -2951
 
+execute as @s[x=-583,y=45,z=-2950,dx=1,dy=3] run playsound door ambient @s ~ ~ ~ 1 1 1
+execute as @s[x=-583,y=45,z=-2950,dx=1,dy=3] run tp @s -583 4 -2948
 
+#B2F 2 to B3F 1 
+execute as @s[x=-336,y=3,z=-2877,dz=7,dy=3] run playsound door ambient @s ~ ~ ~ 1 1 1
+execute as @s[x=-336,y=3,z=-2877,dz=7,dy=3] run tp @s -618 3 -2926
 
+execute as @s[x=-619,y=3,z=-2930,dz=7,dy=3] run playsound door ambient @s ~ ~ ~ 1 1 1
+execute as @s[x=-619,y=3,z=-2930,dz=7,dy=3] run tp @s -337 3 -2874
 
+#B3F 1 Lift
+execute as @s[x=-376,y=45,z=-2897,dx=3,dy=3] run playsound door ambient @s ~ ~ ~ 1 1 1
+execute as @s[x=-376,y=45,z=-2897,dx=3,dy=3] run tp @s -375 3 -2895
 
-
-
-
+execute as @s[x=-375,y=3,z=-2896,dx=1,dy=3] run playsound door ambient @s ~ ~ ~ 1 1 1
+execute as @s[x=-375,y=3,z=-2896,dx=1,dy=3] run tp @s -374 45 -2898
 
 
 

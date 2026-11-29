@@ -297,6 +297,48 @@ execute as @s[x=3193,y=47,z=-2787,dx=5,dy=3,dz=3] at @s if block 3193 50 -2785 m
 #------------
 #Victory Road, TBD
 
+#1F East North stairs
+execute as @s[x=3721,y=6,z=-1664,dx=16,dy=12,dz=9] run playsound door ambient @s ~ ~ ~ 1 1 1
+execute as @s[x=3721,y=6,z=-1664,dx=16,dy=12,dz=9] run tp @s 3407 19 -1741
+
+execute as @s[x=3395,y=20,z=-1747,dx=10,dy=10,dz=11] run playsound door ambient @s ~ ~ ~ 1 1 1
+execute as @s[x=3395,y=20,z=-1747,dx=10,dy=10,dz=11] run tp @s 3718 19 -1660
+
+#1F East Middle stairs
+execute as @s[x=3722,y=6,z=-1618,dx=16,dy=12,dz=9] run playsound door ambient @s ~ ~ ~ 1 1 1
+execute as @s[x=3722,y=6,z=-1618,dx=16,dy=12,dz=9] run tp @s 3408 19 -1695
+
+execute as @s[x=3394,y=20,z=-1700,dx=11,dy=10,dz=11] run playsound door ambient @s ~ ~ ~ 1 1 1
+execute as @s[x=3394,y=20,z=-1700,dx=11,dy=10,dz=11] run tp @s 3718 19 -1612
+
+#1F East South stairs
+execute as @s[x=3733,y=6,z=-1578,dx=16,dy=12,dz=12] run playsound door ambient @s ~ ~ ~ 1 1 1
+execute as @s[x=3733,y=6,z=-1578,dx=16,dy=12,dz=12] run tp @s 3420 19 -1653 
+
+execute as @s[x=3406,y=20,z=-1657,dx=12,dy=10,dz=7] run playsound door ambient @s ~ ~ ~ 1 1 1
+execute as @s[x=3406,y=20,z=-1657,dx=12,dy=10,dz=7] run tp @s 3730 19 -1573
+
+
+#1F West North stairs
+execute as @s[x=3186,y=19,z=-1625,dx=14,dy=10,dz=11] run playsound door ambient @s ~ ~ ~ 1 1 1
+execute as @s[x=3186,y=19,z=-1625,dx=14,dy=10,dz=11] run tp @s 3555 3 -1745
+
+execute as @s[x=3558,y=-10,z=-1750,dx=14,dy=10,dz=11] run playsound door ambient @s ~ ~ ~ 1 1 1
+execute as @s[x=3558,y=-10,z=-1750,dx=14,dy=10,dz=11] run tp @s 3200 19 -1620
+
+#1F West Middle stairs
+execute as @s[x=3192,y=19,z=-1566,dx=11,dy=10,dz=10] run playsound door ambient @s ~ ~ ~ 1 1 1
+execute as @s[x=3192,y=19,z=-1566,dx=11,dy=10,dz=10] run tp @s 3559 3 -1679
+
+execute as @s[x=3562,y=-7,z=-1684,dx=10,dy=10,dz=10] run playsound door ambient @s ~ ~ ~ 1 1 1
+execute as @s[x=3562,y=-7,z=-1684,dx=10,dy=10,dz=10] run tp @s 3206 19 -1561
+
+#1F West South stairs
+execute as @s[x=3202,y=19,z=-1541,dx=11,dy=12,dz=10] run playsound door ambient @s ~ ~ ~ 1 1 1
+execute as @s[x=3202,y=19,z=-1541,dx=11,dy=12,dz=10] run tp @s 3567 3 -1652
+
+execute as @s[x=3570,y=-8,z=-1656,dx=12,dy=10,dz=9] run playsound door ambient @s ~ ~ ~ 1 1 1
+execute as @s[x=3570,y=-8,z=-1656,dx=12,dy=10,dz=9] run tp @s 3215 19 -1536
 
 
 
@@ -351,6 +393,43 @@ execute as @s[x=931,y=21,z=-2657,dx=12,dy=15,dz=14] run tp @s 874 46 -2573
 
 execute as @s[x=876,y=47,z=-2579,dx=12,dy=9,dz=12] run playsound door ambient @s ~ ~ ~ 1 1 1
 execute as @s[x=876,y=47,z=-2579,dx=12,dy=9,dz=12] run tp @s 947 36 -2651
+
+
+
+
+#------------
+#Iron Island
+
+#1F to B1F Left
+execute as @s[x=-478,y=6,z=-3313,dx=12,dy=15,dz=12] run playsound door ambient @s ~ ~ ~ 1 1 1
+execute as @s[x=-478,y=6,z=-3313,dx=12,dy=15,dz=12] run tp @s -652 3 -3309
+
+execute as @s[x=-673,y=-14,z=-3317,dx=14,dy=15,dz=15] run playsound door ambient @s ~ ~ ~ 1 1 1
+execute as @s[x=-673,y=-14,z=-3317,dx=14,dy=15,dz=15] run tp @s -481 3 -3307
+
+
+#1F to B1F Right
+execute as @s[x=-425,y=43,z=-3318,dx=12,dy=15,dz=12] run playsound door ambient @s ~ ~ ~ 1 1 1
+execute as @s[x=-425,y=43,z=-3318,dx=12,dy=15,dz=12] run tp @s -628 3 -3308
+
+execute as @s[x=-624,y=-14,z=-3317,dx=14,dy=15,dz=17] run playsound door ambient @s ~ ~ ~ 1 1 1
+execute as @s[x=-624,y=-14,z=-3317,dx=14,dy=15,dz=17] run tp @s -410 40 -3310
+
+
+#B1F 2 to B2F 1 Left
+execute as @s[x=-478,y=42,z=-3167,dx=12,dy=15,dz=15] run playsound door ambient @s ~ ~ ~ 1 1 1
+execute as @s[x=-478,y=42,z=-3167,dx=12,dy=15,dz=15] run tp @s -388 3 -3190
+
+execute as @s[x=-409,y=-13,z=-3198,dx=17,dy=15,dz=15] run playsound door ambient @s ~ ~ ~ 1 1 1
+execute as @s[x=-409,y=-13,z=-3198,dx=17,dy=15,dz=15] run tp @s -480 40 -3162
+
+
+#B1F 2 to B2F 1 Right
+execute as @s[x=-426,y=0,z=-3108,dx=12,dy=15,dz=15] run playsound door ambient @s ~ ~ ~ 1 1 1
+execute as @s[x=-426,y=0,z=-3108,dx=12,dy=15,dz=15] run tp @s -332 3 -3190
+
+execute as @s[x=-329,y=-6,z=-3198,dx=16,dy=15,dz=14] run playsound door ambient @s ~ ~ ~ 1 1 1
+execute as @s[x=-329,y=-6,z=-3198,dx=16,dy=15,dz=14] run tp @s -413 -2 -3100
 
 
 
