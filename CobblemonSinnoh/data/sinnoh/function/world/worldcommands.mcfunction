@@ -62,6 +62,10 @@ execute as @a[tag=!RadioOff,scores={MusicCooldown=0}] run function sinnoh:world/
 #Clickable Blocks, Items & HMs
 
 #Fly
+execute as @a[scores={click=1..},nbt={SelectedItem:{components:{"minecraft:custom_name":'{"extra":[{"color":"aqua","italic":false,"text":"HM02: Fly"}],"text":""}'}}}] run function sinnoh:hms/flyhm
+
+#Fly map
+execute as @a[x=-871,y=268,z=-2343,distance=..40] run function sinnoh:hms/flymap
 
 
 #Flash
