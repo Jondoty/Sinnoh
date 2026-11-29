@@ -77,6 +77,9 @@ execute as @a[scores={click=1..},nbt={SelectedItem:{components:{"minecraft:custo
 execute as @a[scores={click=1..},nbt={SelectedItem:{components:{"minecraft:custom_model_data":3}}}] run scoreboard players set @s click 0
 
 
+#Escape Rope used function
+execute as @a[scores={EscapeRopeUse=1..}] run function sinnoh:triggers/escaperope
+advancement revoke @a only sinnoh:click/ender_eye
 
 
 #----------------------------------------------------------------

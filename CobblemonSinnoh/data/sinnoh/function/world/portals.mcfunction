@@ -314,16 +314,20 @@ execute as @s[x=-1119,y=70,z=-800,dx=3,dy=3] run tp @s -1118 48 -801
 
 
 #South Entrance
+execute as @s[x=-372,y=35,z=-1057,dx=7,dy=3] run scoreboard players set @s EscapeRope 0
 execute as @s[x=-372,y=35,z=-1057,dx=7,dy=3] run playsound door ambient @s ~ ~ ~ 1 1 1
 execute as @s[x=-372,y=35,z=-1057,dx=7,dy=3] run tp @s -369 68 -1056
 
+execute as @s[x=-373,y=68,z=-1057,dx=8,dy=3] run scoreboard players set @s EscapeRope 10
 execute as @s[x=-373,y=68,z=-1057,dx=8,dy=3] run playsound door ambient @s ~ ~ ~ 1 1 1
 execute as @s[x=-373,y=68,z=-1057,dx=8,dy=3] run tp @s -368 35 -1058
 
 #North Entrance
+execute as @s[x=-323,y=45,z=-1091,dx=6,dy=3] run scoreboard players set @s EscapeRope 0
 execute as @s[x=-323,y=45,z=-1091,dx=6,dy=3] run playsound door ambient @s ~ ~ ~ 1 1 1
 execute as @s[x=-323,y=45,z=-1091,dx=6,dy=3] run tp @s -320 79 -1095
 
+execute as @s[x=-323,y=79,z=-1096,dx=8,dy=3] run scoreboard players set @s EscapeRope 11
 execute as @s[x=-323,y=79,z=-1096,dx=8,dy=3] run playsound door ambient @s ~ ~ ~ 1 1 1
 execute as @s[x=-323,y=79,z=-1096,dx=8,dy=3] run tp @s -320 45 -1092
 
@@ -414,17 +418,21 @@ execute as @s[x=-390,y=91,z=-1713,dx=18,dy=3] run tp @s -382 68 -1714
 #Eterna Forest
 
 #South Entrance
+execute as @s[x=-320,y=93,z=-1962,dx=10,dy=3] run scoreboard players set @s EscapeRope 0
 execute as @s[x=-320,y=93,z=-1962,dx=10,dy=3] run playsound door ambient @s ~ ~ ~ 1 1 1
 execute as @s[x=-320,y=93,z=-1962,dx=10,dy=3] run tp @s -169 102 -1755
 
+execute as @s[x=-174,y=102,z=-1756,dx=10,dy=3] run scoreboard players set @s EscapeRope 1
 execute as @s[x=-174,y=102,z=-1756,dx=10,dy=3] run playsound door ambient @s ~ ~ ~ 1 1 1
 execute as @s[x=-174,y=102,z=-1756,dx=10,dy=3] run tp @s -315 93 -1963
 
 
 #Eastern Entrance
+execute as @s[x=-31,y=93,z=-2215,dz=10,dy=3] run scoreboard players set @s EscapeRope 0
 execute as @s[x=-31,y=93,z=-2215,dz=10,dy=3] run playsound door ambient @s ~ ~ ~ 1 1 1
 execute as @s[x=-31,y=93,z=-2215,dz=10,dy=3] run tp @s 110 102 -2073
 
+execute as @s[x=109,y=102,z=-2078,dz=9,dy=3] run scoreboard players set @s EscapeRope 2
 execute as @s[x=109,y=102,z=-2078,dz=9,dy=3] run playsound door ambient @s ~ ~ ~ 1 1 1
 execute as @s[x=109,y=102,z=-2078,dz=9,dy=3] run tp @s -32 93 -2210
 
@@ -614,17 +622,21 @@ execute as @s[x=425,y=66,z=-1772,dx=3,dy=3] run tp @s 428 66 -1749
 #Wayward Cave
 
 #Eastern Entrance
+execute as @s[x=223,y=46,z=-1547,dx=5,dy=3] run scoreboard players set @s EscapeRope 0
 execute as @s[x=223,y=46,z=-1547,dx=5,dy=3] run playsound door ambient @s ~ ~ ~ 1 1 1
 execute as @s[x=223,y=46,z=-1547,dx=5,dy=3] run tp @s 419 68 -1608
 
+execute as @s[x=415,y=68,z=-1609,dx=8,dy=3] run scoreboard players set @s EscapeRope 15
 execute as @s[x=415,y=68,z=-1609,dx=8,dy=3] run playsound door ambient @s ~ ~ ~ 1 1 1
 execute as @s[x=415,y=68,z=-1609,dx=8,dy=3] run tp @s 226 46 -1548
 
 
 #Western Entrance
+execute as @s[x=292,y=46,z=-1538,dx=5,dy=3] run scoreboard players set @s EscapeRope 0
 execute as @s[x=292,y=46,z=-1538,dx=5,dy=3] run playsound door ambient @s ~ ~ ~ 1 1 1
 execute as @s[x=292,y=46,z=-1538,dx=5,dy=3] run tp @s 357 68 -1584
 
+execute as @s[x=353,y=68,z=-1585,dx=8,dy=3] run scoreboard players set @s EscapeRope 16
 execute as @s[x=353,y=68,z=-1585,dx=8,dy=3] run playsound door ambient @s ~ ~ ~ 1 1 1
 execute as @s[x=353,y=68,z=-1585,dx=8,dy=3] run tp @s 295 46 -1539
 
@@ -632,16 +644,20 @@ execute as @s[x=353,y=68,z=-1585,dx=8,dy=3] run tp @s 295 46 -1539
 #Oreburg Gate
 
 #Jubilife Side
+execute as @s[x=53,y=46,z=-795,dz=4,dy=3] run scoreboard players set @s EscapeRope 0
 execute as @s[x=53,y=46,z=-795,dz=4,dy=3] run playsound door ambient @s ~ ~ ~ 1 1 1
 execute as @s[x=53,y=46,z=-795,dz=4,dy=3] run tp @s 72 85 -793
 
+execute as @s[x=73,y=85,z=-797,dz=8,dy=3] run scoreboard players set @s EscapeRope 8
 execute as @s[x=73,y=85,z=-797,dz=8,dy=3] run playsound door ambient @s ~ ~ ~ 1 1 1
 execute as @s[x=73,y=85,z=-797,dz=8,dy=3] run tp @s 54 46 -793
 
 #Oreburg Side
+execute as @s[x=108,y=85,z=-797,dz=8,dy=3] run scoreboard players set @s EscapeRope 9
 execute as @s[x=108,y=85,z=-797,dz=8,dy=3] run playsound door ambient @s ~ ~ ~ 1 1 1
 execute as @s[x=108,y=85,z=-797,dz=8,dy=3] run tp @s 152 46 -793
 
+execute as @s[x=153,y=46,z=-795,dz=4,dy=3] run scoreboard players set @s EscapeRope 0
 execute as @s[x=153,y=46,z=-795,dz=4,dy=3] run playsound door ambient @s ~ ~ ~ 1 1 1
 execute as @s[x=153,y=46,z=-795,dz=4,dy=3] run tp @s 109 85 -793
 
@@ -1783,21 +1799,58 @@ execute as @s[x=3495,y=178,z=-1888,dx=6,dy=3] run tp @s 3522 -36 -2042
 #Victory Road
 
 #Victory Road main entrance
+execute as @s[x=3450,y=19,z=-1526,dx=4,dy=3] run scoreboard players set @s EscapeRope 0
 execute as @s[x=3450,y=19,z=-1526,dx=4,dy=3] run playsound door ambient @s ~ ~ ~ 1 1 1
 execute as @s[x=3450,y=19,z=-1526,dx=4,dy=3] run tp @s 3521 95 -1672
 
+execute as @s[x=3517,y=95,z=-1673,dx=8,dy=3] run scoreboard players set @s EscapeRope 12
 execute as @s[x=3517,y=95,z=-1673,dx=8,dy=3] run playsound door ambient @s ~ ~ ~ 1 1 1
 execute as @s[x=3517,y=95,z=-1673,dx=8,dy=3] run tp @s 3452 19 -1527
 
 
 #Pokemon League exit
+execute as @s[x=3552,y=95,z=-1753,dz=8,dy=3] run scoreboard players set @s EscapeRope 13
 execute as @s[x=3552,y=95,z=-1753,dz=8,dy=3] run playsound door ambient @s ~ ~ ~ 1 1 1
 execute as @s[x=3552,y=95,z=-1753,dz=8,dy=3] run tp @s 3517 19 -1818
 
+execute as @s[x=3516,y=19,z=-1825,dz=13,dy=3] run scoreboard players set @s EscapeRope 0
 execute as @s[x=3516,y=19,z=-1825,dz=13,dy=3] run playsound door ambient @s ~ ~ ~ 1 1 1
 execute as @s[x=3516,y=19,z=-1825,dz=13,dy=3] run tp @s 3551 95 -1749
 
 
+#1F to 1F Back 1 
+execute as @s[x=3578,y=11,z=-1712,dz=4,dy=3] run playsound door ambient @s ~ ~ ~ 1 1 1
+execute as @s[x=3578,y=11,z=-1712,dz=4,dy=3] run tp @s 3334 30 -1911
+
+execute as @s[x=3333,y=30,z=-1913,dz=5,dy=3] run playsound door ambient @s ~ ~ ~ 1 1 1
+execute as @s[x=3333,y=30,z=-1913,dz=5,dy=3] run tp @s 3577 11 -1710
+
+
+#1F Back 1 to 1F Back 2 
+execute as @s[x=3414,y=11,z=-1952,dz=4,dy=3] run playsound door ambient @s ~ ~ ~ 1 1 1
+execute as @s[x=3414,y=11,z=-1952,dz=4,dy=3] run tp @s 3668 42 -1757
+
+execute as @s[x=3667,y=42,z=-1759,dz=6,dy=3] run playsound door ambient @s ~ ~ ~ 1 1 1
+execute as @s[x=3667,y=42,z=-1759,dz=6,dy=3] run tp @s 3413 11 -1950
+
+
+#1F Back 2 to 1F Back 3 
+execute as @s[x=3893,y=23,z=-1935,dz=4,dy=3] run playsound door ambient @s ~ ~ ~ 1 1 1
+execute as @s[x=3893,y=23,z=-1935,dz=4,dy=3] run tp @s 3514 -9 -1937
+
+execute as @s[x=3513,y=-9,z=-1939,dz=4,dy=3] run playsound door ambient @s ~ ~ ~ 1 1 1
+execute as @s[x=3513,y=-9,z=-1939,dz=4,dy=3] run tp @s 3892 23 -1932
+
+
+
+#Route 224 exit
+execute as @s[x=3661,y=84,z=-1881,dz=8,dy=3] run scoreboard players set @s EscapeRope 14
+execute as @s[x=3661,y=84,z=-1881,dz=8,dy=3] run playsound door ambient @s ~ ~ ~ 1 1 1
+execute as @s[x=3661,y=84,z=-1881,dz=8,dy=3] run tp @s 3605 30 -1937
+
+execute as @s[x=3606,y=30,z=-1939,dz=4,dy=3] run scoreboard players set @s EscapeRope 0
+execute as @s[x=3606,y=30,z=-1939,dz=4,dy=3] run playsound door ambient @s ~ ~ ~ 1 1 1
+execute as @s[x=3606,y=30,z=-1939,dz=4,dy=3] run tp @s 3662 84 -1877
 
 
 #------------
@@ -2016,9 +2069,11 @@ execute as @s[x=3151,y=68,z=-2656,dx=5,dy=3] run tp @s 3154 48 -2657
 
 #Oreburgh City side
 #Lower entrance
+execute as @s[x=598,y=32,z=-973,dz=7,dy=3] run scoreboard players set @s EscapeRope 0
 execute as @s[x=598,y=32,z=-973,dz=7,dy=3] run playsound door ambient @s ~ ~ ~ 1 1 1
 execute as @s[x=598,y=32,z=-973,dz=7,dy=3] run tp @s 611 90 -1003
 
+execute as @s[x=612,y=90,z=-1007,dz=8,dy=3] run scoreboard players set @s EscapeRope 6
 execute as @s[x=612,y=90,z=-1007,dz=8,dy=3] run playsound door ambient @s ~ ~ ~ 1 1 1
 execute as @s[x=612,y=90,z=-1007,dz=8,dy=3] run tp @s 599 32 -969
 
@@ -2032,9 +2087,11 @@ execute as @s[x=654,y=119,z=-978,dz=8,dy=3] run tp @s 803 42 -887
 
 
 #Route 208 Entrance
+execute as @s[x=747,y=32,z=-921,dz=7,dy=3] run scoreboard players set @s EscapeRope 0
 execute as @s[x=747,y=32,z=-921,dz=7,dy=3] run playsound door ambient @s ~ ~ ~ 1 1 1
 execute as @s[x=747,y=32,z=-921,dz=7,dy=3] run tp @s 769 89 -930
 
+execute as @s[x=768,y=89,z=-934,dz=8,dy=3] run scoreboard players set @s EscapeRope 7
 execute as @s[x=768,y=89,z=-934,dz=8,dy=3] run playsound door ambient @s ~ ~ ~ 1 1 1
 execute as @s[x=768,y=89,z=-934,dz=8,dy=3] run tp @s 746 32 -918
 
@@ -2102,17 +2159,21 @@ execute as @s[x=858,y=17,z=-1508,dx=7,dy=3] run tp @s 725 41 -2278
 
 
 #Northern 1F Celestic Town Side
+execute as @s[x=916,y=101,z=-2069,dz=8,dy=3] run scoreboard players set @s EscapeRope 4
 execute as @s[x=916,y=101,z=-2069,dz=8,dy=3] run playsound door ambient @s ~ ~ ~ 1 1 1
 execute as @s[x=916,y=101,z=-2069,dz=8,dy=3] run tp @s 781 41 -2422
 
+execute as @s[x=782,y=41,z=-2425,dz=7,dy=3] run scoreboard players set @s EscapeRope 0
 execute as @s[x=782,y=41,z=-2425,dz=7,dy=3] run playsound door ambient @s ~ ~ ~ 1 1 1
 execute as @s[x=782,y=41,z=-2425,dz=7,dy=3] run tp @s 917 101 -2065
 
 
 #Northern 1F Eterna City Side
+execute as @s[x=837,y=102,z=-2029,dz=8,dy=3] run scoreboard players set @s EscapeRope 3
 execute as @s[x=837,y=102,z=-2029,dz=8,dy=3] run playsound door ambient @s ~ ~ ~ 1 1 1
 execute as @s[x=837,y=102,z=-2029,dz=8,dy=3] run tp @s 612 41 -2388
 
+execute as @s[x=611,y=41,z=-2392,dz=7,dy=3] run scoreboard players set @s EscapeRope 0
 execute as @s[x=611,y=41,z=-2392,dz=7,dy=3] run playsound door ambient @s ~ ~ ~ 1 1 1
 execute as @s[x=611,y=41,z=-2392,dz=7,dy=3] run tp @s 836 102 -2025
 
@@ -2138,9 +2199,11 @@ execute as @s[x=1835,y=198,z=1141,dx=10,dy=3] run tp @s 930 38 -2175
 
 
 #Northern 1F room 2 to Route 216
+execute as @s[x=1042,y=108,z=-2847,dz=8,dy=3] run scoreboard players set @s EscapeRope 5
 execute as @s[x=1042,y=108,z=-2847,dz=8,dy=3] run playsound door ambient @s ~ ~ ~ 1 1 1
 execute as @s[x=1042,y=108,z=-2847,dz=8,dy=3] run tp @s 895 36 -2697
 
+execute as @s[x=894,y=36,z=-2700,dz=6,dy=3] run scoreboard players set @s EscapeRope 0
 execute as @s[x=894,y=36,z=-2700,dz=6,dy=3] run playsound door ambient @s ~ ~ ~ 1 1 1
 execute as @s[x=894,y=36,z=-2700,dz=6,dy=3] run tp @s 1041 108 -2843
 
