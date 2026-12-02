@@ -51,6 +51,20 @@ tag @s remove FlyFight
 tag @s remove FlySurvival
 tag @s remove FlyResort
 
+#Gym Progress
+tag @s remove Byron
+tag @s remove Gardenia
+tag @s remove Roark
+tag @s remove Candice
+tag @s remove Fantina
+tag @s remove Volkner
+tag @s remove Wake
+tag @s remove Maylene
+tag @s remove Aaron
+tag @s remove Bertha
+tag @s remove Lucian
+tag @s remove Flint
+tag @s remove Cynthia
 
 #Resets loots
 tag @s remove ItemLoot1

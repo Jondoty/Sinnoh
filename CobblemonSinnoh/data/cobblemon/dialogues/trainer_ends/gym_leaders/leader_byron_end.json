@@ -1,7 +1,9 @@
 {
     "initializationAction": [
         "c.npc.set_chatting();",
-        "q.run_command('scoreboard players set ' + q.player.username + ' BattleEnd 1');",
+        "q.run_command('scoreboard players set ' + q.player.username + ' BattleEnd 2');",
+        "q.run_command('execute as ' + q.player.username + ' run givetm flashcannon @s[tag=!Byron]');",
+        "q.run_command('execute as ' + q.player.username + ' run tag @s add Byron');",
         "q.run_command('execute as ' + q.player.username + ' run function sinnoh:triggers/stopsound');",
         "q.run_command('tellraw ' + q.player.username + ' {\"text\":\"You got $4920 for winning!\",\"italic\":true,\"color\":\"gray\"}');",
         "q.run_command('scoreboard players add ' + q.player.username + ' Money 4920');"
@@ -103,7 +105,10 @@
                     {
                         "text": "Next",
                         "value": "next",
-                        "action": "q.dialogue.set_page('page7');"
+                        "action": [
+                            "q.run_command('execute as ' + q.player.username + ' run playsound minecraft:get_tm ambient @s ~ ~ ~ 1 1 1');",
+                            "q.dialogue.set_page('page7');"
+                        ]
                     }
                 ]
             }
