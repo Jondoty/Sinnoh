@@ -1,32 +1,32 @@
 #Function that is assigned a score from when NPCs are engaged with
 #Depending on the number, can play pre-battle music and then battle music
 
-#1 - Pre-battle Aces (Default)
+#1 - Pre-battle Aces, Double Team, Dragon Tamer, Pokémon Ranger M&F, Veteran M&F (Default)
 execute as @s[tag=!RadioOff,scores={BattleStart=1}] run stopsound @s record
 execute as @s[tag=!RadioOff,scores={BattleStart=1}] run playsound intro_ace record @s ~ ~ ~ 1 1 1
 execute as @s[tag=!RadioOff,scores={BattleStart=1}] run scoreboard players set @s MusicCooldown 91
 
-#2 - Pre-battle Aroma Lady
+#2 - Pre-battle Aroma Lady, Swimmer F, Beauty, Parasol Lady, Pokémon Breeder M&F
 execute as @s[tag=!RadioOff,scores={BattleStart=2}] run stopsound @s record
 execute as @s[tag=!RadioOff,scores={BattleStart=2}] run playsound intro_aromalady record @s ~ ~ ~ 1 1 1
 execute as @s[tag=!RadioOff,scores={BattleStart=2}] run scoreboard players set @s MusicCooldown 74
 
-#3 - Pre-battle Artist
+#3 - Pre-battle Artist, Pokéfan M&F, Worker, Waitress, Young Couple
 execute as @s[tag=!RadioOff,scores={BattleStart=3}] run stopsound @s record
 execute as @s[tag=!RadioOff,scores={BattleStart=3}] run playsound intro_artist record @s ~ ~ ~ 1 1 1
 execute as @s[tag=!RadioOff,scores={BattleStart=3}] run scoreboard players set @s MusicCooldown 57
 
-#4 - Pre-battle Blackbelt
+#4 - Pre-battle Blackbelt, Battle Girl, Guitarist, Psychic M&F, Roughneck
 execute as @s[tag=!RadioOff,scores={BattleStart=4}] run stopsound @s record
 execute as @s[tag=!RadioOff,scores={BattleStart=4}] run playsound intro_blackbelt record @s ~ ~ ~ 1 1 1
 execute as @s[tag=!RadioOff,scores={BattleStart=4}] run scoreboard players set @s MusicCooldown 63
 
-#5 - Pre-battle Collector
+#5 - Pre-battle Collector, Belle&Pa, Rancher, Scientist
 execute as @s[tag=!RadioOff,scores={BattleStart=5}] run stopsound @s record
 execute as @s[tag=!RadioOff,scores={BattleStart=5}] run playsound intro_collector record @s ~ ~ ~ 1 1 1
 execute as @s[tag=!RadioOff,scores={BattleStart=5}] run scoreboard players set @s MusicCooldown 53
 
-#6 - Pre-battle Cyslist
+#6 - Pre-battle Cyclest, Swimmer M, Bird Keeper, Skier M&F
 execute as @s[tag=!RadioOff,scores={BattleStart=6}] run stopsound @s record
 execute as @s[tag=!RadioOff,scores={BattleStart=6}] run playsound intro_cyclist record @s ~ ~ ~ 1 1 1
 execute as @s[tag=!RadioOff,scores={BattleStart=6}] run scoreboard players set @s MusicCooldown 41
@@ -46,37 +46,39 @@ execute as @s[tag=!RadioOff,scores={BattleStart=9}] run stopsound @s record
 execute as @s[tag=!RadioOff,scores={BattleStart=9}] run playsound intro_galactic record @s ~ ~ ~ 1 1 1
 execute as @s[tag=!RadioOff,scores={BattleStart=9}] run scoreboard players set @s MusicCooldown 79
 
-#10 - Pre-Battle Hiker
+#10 - Pre-Battle Hiker, Cowgirl, Ruin Maniac
 execute as @s[tag=!RadioOff,scores={BattleStart=10}] run stopsound @s record
 execute as @s[tag=!RadioOff,scores={BattleStart=10}] run playsound intro_hiker record @s ~ ~ ~ 1 1 1
 execute as @s[tag=!RadioOff,scores={BattleStart=10}] run scoreboard players set @s MusicCooldown 93
 
-#11 - Pre-Battle Lass
+#11 - Pre-Battle Lass, Picnicker, School Kid F, schoolgirl
 execute as @s[tag=!RadioOff,scores={BattleStart=11}] run stopsound @s record
 execute as @s[tag=!RadioOff,scores={BattleStart=11}] run playsound intro_lass record @s ~ ~ ~ 1 1 1
 execute as @s[tag=!RadioOff,scores={BattleStart=11}] run scoreboard players set @s MusicCooldown 70
 
-#12 - Pre-Battle PI
+#12 - Pre-Battle PI, Gentleman, Socialite, Lady, Rich Boy
 execute as @s[tag=!RadioOff,scores={BattleStart=12}] run stopsound @s record
 execute as @s[tag=!RadioOff,scores={BattleStart=12}] run playsound intro_pi record @s ~ ~ ~ 1 1 1
 execute as @s[tag=!RadioOff,scores={BattleStart=12}] run scoreboard players set @s MusicCooldown 40
 
-#13 - Pre-Battle Sailor
+#13 - Pre-Battle Sailor, Fisherman
 execute as @s[tag=!RadioOff,scores={BattleStart=13}] run stopsound @s record
 execute as @s[tag=!RadioOff,scores={BattleStart=13}] run playsound intro_sailor record @s ~ ~ ~ 1 1 1
 execute as @s[tag=!RadioOff,scores={BattleStart=13}] run scoreboard players set @s MusicCooldown 68
 
 
-#14 - Pre-Battle Twins
+#14 - Pre-Battle Twins, Tubers, Ninja Boy, Poké Kid
 execute as @s[tag=!RadioOff,scores={BattleStart=14}] run stopsound @s record
 execute as @s[tag=!RadioOff,scores={BattleStart=14}] run playsound intro_twins record @s ~ ~ ~ 1 1 1
 execute as @s[tag=!RadioOff,scores={BattleStart=14}] run scoreboard players set @s MusicCooldown 89
 
-#15 - Pre-Battle Youngster
+#15 - Pre-Battle Youngster, Bug Catcher, Camper, School Kid M, School Kid M, schoolboy
 execute as @s[tag=!RadioOff,scores={BattleStart=15}] run stopsound @s record
 execute as @s[tag=!RadioOff,scores={BattleStart=15}] run playsound intro_youngster record @s ~ ~ ~ 1 1 1
 execute as @s[tag=!RadioOff,scores={BattleStart=15}] run scoreboard players set @s MusicCooldown 37
 
+#None, logged
+#Cameraman, Jogger, Maid, Policeman, Reporter
 
 #----------------------------------------------------------------------------
 #30-50 - Battles
@@ -97,7 +99,7 @@ execute as @s[tag=!RadioOff,scores={BattleStart=32}] run stopsound @s record
 execute as @s[tag=!RadioOff,scores={BattleStart=32}] run playsound battle_cyrus record @s ~ ~ ~ 1 1 1
 execute as @s[tag=!RadioOff,scores={BattleStart=32}] run scoreboard players set @s MusicCooldown 355
 
-#Rival Elite Four
+#Battle Elite Four
 execute as @s[tag=!RadioOff,scores={BattleStart=33}] run stopsound @s record
 execute as @s[tag=!RadioOff,scores={BattleStart=33}] run playsound battle_elitefour record @s ~ ~ ~ 1 1 1
 execute as @s[tag=!RadioOff,scores={BattleStart=33}] run scoreboard players set @s MusicCooldown 252
