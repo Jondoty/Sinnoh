@@ -26,7 +26,7 @@ execute as @s[tag=!RadioOff,scores={BattleStart=5}] run stopsound @s record
 execute as @s[tag=!RadioOff,scores={BattleStart=5}] run playsound intro_collector record @s ~ ~ ~ 1 1 1
 execute as @s[tag=!RadioOff,scores={BattleStart=5}] run scoreboard players set @s MusicCooldown 53
 
-#6 - Pre-battle Cyclest, Swimmer M, Bird Keeper, Skier M&F
+#6 - Pre-battle Cyclest, Swimmer M, Bird Keeper, Skier M&F, Jogger
 execute as @s[tag=!RadioOff,scores={BattleStart=6}] run stopsound @s record
 execute as @s[tag=!RadioOff,scores={BattleStart=6}] run playsound intro_cyclist record @s ~ ~ ~ 1 1 1
 execute as @s[tag=!RadioOff,scores={BattleStart=6}] run scoreboard players set @s MusicCooldown 41
@@ -80,6 +80,12 @@ execute as @s[tag=!RadioOff,scores={BattleStart=15}] run scoreboard players set 
 #None, logged
 #Cameraman, Jogger, Maid, Policeman, Reporter
 
+
+#16 - Barry
+execute as @s[tag=!RadioOff,scores={BattleStart=16}] run stopsound @s record
+execute as @s[tag=!RadioOff,scores={BattleStart=16}] run playsound rival record @s ~ ~ ~ 1 1 1
+execute as @s[tag=!RadioOff,scores={BattleStart=16}] run scoreboard players set @s MusicCooldown 95
+
 #----------------------------------------------------------------------------
 #30-50 - Battles
 
@@ -117,14 +123,7 @@ execute as @s[tag=!RadioOff,scores={BattleStart=35}] run playsound battle_rival 
 execute as @s[tag=!RadioOff,scores={BattleStart=35}] run scoreboard players set @s MusicCooldown 179
 
 
-#Trainer Battle
-
-#Some specific logic for if players are in water, but not in the underwater areas. If surrounded by water, make a lilypad under them.
-execute as @s[scores={BattleStart=36}] at @s if block ~ ~ ~ water run tag @s[y=59,dy=10] add WaterBattle
-execute as @s[scores={BattleStart=36},tag=WaterBattle] at @s run tp @s ~ 64.5 ~ ~ ~30
-execute as @s[scores={BattleStart=36},tag=WaterBattle] at @s if block ~ ~ ~ air run setblock ~ ~ ~ minecraft:lily_pad
-execute as @s[scores={BattleStart=36},tag=WaterBattle] run tag @s remove WaterBattle
-
+#General Trainer Battle
 execute as @s[tag=!RadioOff,scores={BattleStart=36}] run stopsound @s record
 execute as @s[tag=!RadioOff,scores={BattleStart=36}] run playsound battle_trainer record @s ~ ~ ~ 1 1 1
 execute as @s[tag=!RadioOff,scores={BattleStart=36}] run scoreboard players set @s MusicCooldown 264

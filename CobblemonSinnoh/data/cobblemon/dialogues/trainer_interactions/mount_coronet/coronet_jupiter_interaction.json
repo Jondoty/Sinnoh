@@ -1,6 +1,6 @@
 {
     "initializationAction": [
-        "q.run_command('scoreboard players set ' + q.player.username + ' BattleStart 1');",
+        "q.run_command('scoreboard players set ' + q.player.username + ' BattleStart 9');",
         "q.run_command('execute as ' + q.player.username + ' run function sinnoh:triggers/stopsound');"
     ],
     "escapeAction": [
@@ -53,7 +53,7 @@
                         "text": "§c⚔ Battle ⚔§r",
                         "value": "battle",
                         "action": [
-                            "q.run_command('scoreboard players set ' + q.player.username + ' BattleStart 36');",
+                            "q.run_command('scoreboard players set ' + q.player.username + ' BattleStart 30');",
                             "q.run_command('execute as ' + q.player.username + ' run function sinnoh:triggers/stopsound');",
                             "v.battle = q.npc.start_battle(q.player);"
                         ]

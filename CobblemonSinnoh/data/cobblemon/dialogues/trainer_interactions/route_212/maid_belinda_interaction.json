@@ -1,11 +1,7 @@
 {
     "initializationAction": [
-        "q.run_command('scoreboard players set ' + q.player.username + ' BattleStart 1');",
-        "q.run_command('execute as ' + q.player.username + ' run function sinnoh:triggers/stopsound');"
     ],
     "escapeAction": [
-        "q.run_command('scoreboard players set ' + q.player.username + ' BattleStart 0');",
-        "q.run_command('execute as ' + q.player.username + ' run function sinnoh:triggers/stopsound');",
         "q.dialogue.close();"
     ],
     "names": [
@@ -116,8 +112,6 @@
                         "text": "No",
                         "value": "no",
                         "action": [
-                            "q.run_command('scoreboard players set ' + q.player.username + ' BattleStart 0');",
-                            "q.run_command('execute as ' + q.player.username + ' run function sinnoh:triggers/stopsound');",
                             "q.dialogue.close();"
                         ]
                     }
