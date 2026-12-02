@@ -1,6 +1,6 @@
 {
     "hitbox": "player",
-    "resourceIdentifier": "cobblemon:twin",
+    "resourceIdentifier": "cobblemon:schoolboy",
     "ai": [
         {
             "type": "apply_behaviours",
@@ -39,14 +39,14 @@
     "canDespawn": false,
     "interaction": {
         "type": "dialogue",
-        "dialogue": "cobblemon:twin_liv&liz_interaction"
+        "dialogue": "cobblemon:schoolboy_ty_and_sue_interaction"
     },
-    "name": "Liv&Liz",
+    "name": "Ty & Sue",
     "party": {
         "type": "simple",
         "pokemon": [
-            "Pachirisu level=11",
-            "Pachirisu level=11"
+            "Buneary level=23",
+            "Buizel level=23"
         ]
     },
     "config": [
@@ -76,7 +76,7 @@
             "displayName": "npc.variable.on_player_wins.name",
             "description": "npc.variable.on_player_wins.desc",
             "type": "TEXT",
-            "defaultValue": "q.run_command('execute as ' + q.player.username + ' run opendialogue twin_liv&liz_end @s');"
+            "defaultValue": "q.run_command('execute as ' + q.player.username + ' run opendialogue schoolboy_ty_and_sue_end @s');"
         }
     ]
 }

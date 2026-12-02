@@ -39,14 +39,14 @@
     "canDespawn": false,
     "interaction": {
         "type": "dialogue",
-        "dialogue": "cobblemon:twin_teri&tia_interaction"
+        "dialogue": "cobblemon:twin_liv_and_liz_interaction"
     },
-    "name": "Teri&Tia",
+    "name": "Liv & Liz",
     "party": {
         "type": "simple",
         "pokemon": [
-            "Pikachu level=23",
-            "Clefairy level=23"
+            "Pachirisu level=11",
+            "Pachirisu level=11"
         ]
     },
     "config": [
@@ -76,7 +76,7 @@
             "displayName": "npc.variable.on_player_wins.name",
             "description": "npc.variable.on_player_wins.desc",
             "type": "TEXT",
-            "defaultValue": "q.run_command('execute as ' + q.player.username + ' run opendialogue twin_teri&tia_end @s');"
+            "defaultValue": "q.run_command('execute as ' + q.player.username + ' run opendialogue twin_liv_and_liz_end @s');"
         }
     ]
 }

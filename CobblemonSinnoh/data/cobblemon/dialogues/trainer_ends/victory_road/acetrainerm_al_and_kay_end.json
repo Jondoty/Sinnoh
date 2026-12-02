@@ -8,7 +8,7 @@
     ],
     "speakers": {
         "npc": {
-            "name": "Pat&Jo",
+            "name": "Al & Kay",
             "face": {
                 "type": "artificial",
                 "modelType": "npc",
@@ -22,7 +22,7 @@
             "id": "page2",
             "speaker": "npc",
             "lines": [
-                "Pat: The combination of you and your awesome Pokémon... It's the ultimate tag team! Jo: Yup, the way you battle is fantastic! You should try to take the Elite Four right now--not later!"
+                "Al: Your mastery over several Pokémon at once... You're a remarkable Trainer! Kay: Depending on the combinations, every kind of Pokémon can excel. At least, that's what I think."
             ],
             "input": {
                 "type": "option",

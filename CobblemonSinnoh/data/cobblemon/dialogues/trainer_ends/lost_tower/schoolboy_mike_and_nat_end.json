@@ -3,16 +3,16 @@
         "c.npc.set_chatting();",
         "q.run_command('scoreboard players set ' + q.player.username + ' BattleEnd 1');",
         "q.run_command('execute as ' + q.player.username + ' run function sinnoh:triggers/stopsound');",
-        "q.run_command('tellraw ' + q.player.username + ' {\"text\":\"You got $2688 for winning!\",\"italic\":true,\"color\":\"gray\"}');",
-        "q.run_command('scoreboard players add ' + q.player.username + ' Money 2688');"
+        "q.run_command('tellraw ' + q.player.username + ' {\"text\":\"You got $2944 for winning!\",\"italic\":true,\"color\":\"gray\"}');",
+        "q.run_command('scoreboard players add ' + q.player.username + ' Money 2944');"
     ],
     "speakers": {
         "npc": {
-            "name": "Ava&Matt",
+            "name": "Mike & Nat",
             "face": {
                 "type": "artificial",
                 "modelType": "npc",
-                "identifier": "cobblemon:rancher",
+                "identifier": "cobblemon:schoolboy",
                 "isLeftSide": true
             }
         }
@@ -22,7 +22,7 @@
             "id": "page2",
             "speaker": "npc",
             "lines": [
-                "Matt: I reckon the bonds between you and your Pokémon are like the bonds parents share with their kids. Ava: Papa, I'm so sorry! I'll work harder from tomorrow on! ...Yup, tomorrow's when I'm going to start working."
+                "Mike: Coming here again brings back all kinds of memories of me and Nat. Nat: The Pokémon that brought me and Mike together is buried here..."
             ],
             "input": {
                 "type": "option",

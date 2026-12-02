@@ -3,12 +3,12 @@
         "c.npc.set_chatting();",
         "q.run_command('scoreboard players set ' + q.player.username + ' BattleEnd 1');",
         "q.run_command('execute as ' + q.player.username + ' run function sinnoh:triggers/stopsound');",
-        "q.run_command('tellraw ' + q.player.username + ' {\"text\":\"You got $736 for winning!\",\"italic\":true,\"color\":\"gray\"}');",
-        "q.run_command('scoreboard players add ' + q.player.username + ' Money 736');"
+        "q.run_command('tellraw ' + q.player.username + ' {\"text\":\"You got $352 for winning!\",\"italic\":true,\"color\":\"gray\"}');",
+        "q.run_command('scoreboard players add ' + q.player.username + ' Money 352');"
     ],
     "speakers": {
         "npc": {
-            "name": "Teri&Tia",
+            "name": "Liv & Liz",
             "face": {
                 "type": "artificial",
                 "modelType": "npc",
@@ -22,7 +22,7 @@
             "id": "page2",
             "speaker": "npc",
             "lines": [
-                "Teri: Even with both of us we lost. Tia: We tried really hard together, but we couldn't win anyway."
+                "Liz: We're the best in our class. We can't be losers all the time!"
             ],
             "input": {
                 "type": "option",

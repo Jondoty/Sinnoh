@@ -9,7 +9,7 @@
         "q.dialogue.close();"
     ],
     "names": [
-        "Pat&Jo"
+        "Zac & Jen"
     ],
     "speakers": {
         "npc": {
@@ -25,7 +25,7 @@
             "id": "greeting",
             "speaker": "npc",
             "lines": [
-                "Pat: It's a doubles team of aces! We're gonna overwhelm you! Jo: We form a combination that's in perfect sync! How do you expect to counter that?"
+                "Zac: Jen, watch this! I'm going to use everything you've taught me!  Jen: Here comes a Trainer. Zac, you ready? Let's do this!"
             ],
             "input": {
                 "type": "option",
@@ -37,7 +37,7 @@
                         "action": [
                             "q.run_command('scoreboard players set ' + q.player.username + ' BattleStart 36');",
                             "q.run_command('execute as ' + q.player.username + ' run function sinnoh:triggers/stopsound');",
-                            "v.battle = q.npc.start_battle(q.player);"
+                            "v.battle = q.npc.start_battle(q.player, 'double');"
                         ]
                     },
                     {

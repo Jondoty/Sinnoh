@@ -3,16 +3,16 @@
         "c.npc.set_chatting();",
         "q.run_command('scoreboard players set ' + q.player.username + ' BattleEnd 1');",
         "q.run_command('execute as ' + q.player.username + ' run function sinnoh:triggers/stopsound');",
-        "q.run_command('tellraw ' + q.player.username + ' {\"text\":\"You got $2944 for winning!\",\"italic\":true,\"color\":\"gray\"}');",
-        "q.run_command('scoreboard players add ' + q.player.username + ' Money 2944');"
+        "q.run_command('tellraw ' + q.player.username + ' {\"text\":\"You got $8640 for winning!\",\"italic\":true,\"color\":\"gray\"}');",
+        "q.run_command('scoreboard players add ' + q.player.username + ' Money 8640');"
     ],
     "speakers": {
         "npc": {
-            "name": "Ty&Sue",
+            "name": "Zac & Jen",
             "face": {
                 "type": "artificial",
                 "modelType": "npc",
-                "identifier": "cobblemon:schoolboy",
+                "identifier": "cobblemon:acetrainerm",
                 "isLeftSide": true
             }
         }
@@ -22,7 +22,7 @@
             "id": "page2",
             "speaker": "npc",
             "lines": [
-                "Ty: I only have eyes for Sue. Maybe that's why we lost? Sue: We lost... Ty, I need a hug to make it all better!"
+                "Zac: Wow. Someone that's even better than Jen...  Jen: I just got embarrassed in front of my little buddy here..."
             ],
             "input": {
                 "type": "option",

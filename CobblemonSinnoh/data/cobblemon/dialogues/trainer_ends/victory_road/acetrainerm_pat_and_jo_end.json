@@ -3,16 +3,16 @@
         "c.npc.set_chatting();",
         "q.run_command('scoreboard players set ' + q.player.username + ' BattleEnd 1');",
         "q.run_command('execute as ' + q.player.username + ' run function sinnoh:triggers/stopsound');",
-        "q.run_command('tellraw ' + q.player.username + ' {\"text\":\"You got $352 for winning!\",\"italic\":true,\"color\":\"gray\"}');",
-        "q.run_command('scoreboard players add ' + q.player.username + ' Money 352');"
+        "q.run_command('tellraw ' + q.player.username + ' {\"text\":\"You got $12000 for winning!\",\"italic\":true,\"color\":\"gray\"}');",
+        "q.run_command('scoreboard players add ' + q.player.username + ' Money 12000');"
     ],
     "speakers": {
         "npc": {
-            "name": "Liv&Liz",
+            "name": "Pat & Jo",
             "face": {
                 "type": "artificial",
                 "modelType": "npc",
-                "identifier": "cobblemon:twin",
+                "identifier": "cobblemon:acetrainerm",
                 "isLeftSide": true
             }
         }
@@ -22,7 +22,7 @@
             "id": "page2",
             "speaker": "npc",
             "lines": [
-                "Liz: We're the best in our class. We can't be losers all the time!"
+                "Pat: The combination of you and your awesome Pokémon... It's the ultimate tag team! Jo: Yup, the way you battle is fantastic! You should try to take the Elite Four right now--not later!"
             ],
             "input": {
                 "type": "option",

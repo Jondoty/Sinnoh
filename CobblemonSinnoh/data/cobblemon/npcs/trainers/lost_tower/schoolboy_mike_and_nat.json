@@ -1,6 +1,6 @@
 {
     "hitbox": "player",
-    "resourceIdentifier": "cobblemon:acetrainerm",
+    "resourceIdentifier": "cobblemon:schoolboy",
     "ai": [
         {
             "type": "apply_behaviours",
@@ -39,14 +39,14 @@
     "canDespawn": false,
     "interaction": {
         "type": "dialogue",
-        "dialogue": "cobblemon:acetrainerm_zac&jen_interaction"
+        "dialogue": "cobblemon:schoolboy_mike_and_nat_interaction"
     },
-    "name": "Zac&Jen",
+    "name": "Mike & Nat",
     "party": {
         "type": "simple",
         "pokemon": [
-            "Gyarados level=36",
-            "Raichu level=36"
+            "Murkrow level=23",
+            "Misdreavus level=23"
         ]
     },
     "config": [
@@ -76,7 +76,7 @@
             "displayName": "npc.variable.on_player_wins.name",
             "description": "npc.variable.on_player_wins.desc",
             "type": "TEXT",
-            "defaultValue": "q.run_command('execute as ' + q.player.username + ' run opendialogue acetrainerm_zac&jen_end @s');"
+            "defaultValue": "q.run_command('execute as ' + q.player.username + ' run opendialogue schoolboy_mike_and_nat_end @s');"
         }
     ]
 }

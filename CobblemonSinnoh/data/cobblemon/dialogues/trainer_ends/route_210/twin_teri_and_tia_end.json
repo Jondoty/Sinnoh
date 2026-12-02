@@ -3,16 +3,16 @@
         "c.npc.set_chatting();",
         "q.run_command('scoreboard players set ' + q.player.username + ' BattleEnd 1');",
         "q.run_command('execute as ' + q.player.username + ' run function sinnoh:triggers/stopsound');",
-        "q.run_command('tellraw ' + q.player.username + ' {\"text\":\"You got $8640 for winning!\",\"italic\":true,\"color\":\"gray\"}');",
-        "q.run_command('scoreboard players add ' + q.player.username + ' Money 8640');"
+        "q.run_command('tellraw ' + q.player.username + ' {\"text\":\"You got $736 for winning!\",\"italic\":true,\"color\":\"gray\"}');",
+        "q.run_command('scoreboard players add ' + q.player.username + ' Money 736');"
     ],
     "speakers": {
         "npc": {
-            "name": "Zac&Jen",
+            "name": "Teri & Tia",
             "face": {
                 "type": "artificial",
                 "modelType": "npc",
-                "identifier": "cobblemon:acetrainerm",
+                "identifier": "cobblemon:twin",
                 "isLeftSide": true
             }
         }
@@ -22,7 +22,7 @@
             "id": "page2",
             "speaker": "npc",
             "lines": [
-                "Zac: Wow. Someone that's even better than Jen...  Jen: I just got embarrassed in front of my little buddy here..."
+                "Teri: Even with both of us we lost. Tia: We tried really hard together, but we couldn't win anyway."
             ],
             "input": {
                 "type": "option",

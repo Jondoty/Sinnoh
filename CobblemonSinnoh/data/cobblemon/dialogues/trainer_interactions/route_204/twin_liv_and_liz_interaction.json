@@ -9,7 +9,7 @@
         "q.dialogue.close();"
     ],
     "names": [
-        "Zac&Jen"
+        "Liv & Liz"
     ],
     "speakers": {
         "npc": {
@@ -25,7 +25,7 @@
             "id": "greeting",
             "speaker": "npc",
             "lines": [
-                "Zac: Jen, watch this! I'm going to use everything you've taught me!  Jen: Here comes a Trainer. Zac, you ready? Let's do this!"
+                "Liv: We can one-shot this Trainer, can't we, Liz? Liz: Oh, oh, oh?"
             ],
             "input": {
                 "type": "option",
@@ -37,7 +37,7 @@
                         "action": [
                             "q.run_command('scoreboard players set ' + q.player.username + ' BattleStart 36');",
                             "q.run_command('execute as ' + q.player.username + ' run function sinnoh:triggers/stopsound');",
-                            "v.battle = q.npc.start_battle(q.player);"
+                            "v.battle = q.npc.start_battle(q.player, 'double');"
                         ]
                     },
                     {

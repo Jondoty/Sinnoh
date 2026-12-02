@@ -8,7 +8,7 @@
     ],
     "speakers": {
         "npc": {
-            "name": "Mike&Nat",
+            "name": "Ty & Sue",
             "face": {
                 "type": "artificial",
                 "modelType": "npc",
@@ -22,7 +22,7 @@
             "id": "page2",
             "speaker": "npc",
             "lines": [
-                "Mike: Coming here again brings back all kinds of memories of me and Nat. Nat: The Pokémon that brought me and Mike together is buried here..."
+                "Ty: I only have eyes for Sue. Maybe that's why we lost? Sue: We lost... Ty, I need a hug to make it all better!"
             ],
             "input": {
                 "type": "option",

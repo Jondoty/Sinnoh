@@ -3,16 +3,16 @@
         "c.npc.set_chatting();",
         "q.run_command('scoreboard players set ' + q.player.username + ' BattleEnd 1');",
         "q.run_command('execute as ' + q.player.username + ' run function sinnoh:triggers/stopsound');",
-        "q.run_command('tellraw ' + q.player.username + ' {\"text\":\"You got $12000 for winning!\",\"italic\":true,\"color\":\"gray\"}');",
-        "q.run_command('scoreboard players add ' + q.player.username + ' Money 12000');"
+        "q.run_command('tellraw ' + q.player.username + ' {\"text\":\"You got $2688 for winning!\",\"italic\":true,\"color\":\"gray\"}');",
+        "q.run_command('scoreboard players add ' + q.player.username + ' Money 2688');"
     ],
     "speakers": {
         "npc": {
-            "name": "Al&Kay",
+            "name": "Ava & Matt",
             "face": {
                 "type": "artificial",
                 "modelType": "npc",
-                "identifier": "cobblemon:acetrainerm",
+                "identifier": "cobblemon:rancher",
                 "isLeftSide": true
             }
         }
@@ -22,7 +22,7 @@
             "id": "page2",
             "speaker": "npc",
             "lines": [
-                "Al: Your mastery over several Pokémon at once... You're a remarkable Trainer! Kay: Depending on the combinations, every kind of Pokémon can excel. At least, that's what I think."
+                "Matt: I reckon the bonds between you and your Pokémon are like the bonds parents share with their kids. Ava: Papa, I'm so sorry! I'll work harder from tomorrow on! ...Yup, tomorrow's when I'm going to start working."
             ],
             "input": {
                 "type": "option",

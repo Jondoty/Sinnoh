@@ -1,6 +1,6 @@
 {
     "hitbox": "player",
-    "resourceIdentifier": "cobblemon:rancher",
+    "resourceIdentifier": "cobblemon:twin",
     "ai": [
         {
             "type": "apply_behaviours",
@@ -39,14 +39,14 @@
     "canDespawn": false,
     "interaction": {
         "type": "dialogue",
-        "dialogue": "cobblemon:rancher_beth&bob_interaction"
+        "dialogue": "cobblemon:twin_emma_and_lil_interaction"
     },
-    "name": "Beth&Bob",
+    "name": "Emma & Lil",
     "party": {
         "type": "simple",
         "pokemon": [
-            "Ponyta level=23",
-            "Ponyta level=23"
+            "Bonsly level=22",
+            "MimeJr level=22"
         ]
     },
     "config": [
@@ -76,7 +76,7 @@
             "displayName": "npc.variable.on_player_wins.name",
             "description": "npc.variable.on_player_wins.desc",
             "type": "TEXT",
-            "defaultValue": "q.run_command('execute as ' + q.player.username + ' run opendialogue rancher_beth&bob_end @s');"
+            "defaultValue": "q.run_command('execute as ' + q.player.username + ' run opendialogue twin_emma_and_lil_end @s');"
         }
     ]
 }
