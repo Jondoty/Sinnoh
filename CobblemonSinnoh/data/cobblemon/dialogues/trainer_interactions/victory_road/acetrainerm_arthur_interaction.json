@@ -25,7 +25,25 @@
             "id": "greeting",
             "speaker": "npc",
             "lines": [
-                "I want my Pokémon to get a taste of the sweetness that is victory. I can't afford to lose this one!"
+                "I want my Pokémon to get a taste of the sweetness that is victory."
+            ],
+            "input": {
+                "type": "option",
+                "vertical": false,
+                "options": [
+                    {
+                        "text": "Next",
+                        "value": "next",
+                        "action": "q.dialogue.set_page('page2');"
+                    }
+                ]
+            }
+        },
+        {
+            "id": "page2",
+            "speaker": "npc",
+            "lines": [
+                "I can't afford to lose this one!"
             ],
             "input": {
                 "type": "option",

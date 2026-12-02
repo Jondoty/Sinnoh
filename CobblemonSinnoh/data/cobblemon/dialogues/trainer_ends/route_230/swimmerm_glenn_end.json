@@ -22,7 +22,25 @@
             "id": "page2",
             "speaker": "npc",
             "lines": [
-                "You ride atop the waves while riding on a Pokémon! And you rode right over me!"
+                "You ride atop the waves while riding on a Pokémon!"
+            ],
+            "input": {
+                "type": "option",
+                "vertical": false,
+                "options": [
+                    {
+                        "text": "Next",
+                        "value": "next",
+                        "action": "q.dialogue.set_page('page3');"
+                    }
+                ]
+            }
+        },
+        {
+            "id": "page3",
+            "speaker": "npc",
+            "lines": [
+                "And you rode right over me!"
             ],
             "input": {
                 "type": "option",

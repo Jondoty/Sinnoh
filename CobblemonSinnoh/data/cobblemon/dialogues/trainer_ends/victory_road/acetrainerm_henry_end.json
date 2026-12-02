@@ -22,7 +22,43 @@
             "id": "page2",
             "speaker": "npc",
             "lines": [
-                "If you don't give up, you can reach your goal. That perseverance is what's important to Trainers. That's in my book, too."
+                "If you don't give up, you can reach your goal."
+            ],
+            "input": {
+                "type": "option",
+                "vertical": false,
+                "options": [
+                    {
+                        "text": "Next",
+                        "value": "next",
+                        "action": "q.dialogue.set_page('page3');"
+                    }
+                ]
+            }
+        },
+        {
+            "id": "page3",
+            "speaker": "npc",
+            "lines": [
+                "That perseverance is what's important to Trainers."
+            ],
+            "input": {
+                "type": "option",
+                "vertical": false,
+                "options": [
+                    {
+                        "text": "Next",
+                        "value": "next",
+                        "action": "q.dialogue.set_page('page4');"
+                    }
+                ]
+            }
+        },
+        {
+            "id": "page4",
+            "speaker": "npc",
+            "lines": [
+                "That's in my book, too."
             ],
             "input": {
                 "type": "option",

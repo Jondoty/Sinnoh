@@ -22,7 +22,25 @@
             "id": "page2",
             "speaker": "npc",
             "lines": [
-                "Do you know what the most important thing is for gourmet reporting? It's a...thesaurus-like vocabulary!"
+                "Do you know what the most important thing is for gourmet reporting?"
+            ],
+            "input": {
+                "type": "option",
+                "vertical": false,
+                "options": [
+                    {
+                        "text": "Next",
+                        "value": "next",
+                        "action": "q.dialogue.set_page('page3');"
+                    }
+                ]
+            }
+        },
+        {
+            "id": "page3",
+            "speaker": "npc",
+            "lines": [
+                "It's a...thesaurus-like vocabulary!"
             ],
             "input": {
                 "type": "option",

@@ -22,7 +22,25 @@
             "id": "page2",
             "speaker": "npc",
             "lines": [
-                "My Pokémon are all tuckered out! I need to go to a Pokémon Center!"
+                "My Pokémon are all tuckered out!"
+            ],
+            "input": {
+                "type": "option",
+                "vertical": false,
+                "options": [
+                    {
+                        "text": "Next",
+                        "value": "next",
+                        "action": "q.dialogue.set_page('page3');"
+                    }
+                ]
+            }
+        },
+        {
+            "id": "page3",
+            "speaker": "npc",
+            "lines": [
+                "I need to go to a Pokémon Center!"
             ],
             "input": {
                 "type": "option",

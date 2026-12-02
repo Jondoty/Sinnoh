@@ -25,7 +25,25 @@
             "id": "greeting",
             "speaker": "npc",
             "lines": [
-                "Say, listen, do you realize you're breaking hearts by being successful? It's your fault that Team Galactic members are in so much pain..."
+                "Say, listen, do you realize you're breaking hearts by being successful?"
+            ],
+            "input": {
+                "type": "option",
+                "vertical": false,
+                "options": [
+                    {
+                        "text": "Next",
+                        "value": "next",
+                        "action": "q.dialogue.set_page('page2');"
+                    }
+                ]
+            }
+        },
+        {
+            "id": "page2",
+            "speaker": "npc",
+            "lines": [
+                "It's your fault that Team Galactic members are in so much pain..."
             ],
             "input": {
                 "type": "option",

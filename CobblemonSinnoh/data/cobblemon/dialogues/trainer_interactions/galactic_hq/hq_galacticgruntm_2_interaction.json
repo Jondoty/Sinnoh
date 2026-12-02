@@ -25,7 +25,25 @@
             "id": "greeting",
             "speaker": "npc",
             "lines": [
-                "What with that creepy Charon and a kid like you around, the HQ's not the same anymore. Like, you characters changed the, well, character of the place!"
+                "What with that creepy Charon and a kid like you around, the HQ's not the same anymore."
+            ],
+            "input": {
+                "type": "option",
+                "vertical": false,
+                "options": [
+                    {
+                        "text": "Next",
+                        "value": "next",
+                        "action": "q.dialogue.set_page('page2');"
+                    }
+                ]
+            }
+        },
+        {
+            "id": "page2",
+            "speaker": "npc",
+            "lines": [
+                "Like, you characters changed the, well, character of the place!"
             ],
             "input": {
                 "type": "option",

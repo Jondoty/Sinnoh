@@ -22,7 +22,43 @@
             "id": "page2",
             "speaker": "npc",
             "lines": [
-                "I had a lot of fun battling with you, though. I wonder if I can analyze the battle data properly? I could use a rematch to get some additional data."
+                "I had a lot of fun battling with you, though."
+            ],
+            "input": {
+                "type": "option",
+                "vertical": false,
+                "options": [
+                    {
+                        "text": "Next",
+                        "value": "next",
+                        "action": "q.dialogue.set_page('page3');"
+                    }
+                ]
+            }
+        },
+        {
+            "id": "page3",
+            "speaker": "npc",
+            "lines": [
+                "I wonder if I can analyze the battle data properly?"
+            ],
+            "input": {
+                "type": "option",
+                "vertical": false,
+                "options": [
+                    {
+                        "text": "Next",
+                        "value": "next",
+                        "action": "q.dialogue.set_page('page4');"
+                    }
+                ]
+            }
+        },
+        {
+            "id": "page4",
+            "speaker": "npc",
+            "lines": [
+                "I could use a rematch to get some additional data."
             ],
             "input": {
                 "type": "option",

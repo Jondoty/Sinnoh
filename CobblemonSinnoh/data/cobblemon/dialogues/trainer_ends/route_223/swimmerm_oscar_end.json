@@ -22,7 +22,25 @@
             "id": "page2",
             "speaker": "npc",
             "lines": [
-                "What to do... Train at the Gym again, or train by myself..."
+                "What to do..."
+            ],
+            "input": {
+                "type": "option",
+                "vertical": false,
+                "options": [
+                    {
+                        "text": "Next",
+                        "value": "next",
+                        "action": "q.dialogue.set_page('page3');"
+                    }
+                ]
+            }
+        },
+        {
+            "id": "page3",
+            "speaker": "npc",
+            "lines": [
+                "Train at the Gym again, or train by myself..."
             ],
             "input": {
                 "type": "option",

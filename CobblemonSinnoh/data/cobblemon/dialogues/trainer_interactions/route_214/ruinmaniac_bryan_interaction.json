@@ -25,7 +25,43 @@
             "id": "greeting",
             "speaker": "npc",
             "lines": [
-                "Ah-ha! I found me a Trainer! I challenge you to battle with the Pokémon I've found!"
+                "Ah-ha!"
+            ],
+            "input": {
+                "type": "option",
+                "vertical": false,
+                "options": [
+                    {
+                        "text": "Next",
+                        "value": "next",
+                        "action": "q.dialogue.set_page('page2');"
+                    }
+                ]
+            }
+        },
+        {
+            "id": "page2",
+            "speaker": "npc",
+            "lines": [
+                "I found me a Trainer!"
+            ],
+            "input": {
+                "type": "option",
+                "vertical": false,
+                "options": [
+                    {
+                        "text": "Next",
+                        "value": "next",
+                        "action": "q.dialogue.set_page('page3');"
+                    }
+                ]
+            }
+        },
+        {
+            "id": "page3",
+            "speaker": "npc",
+            "lines": [
+                "I challenge you to battle with the Pokémon I've found!"
             ],
             "input": {
                 "type": "option",

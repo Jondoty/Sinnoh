@@ -22,7 +22,25 @@
             "id": "page2",
             "speaker": "npc",
             "lines": [
-                "That attack right then was remarkable! You ought to be proud of it!"
+                "That attack right then was remarkable!"
+            ],
+            "input": {
+                "type": "option",
+                "vertical": false,
+                "options": [
+                    {
+                        "text": "Next",
+                        "value": "next",
+                        "action": "q.dialogue.set_page('page3');"
+                    }
+                ]
+            }
+        },
+        {
+            "id": "page3",
+            "speaker": "npc",
+            "lines": [
+                "You ought to be proud of it!"
             ],
             "input": {
                 "type": "option",

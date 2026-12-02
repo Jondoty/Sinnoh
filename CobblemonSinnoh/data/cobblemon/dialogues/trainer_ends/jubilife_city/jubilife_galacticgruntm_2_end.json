@@ -22,7 +22,43 @@
             "id": "page2",
             "speaker": "npc",
             "lines": [
-                "You leave us no option. We will retreat for now. We shall do so because Team Galactic is benevolent to all."
+                "You leave us no option."
+            ],
+            "input": {
+                "type": "option",
+                "vertical": false,
+                "options": [
+                    {
+                        "text": "Next",
+                        "value": "next",
+                        "action": "q.dialogue.set_page('page3');"
+                    }
+                ]
+            }
+        },
+        {
+            "id": "page3",
+            "speaker": "npc",
+            "lines": [
+                "We will retreat for now."
+            ],
+            "input": {
+                "type": "option",
+                "vertical": false,
+                "options": [
+                    {
+                        "text": "Next",
+                        "value": "next",
+                        "action": "q.dialogue.set_page('page4');"
+                    }
+                ]
+            }
+        },
+        {
+            "id": "page4",
+            "speaker": "npc",
+            "lines": [
+                "We shall do so because Team Galactic is benevolent to all."
             ],
             "input": {
                 "type": "option",

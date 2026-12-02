@@ -22,7 +22,43 @@
             "id": "page2",
             "speaker": "npc",
             "lines": [
-                "I've seen countless Trainers and even more Pokémon. You're a strong Trainer. Moreover, your heart is strong."
+                "I've seen countless Trainers and even more Pokémon."
+            ],
+            "input": {
+                "type": "option",
+                "vertical": false,
+                "options": [
+                    {
+                        "text": "Next",
+                        "value": "next",
+                        "action": "q.dialogue.set_page('page3');"
+                    }
+                ]
+            }
+        },
+        {
+            "id": "page3",
+            "speaker": "npc",
+            "lines": [
+                "You're a strong Trainer."
+            ],
+            "input": {
+                "type": "option",
+                "vertical": false,
+                "options": [
+                    {
+                        "text": "Next",
+                        "value": "next",
+                        "action": "q.dialogue.set_page('page4');"
+                    }
+                ]
+            }
+        },
+        {
+            "id": "page4",
+            "speaker": "npc",
+            "lines": [
+                "Moreover, your heart is strong."
             ],
             "input": {
                 "type": "option",

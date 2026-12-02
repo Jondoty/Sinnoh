@@ -22,7 +22,25 @@
             "id": "page2",
             "speaker": "npc",
             "lines": [
-                "The 3-speed makes for easy turning, and the 4-speed's for going fast. I love them both!"
+                "The 3-speed makes for easy turning, and the 4-speed's for going fast."
+            ],
+            "input": {
+                "type": "option",
+                "vertical": false,
+                "options": [
+                    {
+                        "text": "Next",
+                        "value": "next",
+                        "action": "q.dialogue.set_page('page3');"
+                    }
+                ]
+            }
+        },
+        {
+            "id": "page3",
+            "speaker": "npc",
+            "lines": [
+                "I love them both!"
             ],
             "input": {
                 "type": "option",

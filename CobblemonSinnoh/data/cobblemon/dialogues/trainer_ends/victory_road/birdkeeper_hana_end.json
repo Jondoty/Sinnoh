@@ -22,7 +22,25 @@
             "id": "page2",
             "speaker": "npc",
             "lines": [
-                "The wings of freedom... I know I'll find them if I can win my way through the Pokémon League..."
+                "The wings of freedom..."
+            ],
+            "input": {
+                "type": "option",
+                "vertical": false,
+                "options": [
+                    {
+                        "text": "Next",
+                        "value": "next",
+                        "action": "q.dialogue.set_page('page3');"
+                    }
+                ]
+            }
+        },
+        {
+            "id": "page3",
+            "speaker": "npc",
+            "lines": [
+                "I know I'll find them if I can win my way through the Pokémon League..."
             ],
             "input": {
                 "type": "option",

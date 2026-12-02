@@ -25,7 +25,25 @@
             "id": "greeting",
             "speaker": "npc",
             "lines": [
-                "My husband never ceases to amaze me with his dedication to research. Would you care to have a battle with us?"
+                "My husband never ceases to amaze me with his dedication to research."
+            ],
+            "input": {
+                "type": "option",
+                "vertical": false,
+                "options": [
+                    {
+                        "text": "Next",
+                        "value": "next",
+                        "action": "q.dialogue.set_page('page2');"
+                    }
+                ]
+            }
+        },
+        {
+            "id": "page2",
+            "speaker": "npc",
+            "lines": [
+                "Would you care to have a battle with us?"
             ],
             "input": {
                 "type": "option",

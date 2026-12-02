@@ -25,7 +25,43 @@
             "id": "greeting",
             "speaker": "npc",
             "lines": [
-                "We're the Karate Quads! I will strike a blow for tears with my fist! Hiyah, teeeeeeaaaaaaaaars!"
+                "We're the Karate Quads!"
+            ],
+            "input": {
+                "type": "option",
+                "vertical": false,
+                "options": [
+                    {
+                        "text": "Next",
+                        "value": "next",
+                        "action": "q.dialogue.set_page('page2');"
+                    }
+                ]
+            }
+        },
+        {
+            "id": "page2",
+            "speaker": "npc",
+            "lines": [
+                "I will strike a blow for tears with my fist!"
+            ],
+            "input": {
+                "type": "option",
+                "vertical": false,
+                "options": [
+                    {
+                        "text": "Next",
+                        "value": "next",
+                        "action": "q.dialogue.set_page('page3');"
+                    }
+                ]
+            }
+        },
+        {
+            "id": "page3",
+            "speaker": "npc",
+            "lines": [
+                "Hiyah, teeeeeeaaaaaaaaars!"
             ],
             "input": {
                 "type": "option",

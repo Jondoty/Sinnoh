@@ -22,7 +22,25 @@
             "id": "page2",
             "speaker": "npc",
             "lines": [
-                "The best way to raise Pokémon? ...Hmm, when it comes right down to it, isn't it all about love?"
+                "The best way to raise Pokémon?"
+            ],
+            "input": {
+                "type": "option",
+                "vertical": false,
+                "options": [
+                    {
+                        "text": "Next",
+                        "value": "next",
+                        "action": "q.dialogue.set_page('page3');"
+                    }
+                ]
+            }
+        },
+        {
+            "id": "page3",
+            "speaker": "npc",
+            "lines": [
+                "...Hmm, when it comes right down to it, isn't it all about love?"
             ],
             "input": {
                 "type": "option",

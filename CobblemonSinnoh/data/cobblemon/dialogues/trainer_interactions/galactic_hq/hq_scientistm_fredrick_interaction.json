@@ -25,7 +25,43 @@
             "id": "greeting",
             "speaker": "npc",
             "lines": [
-                "Hey, now! Our HQ is a state-of-the- art facility! A snot-nosed kid like you ought to keep your dirty hands to yourself!"
+                "Hey, now!"
+            ],
+            "input": {
+                "type": "option",
+                "vertical": false,
+                "options": [
+                    {
+                        "text": "Next",
+                        "value": "next",
+                        "action": "q.dialogue.set_page('page2');"
+                    }
+                ]
+            }
+        },
+        {
+            "id": "page2",
+            "speaker": "npc",
+            "lines": [
+                "Our HQ is a state-of-the- art facility!"
+            ],
+            "input": {
+                "type": "option",
+                "vertical": false,
+                "options": [
+                    {
+                        "text": "Next",
+                        "value": "next",
+                        "action": "q.dialogue.set_page('page3');"
+                    }
+                ]
+            }
+        },
+        {
+            "id": "page3",
+            "speaker": "npc",
+            "lines": [
+                "A snot-nosed kid like you ought to keep your dirty hands to yourself!"
             ],
             "input": {
                 "type": "option",

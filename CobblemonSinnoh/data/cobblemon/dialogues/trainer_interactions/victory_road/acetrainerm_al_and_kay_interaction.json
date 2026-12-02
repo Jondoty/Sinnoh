@@ -25,7 +25,61 @@
             "id": "greeting",
             "speaker": "npc",
             "lines": [
-                "Al: I intend to perfect my Double Battle technique. That will make me better all around. Kay: I want to improve my doubles technique as much as I can. That will improve me as a Trainer."
+                "Al: I intend to perfect my Double Battle technique."
+            ],
+            "input": {
+                "type": "option",
+                "vertical": false,
+                "options": [
+                    {
+                        "text": "Next",
+                        "value": "next",
+                        "action": "q.dialogue.set_page('page2');"
+                    }
+                ]
+            }
+        },
+        {
+            "id": "page2",
+            "speaker": "npc",
+            "lines": [
+                "That will make me better all around."
+            ],
+            "input": {
+                "type": "option",
+                "vertical": false,
+                "options": [
+                    {
+                        "text": "Next",
+                        "value": "next",
+                        "action": "q.dialogue.set_page('page3');"
+                    }
+                ]
+            }
+        },
+        {
+            "id": "page3",
+            "speaker": "npc",
+            "lines": [
+                "Kay: I want to improve my doubles technique as much as I can."
+            ],
+            "input": {
+                "type": "option",
+                "vertical": false,
+                "options": [
+                    {
+                        "text": "Next",
+                        "value": "next",
+                        "action": "q.dialogue.set_page('page4');"
+                    }
+                ]
+            }
+        },
+        {
+            "id": "page4",
+            "speaker": "npc",
+            "lines": [
+                "That will improve me as a Trainer."
             ],
             "input": {
                 "type": "option",
@@ -37,7 +91,7 @@
                         "action": [
                             "q.run_command('scoreboard players set ' + q.player.username + ' BattleStart 36');",
                             "q.run_command('execute as ' + q.player.username + ' run function sinnoh:triggers/stopsound');",
-                            "v.battle = q.npc.start_battle(q.player, 'double');"
+                            "v.battle = q.npc.start_battle(q.player);"
                         ]
                     },
                     {

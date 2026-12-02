@@ -22,7 +22,25 @@
             "id": "page2",
             "speaker": "npc",
             "lines": [
-                "I shouldn't be worried about what bikini to wear. The first thing to do is consider what Pokémon I should be using!"
+                "I shouldn't be worried about what bikini to wear."
+            ],
+            "input": {
+                "type": "option",
+                "vertical": false,
+                "options": [
+                    {
+                        "text": "Next",
+                        "value": "next",
+                        "action": "q.dialogue.set_page('page3');"
+                    }
+                ]
+            }
+        },
+        {
+            "id": "page3",
+            "speaker": "npc",
+            "lines": [
+                "The first thing to do is consider what Pokémon I should be using!"
             ],
             "input": {
                 "type": "option",

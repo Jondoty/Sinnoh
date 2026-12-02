@@ -25,7 +25,43 @@
             "id": "greeting",
             "speaker": "npc",
             "lines": [
-                "Hey there, little Trainer! You're famous among Team Galactic. The order has been issued--we get a promotion if we put you down!"
+                "Hey there, little Trainer!"
+            ],
+            "input": {
+                "type": "option",
+                "vertical": false,
+                "options": [
+                    {
+                        "text": "Next",
+                        "value": "next",
+                        "action": "q.dialogue.set_page('page2');"
+                    }
+                ]
+            }
+        },
+        {
+            "id": "page2",
+            "speaker": "npc",
+            "lines": [
+                "You're famous among Team Galactic."
+            ],
+            "input": {
+                "type": "option",
+                "vertical": false,
+                "options": [
+                    {
+                        "text": "Next",
+                        "value": "next",
+                        "action": "q.dialogue.set_page('page3');"
+                    }
+                ]
+            }
+        },
+        {
+            "id": "page3",
+            "speaker": "npc",
+            "lines": [
+                "The order has been issued--we get a promotion if we put you down!"
             ],
             "input": {
                 "type": "option",

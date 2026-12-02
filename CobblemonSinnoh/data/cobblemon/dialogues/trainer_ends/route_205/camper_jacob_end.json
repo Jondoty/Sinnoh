@@ -22,7 +22,25 @@
             "id": "page2",
             "speaker": "npc",
             "lines": [
-                "I heard that really tough Pokémon appear in Eterna Forest. I need to be more prepared than this!"
+                "I heard that really tough Pokémon appear in Eterna Forest."
+            ],
+            "input": {
+                "type": "option",
+                "vertical": false,
+                "options": [
+                    {
+                        "text": "Next",
+                        "value": "next",
+                        "action": "q.dialogue.set_page('page3');"
+                    }
+                ]
+            }
+        },
+        {
+            "id": "page3",
+            "speaker": "npc",
+            "lines": [
+                "I need to be more prepared than this!"
             ],
             "input": {
                 "type": "option",

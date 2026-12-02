@@ -25,7 +25,43 @@
             "id": "greeting",
             "speaker": "npc",
             "lines": [
-                "I can sense that your Pokémon have a lot of trust in you. You and your Pokémon... You seem to be aglow."
+                "I can sense that your Pokémon have a lot of trust in you."
+            ],
+            "input": {
+                "type": "option",
+                "vertical": false,
+                "options": [
+                    {
+                        "text": "Next",
+                        "value": "next",
+                        "action": "q.dialogue.set_page('page2');"
+                    }
+                ]
+            }
+        },
+        {
+            "id": "page2",
+            "speaker": "npc",
+            "lines": [
+                "You and your Pokémon..."
+            ],
+            "input": {
+                "type": "option",
+                "vertical": false,
+                "options": [
+                    {
+                        "text": "Next",
+                        "value": "next",
+                        "action": "q.dialogue.set_page('page3');"
+                    }
+                ]
+            }
+        },
+        {
+            "id": "page3",
+            "speaker": "npc",
+            "lines": [
+                "You seem to be aglow."
             ],
             "input": {
                 "type": "option",

@@ -25,7 +25,25 @@
             "id": "greeting",
             "speaker": "npc",
             "lines": [
-                "Did you know, I was crowned the champion of a swimsuit contest! So now, I'm trying to win a title at a Pokémon Contest!"
+                "Did you know, I was crowned the champion of a swimsuit contest!"
+            ],
+            "input": {
+                "type": "option",
+                "vertical": false,
+                "options": [
+                    {
+                        "text": "Next",
+                        "value": "next",
+                        "action": "q.dialogue.set_page('page2');"
+                    }
+                ]
+            }
+        },
+        {
+            "id": "page2",
+            "speaker": "npc",
+            "lines": [
+                "So now, I'm trying to win a title at a Pokémon Contest!"
             ],
             "input": {
                 "type": "option",

@@ -22,7 +22,25 @@
             "id": "page2",
             "speaker": "npc",
             "lines": [
-                "I've battled countless Trainers and many more Pokémon still. My spirit has been hardened from all the battles I have fought."
+                "I've battled countless Trainers and many more Pokémon still."
+            ],
+            "input": {
+                "type": "option",
+                "vertical": false,
+                "options": [
+                    {
+                        "text": "Next",
+                        "value": "next",
+                        "action": "q.dialogue.set_page('page3');"
+                    }
+                ]
+            }
+        },
+        {
+            "id": "page3",
+            "speaker": "npc",
+            "lines": [
+                "My spirit has been hardened from all the battles I have fought."
             ],
             "input": {
                 "type": "option",

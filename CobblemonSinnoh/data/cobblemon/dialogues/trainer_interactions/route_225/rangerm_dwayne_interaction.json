@@ -25,7 +25,25 @@
             "id": "greeting",
             "speaker": "npc",
             "lines": [
-                "We go on patrol to make sure there's nothing strange going on. And occasionally, we battle!"
+                "We go on patrol to make sure there's nothing strange going on."
+            ],
+            "input": {
+                "type": "option",
+                "vertical": false,
+                "options": [
+                    {
+                        "text": "Next",
+                        "value": "next",
+                        "action": "q.dialogue.set_page('page2');"
+                    }
+                ]
+            }
+        },
+        {
+            "id": "page2",
+            "speaker": "npc",
+            "lines": [
+                "And occasionally, we battle!"
             ],
             "input": {
                 "type": "option",

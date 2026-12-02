@@ -25,7 +25,25 @@
             "id": "greeting",
             "speaker": "npc",
             "lines": [
-                "Yes, I know I can surf, but I'd rather swim instead. It does seem weird, I agree."
+                "Yes, I know I can surf, but I'd rather swim instead."
+            ],
+            "input": {
+                "type": "option",
+                "vertical": false,
+                "options": [
+                    {
+                        "text": "Next",
+                        "value": "next",
+                        "action": "q.dialogue.set_page('page2');"
+                    }
+                ]
+            }
+        },
+        {
+            "id": "page2",
+            "speaker": "npc",
+            "lines": [
+                "It does seem weird, I agree."
             ],
             "input": {
                 "type": "option",

@@ -22,7 +22,25 @@
             "id": "page2",
             "speaker": "npc",
             "lines": [
-                "Our boss is a scientific genius! He will make the power of mythical Pokémon his own!"
+                "Our boss is a scientific genius!"
+            ],
+            "input": {
+                "type": "option",
+                "vertical": false,
+                "options": [
+                    {
+                        "text": "Next",
+                        "value": "next",
+                        "action": "q.dialogue.set_page('page3');"
+                    }
+                ]
+            }
+        },
+        {
+            "id": "page3",
+            "speaker": "npc",
+            "lines": [
+                "He will make the power of mythical Pokémon his own!"
             ],
             "input": {
                 "type": "option",

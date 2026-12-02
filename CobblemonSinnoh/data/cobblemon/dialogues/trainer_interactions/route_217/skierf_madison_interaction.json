@@ -25,7 +25,25 @@
             "id": "greeting",
             "speaker": "npc",
             "lines": [
-                "Rainy days make me feel blue... But the instant it starts to snow, I'm as happy as can be!"
+                "Rainy days make me feel blue..."
+            ],
+            "input": {
+                "type": "option",
+                "vertical": false,
+                "options": [
+                    {
+                        "text": "Next",
+                        "value": "next",
+                        "action": "q.dialogue.set_page('page2');"
+                    }
+                ]
+            }
+        },
+        {
+            "id": "page2",
+            "speaker": "npc",
+            "lines": [
+                "But the instant it starts to snow, I'm as happy as can be!"
             ],
             "input": {
                 "type": "option",

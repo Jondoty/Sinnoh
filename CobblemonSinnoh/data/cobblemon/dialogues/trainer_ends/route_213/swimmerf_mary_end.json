@@ -22,7 +22,25 @@
             "id": "page2",
             "speaker": "npc",
             "lines": [
-                "There aren't many sea routes that you can swim in Sinnoh. It makes me want to take a vacation in the Hoenn region."
+                "There aren't many sea routes that you can swim in Sinnoh."
+            ],
+            "input": {
+                "type": "option",
+                "vertical": false,
+                "options": [
+                    {
+                        "text": "Next",
+                        "value": "next",
+                        "action": "q.dialogue.set_page('page3');"
+                    }
+                ]
+            }
+        },
+        {
+            "id": "page3",
+            "speaker": "npc",
+            "lines": [
+                "It makes me want to take a vacation in the Hoenn region."
             ],
             "input": {
                 "type": "option",

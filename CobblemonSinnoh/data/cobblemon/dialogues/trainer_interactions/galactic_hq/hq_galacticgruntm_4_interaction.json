@@ -25,7 +25,25 @@
             "id": "greeting",
             "speaker": "npc",
             "lines": [
-                "I'm, like, this close to getting my promotion to Commander. I'll impress our great boss by making you my newest trophy!"
+                "I'm, like, this close to getting my promotion to Commander."
+            ],
+            "input": {
+                "type": "option",
+                "vertical": false,
+                "options": [
+                    {
+                        "text": "Next",
+                        "value": "next",
+                        "action": "q.dialogue.set_page('page2');"
+                    }
+                ]
+            }
+        },
+        {
+            "id": "page2",
+            "speaker": "npc",
+            "lines": [
+                "I'll impress our great boss by making you my newest trophy!"
             ],
             "input": {
                 "type": "option",

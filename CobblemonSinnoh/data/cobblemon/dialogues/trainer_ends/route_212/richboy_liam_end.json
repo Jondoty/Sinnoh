@@ -22,7 +22,61 @@
             "id": "page2",
             "speaker": "npc",
             "lines": [
-                "Wonderful! You're a marvel of a Trainer! Oh, I'll ask you not to pry into what I'm doing in the back of the mansion. This knowing wink is all you'll get out of me."
+                "Wonderful!"
+            ],
+            "input": {
+                "type": "option",
+                "vertical": false,
+                "options": [
+                    {
+                        "text": "Next",
+                        "value": "next",
+                        "action": "q.dialogue.set_page('page3');"
+                    }
+                ]
+            }
+        },
+        {
+            "id": "page3",
+            "speaker": "npc",
+            "lines": [
+                "You're a marvel of a Trainer!"
+            ],
+            "input": {
+                "type": "option",
+                "vertical": false,
+                "options": [
+                    {
+                        "text": "Next",
+                        "value": "next",
+                        "action": "q.dialogue.set_page('page4');"
+                    }
+                ]
+            }
+        },
+        {
+            "id": "page4",
+            "speaker": "npc",
+            "lines": [
+                "Oh, I'll ask you not to pry into what I'm doing in the back of the mansion."
+            ],
+            "input": {
+                "type": "option",
+                "vertical": false,
+                "options": [
+                    {
+                        "text": "Next",
+                        "value": "next",
+                        "action": "q.dialogue.set_page('page5');"
+                    }
+                ]
+            }
+        },
+        {
+            "id": "page5",
+            "speaker": "npc",
+            "lines": [
+                "This knowing wink is all you'll get out of me."
             ],
             "input": {
                 "type": "option",

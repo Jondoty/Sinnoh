@@ -22,7 +22,61 @@
             "id": "page2",
             "speaker": "npc",
             "lines": [
-                "Pat: The combination of you and your awesome Pokémon... It's the ultimate tag team! Jo: Yup, the way you battle is fantastic! You should try to take the Elite Four right now--not later!"
+                "Pat: The combination of you and your awesome Pokémon..."
+            ],
+            "input": {
+                "type": "option",
+                "vertical": false,
+                "options": [
+                    {
+                        "text": "Next",
+                        "value": "next",
+                        "action": "q.dialogue.set_page('page3');"
+                    }
+                ]
+            }
+        },
+        {
+            "id": "page3",
+            "speaker": "npc",
+            "lines": [
+                "It's the ultimate tag team!"
+            ],
+            "input": {
+                "type": "option",
+                "vertical": false,
+                "options": [
+                    {
+                        "text": "Next",
+                        "value": "next",
+                        "action": "q.dialogue.set_page('page4');"
+                    }
+                ]
+            }
+        },
+        {
+            "id": "page4",
+            "speaker": "npc",
+            "lines": [
+                "Jo: Yup, the way you battle is fantastic!"
+            ],
+            "input": {
+                "type": "option",
+                "vertical": false,
+                "options": [
+                    {
+                        "text": "Next",
+                        "value": "next",
+                        "action": "q.dialogue.set_page('page5');"
+                    }
+                ]
+            }
+        },
+        {
+            "id": "page5",
+            "speaker": "npc",
+            "lines": [
+                "You should try to take the Elite Four right now--not later!"
             ],
             "input": {
                 "type": "option",

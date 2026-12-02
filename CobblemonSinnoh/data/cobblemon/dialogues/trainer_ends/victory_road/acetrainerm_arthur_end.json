@@ -22,7 +22,25 @@
             "id": "page2",
             "speaker": "npc",
             "lines": [
-                "I'm sorry, my Pokémon team... I promise, I'll get better at this so you can get a taste of victory!"
+                "I'm sorry, my Pokémon team..."
+            ],
+            "input": {
+                "type": "option",
+                "vertical": false,
+                "options": [
+                    {
+                        "text": "Next",
+                        "value": "next",
+                        "action": "q.dialogue.set_page('page3');"
+                    }
+                ]
+            }
+        },
+        {
+            "id": "page3",
+            "speaker": "npc",
+            "lines": [
+                "I promise, I'll get better at this so you can get a taste of victory!"
             ],
             "input": {
                 "type": "option",

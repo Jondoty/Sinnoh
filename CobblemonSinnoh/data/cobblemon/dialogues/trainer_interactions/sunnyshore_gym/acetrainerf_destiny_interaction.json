@@ -25,7 +25,25 @@
             "id": "greeting",
             "speaker": "npc",
             "lines": [
-                "I'm not just looking for tough Trainers to battle. I've been battling here because I want to feel the rush!"
+                "I'm not just looking for tough Trainers to battle."
+            ],
+            "input": {
+                "type": "option",
+                "vertical": false,
+                "options": [
+                    {
+                        "text": "Next",
+                        "value": "next",
+                        "action": "q.dialogue.set_page('page2');"
+                    }
+                ]
+            }
+        },
+        {
+            "id": "page2",
+            "speaker": "npc",
+            "lines": [
+                "I've been battling here because I want to feel the rush!"
             ],
             "input": {
                 "type": "option",

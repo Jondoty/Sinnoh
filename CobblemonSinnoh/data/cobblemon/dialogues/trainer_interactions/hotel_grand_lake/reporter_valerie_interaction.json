@@ -25,7 +25,25 @@
             "id": "greeting",
             "speaker": "npc",
             "lines": [
-                "Darling Darryl, are you ready? When I take a bite, I want a close-up of my lips, all right?"
+                "Darling Darryl, are you ready?"
+            ],
+            "input": {
+                "type": "option",
+                "vertical": false,
+                "options": [
+                    {
+                        "text": "Next",
+                        "value": "next",
+                        "action": "q.dialogue.set_page('page2');"
+                    }
+                ]
+            }
+        },
+        {
+            "id": "page2",
+            "speaker": "npc",
+            "lines": [
+                "When I take a bite, I want a close-up of my lips, all right?"
             ],
             "input": {
                 "type": "option",

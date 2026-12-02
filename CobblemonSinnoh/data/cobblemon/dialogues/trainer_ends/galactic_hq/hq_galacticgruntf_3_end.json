@@ -22,7 +22,25 @@
             "id": "page2",
             "speaker": "npc",
             "lines": [
-                "In our HQ, we get around by taking warp panels. I'd like to see you figure out how they connect."
+                "In our HQ, we get around by taking warp panels."
+            ],
+            "input": {
+                "type": "option",
+                "vertical": false,
+                "options": [
+                    {
+                        "text": "Next",
+                        "value": "next",
+                        "action": "q.dialogue.set_page('page3');"
+                    }
+                ]
+            }
+        },
+        {
+            "id": "page3",
+            "speaker": "npc",
+            "lines": [
+                "I'd like to see you figure out how they connect."
             ],
             "input": {
                 "type": "option",

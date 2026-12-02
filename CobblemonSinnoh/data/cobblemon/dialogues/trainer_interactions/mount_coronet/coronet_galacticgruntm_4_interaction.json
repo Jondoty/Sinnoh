@@ -25,7 +25,25 @@
             "id": "greeting",
             "speaker": "npc",
             "lines": [
-                "Team Galactic is all powerful! Only a fool would show defiance to the mighty might of Team Galactic!"
+                "Team Galactic is all powerful!"
+            ],
+            "input": {
+                "type": "option",
+                "vertical": false,
+                "options": [
+                    {
+                        "text": "Next",
+                        "value": "next",
+                        "action": "q.dialogue.set_page('page2');"
+                    }
+                ]
+            }
+        },
+        {
+            "id": "page2",
+            "speaker": "npc",
+            "lines": [
+                "Only a fool would show defiance to the mighty might of Team Galactic!"
             ],
             "input": {
                 "type": "option",

@@ -25,7 +25,25 @@
             "id": "greeting",
             "speaker": "npc",
             "lines": [
-                "I have meditated under a waterfall to temper my spirit. Allow me to demonstrate its strength!"
+                "I have meditated under a waterfall to temper my spirit."
+            ],
+            "input": {
+                "type": "option",
+                "vertical": false,
+                "options": [
+                    {
+                        "text": "Next",
+                        "value": "next",
+                        "action": "q.dialogue.set_page('page2');"
+                    }
+                ]
+            }
+        },
+        {
+            "id": "page2",
+            "speaker": "npc",
+            "lines": [
+                "Allow me to demonstrate its strength!"
             ],
             "input": {
                 "type": "option",

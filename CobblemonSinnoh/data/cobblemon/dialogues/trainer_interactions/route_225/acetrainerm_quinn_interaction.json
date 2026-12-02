@@ -25,7 +25,25 @@
             "id": "greeting",
             "speaker": "npc",
             "lines": [
-                "I've pumped up my gang till they can't get pumped no more. They're going to school your Pokémon!"
+                "I've pumped up my gang till they can't get pumped no more."
+            ],
+            "input": {
+                "type": "option",
+                "vertical": false,
+                "options": [
+                    {
+                        "text": "Next",
+                        "value": "next",
+                        "action": "q.dialogue.set_page('page2');"
+                    }
+                ]
+            }
+        },
+        {
+            "id": "page2",
+            "speaker": "npc",
+            "lines": [
+                "They're going to school your Pokémon!"
             ],
             "input": {
                 "type": "option",

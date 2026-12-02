@@ -25,7 +25,25 @@
             "id": "greeting",
             "speaker": "npc",
             "lines": [
-                "I'm a mermaid drifting among the waves... And a high-spirited gal who battles with Pokémon!"
+                "I'm a mermaid drifting among the waves..."
+            ],
+            "input": {
+                "type": "option",
+                "vertical": false,
+                "options": [
+                    {
+                        "text": "Next",
+                        "value": "next",
+                        "action": "q.dialogue.set_page('page2');"
+                    }
+                ]
+            }
+        },
+        {
+            "id": "page2",
+            "speaker": "npc",
+            "lines": [
+                "And a high-spirited gal who battles with Pokémon!"
             ],
             "input": {
                 "type": "option",

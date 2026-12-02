@@ -22,7 +22,25 @@
             "id": "page2",
             "speaker": "npc",
             "lines": [
-                "If I had the power of premonition, I'd be a terror on the markets. But you know that's not really possible."
+                "If I had the power of premonition, I'd be a terror on the markets."
+            ],
+            "input": {
+                "type": "option",
+                "vertical": false,
+                "options": [
+                    {
+                        "text": "Next",
+                        "value": "next",
+                        "action": "q.dialogue.set_page('page3');"
+                    }
+                ]
+            }
+        },
+        {
+            "id": "page3",
+            "speaker": "npc",
+            "lines": [
+                "But you know that's not really possible."
             ],
             "input": {
                 "type": "option",

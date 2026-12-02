@@ -25,7 +25,43 @@
             "id": "greeting",
             "speaker": "npc",
             "lines": [
-                "Matt: Uhohoho! I'll show y'all how tightly I've bonded with my daughter! Ava: I can get away with slacking off if I have my Pokémon out!"
+                "Matt: Uhohoho!"
+            ],
+            "input": {
+                "type": "option",
+                "vertical": false,
+                "options": [
+                    {
+                        "text": "Next",
+                        "value": "next",
+                        "action": "q.dialogue.set_page('page2');"
+                    }
+                ]
+            }
+        },
+        {
+            "id": "page2",
+            "speaker": "npc",
+            "lines": [
+                "I'll show y'all how tightly I've bonded with my daughter!"
+            ],
+            "input": {
+                "type": "option",
+                "vertical": false,
+                "options": [
+                    {
+                        "text": "Next",
+                        "value": "next",
+                        "action": "q.dialogue.set_page('page3');"
+                    }
+                ]
+            }
+        },
+        {
+            "id": "page3",
+            "speaker": "npc",
+            "lines": [
+                "Ava: I can get away with slacking off if I have my Pokémon out!"
             ],
             "input": {
                 "type": "option",
@@ -37,7 +73,7 @@
                         "action": [
                             "q.run_command('scoreboard players set ' + q.player.username + ' BattleStart 36');",
                             "q.run_command('execute as ' + q.player.username + ' run function sinnoh:triggers/stopsound');",
-                            "v.battle = q.npc.start_battle(q.player, 'double');"
+                            "v.battle = q.npc.start_battle(q.player);"
                         ]
                     },
                     {

@@ -25,7 +25,25 @@
             "id": "greeting",
             "speaker": "npc",
             "lines": [
-                "Let's savor this extravagant meal and think of what it represents. We can use that as motivation to keep winning at life!"
+                "Let's savor this extravagant meal and think of what it represents."
+            ],
+            "input": {
+                "type": "option",
+                "vertical": false,
+                "options": [
+                    {
+                        "text": "Next",
+                        "value": "next",
+                        "action": "q.dialogue.set_page('page2');"
+                    }
+                ]
+            }
+        },
+        {
+            "id": "page2",
+            "speaker": "npc",
+            "lines": [
+                "We can use that as motivation to keep winning at life!"
             ],
             "input": {
                 "type": "option",

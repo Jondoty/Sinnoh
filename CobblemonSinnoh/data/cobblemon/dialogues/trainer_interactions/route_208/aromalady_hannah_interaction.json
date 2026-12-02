@@ -25,7 +25,25 @@
             "id": "greeting",
             "speaker": "npc",
             "lines": [
-                "Oh, you want to have a battle? I was meaning to enter a Contest, but beating you won't take long..."
+                "Oh, you want to have a battle?"
+            ],
+            "input": {
+                "type": "option",
+                "vertical": false,
+                "options": [
+                    {
+                        "text": "Next",
+                        "value": "next",
+                        "action": "q.dialogue.set_page('page2');"
+                    }
+                ]
+            }
+        },
+        {
+            "id": "page2",
+            "speaker": "npc",
+            "lines": [
+                "I was meaning to enter a Contest, but beating you won't take long..."
             ],
             "input": {
                 "type": "option",

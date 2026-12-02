@@ -22,7 +22,43 @@
             "id": "page2",
             "speaker": "npc",
             "lines": [
-                "It seems to me, there's this certain image that goes with a Dragon Tamer. But me, I'd much sooner take it easy, take it slow, and take it my own way. I figure there's more than my style that I need to work on first."
+                "It seems to me, there's this certain image that goes with a Dragon Tamer."
+            ],
+            "input": {
+                "type": "option",
+                "vertical": false,
+                "options": [
+                    {
+                        "text": "Next",
+                        "value": "next",
+                        "action": "q.dialogue.set_page('page3');"
+                    }
+                ]
+            }
+        },
+        {
+            "id": "page3",
+            "speaker": "npc",
+            "lines": [
+                "But me, I'd much sooner take it easy, take it slow, and take it my own way."
+            ],
+            "input": {
+                "type": "option",
+                "vertical": false,
+                "options": [
+                    {
+                        "text": "Next",
+                        "value": "next",
+                        "action": "q.dialogue.set_page('page4');"
+                    }
+                ]
+            }
+        },
+        {
+            "id": "page4",
+            "speaker": "npc",
+            "lines": [
+                "I figure there's more than my style that I need to work on first."
             ],
             "input": {
                 "type": "option",

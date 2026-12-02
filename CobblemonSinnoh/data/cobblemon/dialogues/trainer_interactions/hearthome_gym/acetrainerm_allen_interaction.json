@@ -25,7 +25,25 @@
             "id": "greeting",
             "speaker": "npc",
             "lines": [
-                "What, were you just dawdling around hoping I'd notice you for a battle? You know you're going to get whupped here, don't you?"
+                "What, were you just dawdling around hoping I'd notice you for a battle?"
+            ],
+            "input": {
+                "type": "option",
+                "vertical": false,
+                "options": [
+                    {
+                        "text": "Next",
+                        "value": "next",
+                        "action": "q.dialogue.set_page('page2');"
+                    }
+                ]
+            }
+        },
+        {
+            "id": "page2",
+            "speaker": "npc",
+            "lines": [
+                "You know you're going to get whupped here, don't you?"
             ],
             "input": {
                 "type": "option",

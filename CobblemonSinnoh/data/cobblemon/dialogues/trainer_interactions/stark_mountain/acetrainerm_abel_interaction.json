@@ -25,7 +25,25 @@
             "id": "greeting",
             "speaker": "npc",
             "lines": [
-                "The Trainers and Pokémon that gather here aren't pushovers. They all have tricks up their sleeves!"
+                "The Trainers and Pokémon that gather here aren't pushovers."
+            ],
+            "input": {
+                "type": "option",
+                "vertical": false,
+                "options": [
+                    {
+                        "text": "Next",
+                        "value": "next",
+                        "action": "q.dialogue.set_page('page2');"
+                    }
+                ]
+            }
+        },
+        {
+            "id": "page2",
+            "speaker": "npc",
+            "lines": [
+                "They all have tricks up their sleeves!"
             ],
             "input": {
                 "type": "option",

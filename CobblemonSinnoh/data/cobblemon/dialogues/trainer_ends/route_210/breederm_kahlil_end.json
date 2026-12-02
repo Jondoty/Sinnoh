@@ -22,7 +22,25 @@
             "id": "page2",
             "speaker": "npc",
             "lines": [
-                "The Veilstone Department Store is pretty impressive! Did you know they even sell Poffins?"
+                "The Veilstone Department Store is pretty impressive!"
+            ],
+            "input": {
+                "type": "option",
+                "vertical": false,
+                "options": [
+                    {
+                        "text": "Next",
+                        "value": "next",
+                        "action": "q.dialogue.set_page('page3');"
+                    }
+                ]
+            }
+        },
+        {
+            "id": "page3",
+            "speaker": "npc",
+            "lines": [
+                "Did you know they even sell Poffins?"
             ],
             "input": {
                 "type": "option",

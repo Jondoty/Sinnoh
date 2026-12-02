@@ -22,7 +22,25 @@
             "id": "page2",
             "speaker": "npc",
             "lines": [
-                "I grew up together with Felix and my team, right from my childhood. All our memories, we've always shared them."
+                "I grew up together with Felix and my team, right from my childhood."
+            ],
+            "input": {
+                "type": "option",
+                "vertical": false,
+                "options": [
+                    {
+                        "text": "Next",
+                        "value": "next",
+                        "action": "q.dialogue.set_page('page3');"
+                    }
+                ]
+            }
+        },
+        {
+            "id": "page3",
+            "speaker": "npc",
+            "lines": [
+                "All our memories, we've always shared them."
             ],
             "input": {
                 "type": "option",

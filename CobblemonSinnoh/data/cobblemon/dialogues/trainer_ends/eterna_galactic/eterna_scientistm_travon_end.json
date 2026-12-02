@@ -22,7 +22,43 @@
             "id": "page2",
             "speaker": "npc",
             "lines": [
-                "I'm willing to do anything to get ahead in Team Galactic. One day you'll see what we are all about. It's wonder, compassion, splendor, humor, power, awe, and tragedy!"
+                "I'm willing to do anything to get ahead in Team Galactic."
+            ],
+            "input": {
+                "type": "option",
+                "vertical": false,
+                "options": [
+                    {
+                        "text": "Next",
+                        "value": "next",
+                        "action": "q.dialogue.set_page('page3');"
+                    }
+                ]
+            }
+        },
+        {
+            "id": "page3",
+            "speaker": "npc",
+            "lines": [
+                "One day you'll see what we are all about."
+            ],
+            "input": {
+                "type": "option",
+                "vertical": false,
+                "options": [
+                    {
+                        "text": "Next",
+                        "value": "next",
+                        "action": "q.dialogue.set_page('page4');"
+                    }
+                ]
+            }
+        },
+        {
+            "id": "page4",
+            "speaker": "npc",
+            "lines": [
+                "It's wonder, compassion, splendor, humor, power, awe, and tragedy!"
             ],
             "input": {
                 "type": "option",

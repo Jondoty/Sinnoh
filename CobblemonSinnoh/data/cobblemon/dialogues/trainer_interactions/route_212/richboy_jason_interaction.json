@@ -25,7 +25,25 @@
             "id": "greeting",
             "speaker": "npc",
             "lines": [
-                "My Pokémon sleeps in a bed I got from overseas. I'm very well off, if you haven't noticed!"
+                "My Pokémon sleeps in a bed I got from overseas."
+            ],
+            "input": {
+                "type": "option",
+                "vertical": false,
+                "options": [
+                    {
+                        "text": "Next",
+                        "value": "next",
+                        "action": "q.dialogue.set_page('page2');"
+                    }
+                ]
+            }
+        },
+        {
+            "id": "page2",
+            "speaker": "npc",
+            "lines": [
+                "I'm very well off, if you haven't noticed!"
             ],
             "input": {
                 "type": "option",

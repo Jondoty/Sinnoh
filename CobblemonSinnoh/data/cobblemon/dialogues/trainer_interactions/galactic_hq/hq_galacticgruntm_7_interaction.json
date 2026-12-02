@@ -25,7 +25,25 @@
             "id": "greeting",
             "speaker": "npc",
             "lines": [
-                "Having fun scampering around our HQ, you sneaky intruder? Your trail blazing will go out in a blaze of glory right now!"
+                "Having fun scampering around our HQ, you sneaky intruder?"
+            ],
+            "input": {
+                "type": "option",
+                "vertical": false,
+                "options": [
+                    {
+                        "text": "Next",
+                        "value": "next",
+                        "action": "q.dialogue.set_page('page2');"
+                    }
+                ]
+            }
+        },
+        {
+            "id": "page2",
+            "speaker": "npc",
+            "lines": [
+                "Your trail blazing will go out in a blaze of glory right now!"
             ],
             "input": {
                 "type": "option",

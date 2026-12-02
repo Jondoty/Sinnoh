@@ -22,7 +22,25 @@
             "id": "page2",
             "speaker": "npc",
             "lines": [
-                "Don't get me wrong, it's not as if I don't like mountain men. But, you know, my most favorite kind of guy looks great with Pokémon!"
+                "Don't get me wrong, it's not as if I don't like mountain men."
+            ],
+            "input": {
+                "type": "option",
+                "vertical": false,
+                "options": [
+                    {
+                        "text": "Next",
+                        "value": "next",
+                        "action": "q.dialogue.set_page('page3');"
+                    }
+                ]
+            }
+        },
+        {
+            "id": "page3",
+            "speaker": "npc",
+            "lines": [
+                "But, you know, my most favorite kind of guy looks great with Pokémon!"
             ],
             "input": {
                 "type": "option",

@@ -25,7 +25,61 @@
             "id": "greeting",
             "speaker": "npc",
             "lines": [
-                "Ty: You're not supposed to intrude on my time with Sue! Sue: Huh? You want to battle with me? I will if I can team with Ty!"
+                "Ty: You're not supposed to intrude on my time with Sue!"
+            ],
+            "input": {
+                "type": "option",
+                "vertical": false,
+                "options": [
+                    {
+                        "text": "Next",
+                        "value": "next",
+                        "action": "q.dialogue.set_page('page2');"
+                    }
+                ]
+            }
+        },
+        {
+            "id": "page2",
+            "speaker": "npc",
+            "lines": [
+                "Sue: Huh?"
+            ],
+            "input": {
+                "type": "option",
+                "vertical": false,
+                "options": [
+                    {
+                        "text": "Next",
+                        "value": "next",
+                        "action": "q.dialogue.set_page('page3');"
+                    }
+                ]
+            }
+        },
+        {
+            "id": "page3",
+            "speaker": "npc",
+            "lines": [
+                "You want to battle with me?"
+            ],
+            "input": {
+                "type": "option",
+                "vertical": false,
+                "options": [
+                    {
+                        "text": "Next",
+                        "value": "next",
+                        "action": "q.dialogue.set_page('page4');"
+                    }
+                ]
+            }
+        },
+        {
+            "id": "page4",
+            "speaker": "npc",
+            "lines": [
+                "I will if I can team with Ty!"
             ],
             "input": {
                 "type": "option",
@@ -37,7 +91,7 @@
                         "action": [
                             "q.run_command('scoreboard players set ' + q.player.username + ' BattleStart 36');",
                             "q.run_command('execute as ' + q.player.username + ' run function sinnoh:triggers/stopsound');",
-                            "v.battle = q.npc.start_battle(q.player, 'double');"
+                            "v.battle = q.npc.start_battle(q.player);"
                         ]
                     },
                     {

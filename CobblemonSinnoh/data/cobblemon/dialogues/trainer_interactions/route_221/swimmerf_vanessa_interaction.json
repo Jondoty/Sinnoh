@@ -25,7 +25,25 @@
             "id": "greeting",
             "speaker": "npc",
             "lines": [
-                "One thing about Water-type Pokémon: There's a huge variety! I'll show you the Water-type Pokémon I chose and why I'm so proud of them!"
+                "One thing about Water-type Pokémon: There's a huge variety!"
+            ],
+            "input": {
+                "type": "option",
+                "vertical": false,
+                "options": [
+                    {
+                        "text": "Next",
+                        "value": "next",
+                        "action": "q.dialogue.set_page('page2');"
+                    }
+                ]
+            }
+        },
+        {
+            "id": "page2",
+            "speaker": "npc",
+            "lines": [
+                "I'll show you the Water-type Pokémon I chose and why I'm so proud of them!"
             ],
             "input": {
                 "type": "option",

@@ -22,7 +22,25 @@
             "id": "page2",
             "speaker": "npc",
             "lines": [
-                "The mythical Pokémon that sleeps deep in a volcano... Could it be a dragon Pokémon?"
+                "The mythical Pokémon that sleeps deep in a volcano..."
+            ],
+            "input": {
+                "type": "option",
+                "vertical": false,
+                "options": [
+                    {
+                        "text": "Next",
+                        "value": "next",
+                        "action": "q.dialogue.set_page('page3');"
+                    }
+                ]
+            }
+        },
+        {
+            "id": "page3",
+            "speaker": "npc",
+            "lines": [
+                "Could it be a dragon Pokémon?"
             ],
             "input": {
                 "type": "option",

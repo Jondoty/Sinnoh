@@ -25,7 +25,25 @@
             "id": "greeting",
             "speaker": "npc",
             "lines": [
-                "Outdoor fishing for the win! Shouting doesn't help my fishing any, but shout I must!"
+                "Outdoor fishing for the win!"
+            ],
+            "input": {
+                "type": "option",
+                "vertical": false,
+                "options": [
+                    {
+                        "text": "Next",
+                        "value": "next",
+                        "action": "q.dialogue.set_page('page2');"
+                    }
+                ]
+            }
+        },
+        {
+            "id": "page2",
+            "speaker": "npc",
+            "lines": [
+                "Shouting doesn't help my fishing any, but shout I must!"
             ],
             "input": {
                 "type": "option",

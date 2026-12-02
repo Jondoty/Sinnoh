@@ -22,7 +22,25 @@
             "id": "page2",
             "speaker": "npc",
             "lines": [
-                "Keep out of the grass or dodge the eyes of Trainers...? I always have a tough time choosing."
+                "Keep out of the grass or dodge the eyes of Trainers...?"
+            ],
+            "input": {
+                "type": "option",
+                "vertical": false,
+                "options": [
+                    {
+                        "text": "Next",
+                        "value": "next",
+                        "action": "q.dialogue.set_page('page3');"
+                    }
+                ]
+            }
+        },
+        {
+            "id": "page3",
+            "speaker": "npc",
+            "lines": [
+                "I always have a tough time choosing."
             ],
             "input": {
                 "type": "option",

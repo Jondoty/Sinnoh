@@ -22,7 +22,25 @@
             "id": "page2",
             "speaker": "npc",
             "lines": [
-                "Gourmet dining in restaurants and exhilarating Pokémon battles... There is so much contentment in my life!"
+                "Gourmet dining in restaurants and exhilarating Pokémon battles..."
+            ],
+            "input": {
+                "type": "option",
+                "vertical": false,
+                "options": [
+                    {
+                        "text": "Next",
+                        "value": "next",
+                        "action": "q.dialogue.set_page('page3');"
+                    }
+                ]
+            }
+        },
+        {
+            "id": "page3",
+            "speaker": "npc",
+            "lines": [
+                "There is so much contentment in my life!"
             ],
             "input": {
                 "type": "option",

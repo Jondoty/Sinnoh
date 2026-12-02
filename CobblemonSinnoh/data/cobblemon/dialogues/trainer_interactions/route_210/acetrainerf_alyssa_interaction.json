@@ -25,7 +25,25 @@
             "id": "greeting",
             "speaker": "npc",
             "lines": [
-                "As an Ace Trainer, I have to take battles in stride. I need to stay cool and calm whether I win or lose."
+                "As an Ace Trainer, I have to take battles in stride."
+            ],
+            "input": {
+                "type": "option",
+                "vertical": false,
+                "options": [
+                    {
+                        "text": "Next",
+                        "value": "next",
+                        "action": "q.dialogue.set_page('page2');"
+                    }
+                ]
+            }
+        },
+        {
+            "id": "page2",
+            "speaker": "npc",
+            "lines": [
+                "I need to stay cool and calm whether I win or lose."
             ],
             "input": {
                 "type": "option",

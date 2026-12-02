@@ -25,7 +25,25 @@
             "id": "greeting",
             "speaker": "npc",
             "lines": [
-                "Are you going to the Pal Park, too? For you, I'm willing to show off my prized Pokémon!"
+                "Are you going to the Pal Park, too?"
+            ],
+            "input": {
+                "type": "option",
+                "vertical": false,
+                "options": [
+                    {
+                        "text": "Next",
+                        "value": "next",
+                        "action": "q.dialogue.set_page('page2');"
+                    }
+                ]
+            }
+        },
+        {
+            "id": "page2",
+            "speaker": "npc",
+            "lines": [
+                "For you, I'm willing to show off my prized Pokémon!"
             ],
             "input": {
                 "type": "option",

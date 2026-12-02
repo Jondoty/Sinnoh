@@ -22,7 +22,25 @@
             "id": "page2",
             "speaker": "npc",
             "lines": [
-                "Dig for Fossils in the Underground. The mining museum might be able to bring back the ancient Pokémon!"
+                "Dig for Fossils in the Underground."
+            ],
+            "input": {
+                "type": "option",
+                "vertical": false,
+                "options": [
+                    {
+                        "text": "Next",
+                        "value": "next",
+                        "action": "q.dialogue.set_page('page3');"
+                    }
+                ]
+            }
+        },
+        {
+            "id": "page3",
+            "speaker": "npc",
+            "lines": [
+                "The mining museum might be able to bring back the ancient Pokémon!"
             ],
             "input": {
                 "type": "option",

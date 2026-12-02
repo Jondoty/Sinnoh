@@ -25,7 +25,25 @@
             "id": "greeting",
             "speaker": "npc",
             "lines": [
-                "In deep tunnels and caves, there're a couple things you're sure to see. Zubat and Ruin Maniacs!"
+                "In deep tunnels and caves, there're a couple things you're sure to see."
+            ],
+            "input": {
+                "type": "option",
+                "vertical": false,
+                "options": [
+                    {
+                        "text": "Next",
+                        "value": "next",
+                        "action": "q.dialogue.set_page('page2');"
+                    }
+                ]
+            }
+        },
+        {
+            "id": "page2",
+            "speaker": "npc",
+            "lines": [
+                "Zubat and Ruin Maniacs!"
             ],
             "input": {
                 "type": "option",

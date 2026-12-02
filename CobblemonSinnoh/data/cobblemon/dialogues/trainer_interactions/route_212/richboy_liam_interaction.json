@@ -25,7 +25,25 @@
             "id": "greeting",
             "speaker": "npc",
             "lines": [
-                "A Trainer would come here and pull me into a battle...? I never expected this, but I may as well enjoy it, don't you think?"
+                "A Trainer would come here and pull me into a battle...?"
+            ],
+            "input": {
+                "type": "option",
+                "vertical": false,
+                "options": [
+                    {
+                        "text": "Next",
+                        "value": "next",
+                        "action": "q.dialogue.set_page('page2');"
+                    }
+                ]
+            }
+        },
+        {
+            "id": "page2",
+            "speaker": "npc",
+            "lines": [
+                "I never expected this, but I may as well enjoy it, don't you think?"
             ],
             "input": {
                 "type": "option",

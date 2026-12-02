@@ -25,7 +25,25 @@
             "id": "greeting",
             "speaker": "npc",
             "lines": [
-                "We spend all our time battling in the blizzards of Snowpoint City. We'll show you how it's toughened us up!"
+                "We spend all our time battling in the blizzards of Snowpoint City."
+            ],
+            "input": {
+                "type": "option",
+                "vertical": false,
+                "options": [
+                    {
+                        "text": "Next",
+                        "value": "next",
+                        "action": "q.dialogue.set_page('page2');"
+                    }
+                ]
+            }
+        },
+        {
+            "id": "page2",
+            "speaker": "npc",
+            "lines": [
+                "We'll show you how it's toughened us up!"
             ],
             "input": {
                 "type": "option",

@@ -25,7 +25,25 @@
             "id": "greeting",
             "speaker": "npc",
             "lines": [
-                "My body isn't the only thing I work on toughening up here. I also work on my Pokémon and my spirit!"
+                "My body isn't the only thing I work on toughening up here."
+            ],
+            "input": {
+                "type": "option",
+                "vertical": false,
+                "options": [
+                    {
+                        "text": "Next",
+                        "value": "next",
+                        "action": "q.dialogue.set_page('page2');"
+                    }
+                ]
+            }
+        },
+        {
+            "id": "page2",
+            "speaker": "npc",
+            "lines": [
+                "I also work on my Pokémon and my spirit!"
             ],
             "input": {
                 "type": "option",

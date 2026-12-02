@@ -25,7 +25,25 @@
             "id": "greeting",
             "speaker": "npc",
             "lines": [
-                "We are acquiring Pokémon for a most astonishing undertaking! Your meddling won't be tolerated!"
+                "We are acquiring Pokémon for a most astonishing undertaking!"
+            ],
+            "input": {
+                "type": "option",
+                "vertical": false,
+                "options": [
+                    {
+                        "text": "Next",
+                        "value": "next",
+                        "action": "q.dialogue.set_page('page2');"
+                    }
+                ]
+            }
+        },
+        {
+            "id": "page2",
+            "speaker": "npc",
+            "lines": [
+                "Your meddling won't be tolerated!"
             ],
             "input": {
                 "type": "option",

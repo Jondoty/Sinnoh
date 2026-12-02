@@ -25,7 +25,25 @@
             "id": "greeting",
             "speaker": "npc",
             "lines": [
-                "An ace has the knowledge and experience of battling at high levels. I'll demonstrate what that means to a noob like you!"
+                "An ace has the knowledge and experience of battling at high levels."
+            ],
+            "input": {
+                "type": "option",
+                "vertical": false,
+                "options": [
+                    {
+                        "text": "Next",
+                        "value": "next",
+                        "action": "q.dialogue.set_page('page2');"
+                    }
+                ]
+            }
+        },
+        {
+            "id": "page2",
+            "speaker": "npc",
+            "lines": [
+                "I'll demonstrate what that means to a noob like you!"
             ],
             "input": {
                 "type": "option",

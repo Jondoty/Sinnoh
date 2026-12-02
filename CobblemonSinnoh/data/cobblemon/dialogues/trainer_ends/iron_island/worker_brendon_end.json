@@ -22,7 +22,25 @@
             "id": "page2",
             "speaker": "npc",
             "lines": [
-                "They were going to close this place up so no one could get in. But, they left it open so people and Pokémon can get together here."
+                "They were going to close this place up so no one could get in."
+            ],
+            "input": {
+                "type": "option",
+                "vertical": false,
+                "options": [
+                    {
+                        "text": "Next",
+                        "value": "next",
+                        "action": "q.dialogue.set_page('page3');"
+                    }
+                ]
+            }
+        },
+        {
+            "id": "page3",
+            "speaker": "npc",
+            "lines": [
+                "But, they left it open so people and Pokémon can get together here."
             ],
             "input": {
                 "type": "option",

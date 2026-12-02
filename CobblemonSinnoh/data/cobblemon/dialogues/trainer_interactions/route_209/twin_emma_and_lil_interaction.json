@@ -25,7 +25,25 @@
             "id": "greeting",
             "speaker": "npc",
             "lines": [
-                "Emma: We're tough because we battle together! Emma: When I battle with Lil, we shouldn't lose!"
+                "Emma: We're tough because we battle together!"
+            ],
+            "input": {
+                "type": "option",
+                "vertical": false,
+                "options": [
+                    {
+                        "text": "Next",
+                        "value": "next",
+                        "action": "q.dialogue.set_page('page2');"
+                    }
+                ]
+            }
+        },
+        {
+            "id": "page2",
+            "speaker": "npc",
+            "lines": [
+                "Emma: When I battle with Lil, we shouldn't lose!"
             ],
             "input": {
                 "type": "option",
@@ -37,7 +55,7 @@
                         "action": [
                             "q.run_command('scoreboard players set ' + q.player.username + ' BattleStart 36');",
                             "q.run_command('execute as ' + q.player.username + ' run function sinnoh:triggers/stopsound');",
-                            "v.battle = q.npc.start_battle(q.player, 'double');"
+                            "v.battle = q.npc.start_battle(q.player);"
                         ]
                     },
                     {

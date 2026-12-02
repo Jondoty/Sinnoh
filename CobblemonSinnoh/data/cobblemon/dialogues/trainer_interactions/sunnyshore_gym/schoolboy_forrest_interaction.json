@@ -25,7 +25,25 @@
             "id": "greeting",
             "speaker": "npc",
             "lines": [
-                "This is the toughest Gym in Sinnoh. That's why I'm here--to learn the best battle techniques around!"
+                "This is the toughest Gym in Sinnoh."
+            ],
+            "input": {
+                "type": "option",
+                "vertical": false,
+                "options": [
+                    {
+                        "text": "Next",
+                        "value": "next",
+                        "action": "q.dialogue.set_page('page2');"
+                    }
+                ]
+            }
+        },
+        {
+            "id": "page2",
+            "speaker": "npc",
+            "lines": [
+                "That's why I'm here--to learn the best battle techniques around!"
             ],
             "input": {
                 "type": "option",

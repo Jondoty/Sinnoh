@@ -25,7 +25,25 @@
             "id": "greeting",
             "speaker": "npc",
             "lines": [
-                "Your Pokémon doesn't seem to be tiring at all from carrying you on its back. Let me see how strong it is!"
+                "Your Pokémon doesn't seem to be tiring at all from carrying you on its back."
+            ],
+            "input": {
+                "type": "option",
+                "vertical": false,
+                "options": [
+                    {
+                        "text": "Next",
+                        "value": "next",
+                        "action": "q.dialogue.set_page('page2');"
+                    }
+                ]
+            }
+        },
+        {
+            "id": "page2",
+            "speaker": "npc",
+            "lines": [
+                "Let me see how strong it is!"
             ],
             "input": {
                 "type": "option",

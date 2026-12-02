@@ -22,7 +22,25 @@
             "id": "page2",
             "speaker": "npc",
             "lines": [
-                "I just wanted to have a picnic under the Cycling Road. I didn't think I would get lost in a place like this..."
+                "I just wanted to have a picnic under the Cycling Road."
+            ],
+            "input": {
+                "type": "option",
+                "vertical": false,
+                "options": [
+                    {
+                        "text": "Next",
+                        "value": "next",
+                        "action": "q.dialogue.set_page('page3');"
+                    }
+                ]
+            }
+        },
+        {
+            "id": "page3",
+            "speaker": "npc",
+            "lines": [
+                "I didn't think I would get lost in a place like this..."
             ],
             "input": {
                 "type": "option",

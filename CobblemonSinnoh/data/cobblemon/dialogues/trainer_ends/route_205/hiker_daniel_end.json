@@ -22,7 +22,25 @@
             "id": "page2",
             "speaker": "npc",
             "lines": [
-                "You can find the same kinds of Pokémon in all sorts of places. There's no law saying a Hiker can't go searching off in the mountains!"
+                "You can find the same kinds of Pokémon in all sorts of places."
+            ],
+            "input": {
+                "type": "option",
+                "vertical": false,
+                "options": [
+                    {
+                        "text": "Next",
+                        "value": "next",
+                        "action": "q.dialogue.set_page('page3');"
+                    }
+                ]
+            }
+        },
+        {
+            "id": "page3",
+            "speaker": "npc",
+            "lines": [
+                "There's no law saying a Hiker can't go searching off in the mountains!"
             ],
             "input": {
                 "type": "option",
