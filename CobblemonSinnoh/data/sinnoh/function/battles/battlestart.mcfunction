@@ -129,6 +129,13 @@ execute as @s[tag=!RadioOff,scores={BattleStart=36}] run playsound battle_traine
 execute as @s[tag=!RadioOff,scores={BattleStart=36}] run scoreboard players set @s MusicCooldown 264
 
 
+
+#Some specific logic for if players are in water, but not in the underwater areas. If surrounded by water, make a lilypad under them.
+execute as @s[scores={BattleStart=36}] at @s if block ~ ~ ~ water run tag @s[y=62,dy=10] add WaterBattle
+execute as @s[scores={BattleStart=36},tag=WaterBattle] at @s run tp @s ~ 66.5 ~ ~ ~15
+execute as @s[scores={BattleStart=36},tag=WaterBattle] at @s if block ~ ~ ~ air run setblock ~ ~ ~ minecraft:lily_pad
+execute as @s[scores={BattleStart=36},tag=WaterBattle] run tag @s remove WaterBattle
+
 #----------------------------------------------------------------------------
 #Wild Battles
 

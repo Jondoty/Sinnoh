@@ -41,6 +41,10 @@ execute as @s[tag=!RadioOff,scores={BattleEnd=6}] run playsound win_wild record 
 execute as @s[tag=!RadioOff,scores={BattleEnd=6}] run scoreboard players set @s MusicCooldown 13
 
 
+#If the player is in a trainer battle and wins, fills lilypads around them with air to return back to the sea
+execute as @s[scores={BattleEnd=1}] at @s run fill ~20 65 ~20 ~-20 66 ~-20 air replace minecraft:lily_pad
+
+
 #Story-beat activations here
 
 
