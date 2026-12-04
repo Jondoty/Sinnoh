@@ -1,0 +1,9 @@
+Enable a follower with
+/data merge entity @n[type=cobblemon:npc] {Behaviours: ["cobblemon:follow_trail"], BehavioursAreCustom: 1b}
+
+Disable with
+/data merge entity @n[type=cobblemon:npc] {Behaviours: [], BehavioursAreCustom: 0b}
+
+They do not go down portal blocks like Iron Island, so some sort of /tp @e[distance=..30,Name=Riley] when the player does
+
+https://bulbapedia.bulbagarden.net/wiki/Stat_Trainers

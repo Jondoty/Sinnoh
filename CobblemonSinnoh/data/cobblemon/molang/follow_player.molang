@@ -1,0 +1,131 @@
+math.mod(q.entity.world.game_time, 2) == 0 ? {
+  t.players = q.entity.get_nearby_entities(48);
+  t.found = 0;
+  for_each(t.p, t.players, {
+    (t.p.username && !t.found) ? { t.px = t.p.x; t.py = t.p.y; t.pz = t.p.z; t.found = 1; };
+  });
+  t.found ? {
+    t.changed = 0;
+    t.dx = t.px - v.lx; t.dy = t.py - v.ly; t.dz = t.pz - v.lz;
+    t.moved = t.dx*t.dx + t.dy*t.dy + t.dz*t.dz;
+    (v.queue_ready != 1 || t.moved > 100) ? {
+      v.n = 0; v.lx = t.px; v.ly = t.py; v.lz = t.pz;
+      v.x0 = t.px; v.y0 = t.py; v.z0 = t.pz;
+      v.n = 1; v.queue_ready = 1; t.moved = 0; t.changed = 1;
+    };
+    t.pop = 0;
+    v.n > 0 ? {
+      q.entity.distance_to_pos(v.x0, v.y0, v.z0) < 2.5 ? { t.pop = 1; };
+      (!q.entity.has_walk_target() && q.entity.distance_to_pos(v.x0, v.y0, v.z0) < 3) ? { t.pop = 1; };
+    };
+    v.n > 1 ? {
+      t.ax = v.x1 - v.x0; t.ay = v.y1 - v.y0; t.az = v.z1 - v.z0;
+      t.seg = math.sqrt(t.ax*t.ax + t.ay*t.ay + t.az*t.az);
+      (q.entity.distance_to_pos(v.x0, v.y0, v.z0) < 3 && q.entity.distance_to_pos(v.x1, v.y1, v.z1) < t.seg) ? { t.pop = 1; };
+    };
+    t.moved >= 6.25 ? {
+      v.n >= 8 ? { t.pop = 1; };
+    };
+    t.pop ? {
+      v.x0 = v.x1; v.y0 = v.y1; v.z0 = v.z1;
+      v.x1 = v.x2; v.y1 = v.y2; v.z1 = v.z2;
+      v.x2 = v.x3; v.y2 = v.y3; v.z2 = v.z3;
+      v.x3 = v.x4; v.y3 = v.y4; v.z3 = v.z4;
+      v.x4 = v.x5; v.y4 = v.y5; v.z4 = v.z5;
+      v.x5 = v.x6; v.y5 = v.y6; v.z5 = v.z6;
+      v.x6 = v.x7; v.y6 = v.y7; v.z6 = v.z7;
+      v.n = v.n - 1; t.changed = 1;
+    };
+    t.moved >= 6.25 ? {
+      t.merged = 0;
+      v.n == 2 ? {
+        t.ux = t.px - v.x0; t.uz = t.pz - v.z0;
+        t.wx = v.x1 - v.x0; t.wz = v.z1 - v.z0;
+        t.len = math.sqrt(t.ux*t.ux + t.uz*t.uz);
+        (t.len > 0.1 && t.len < 8 && math.abs(t.ux*t.wz - t.uz*t.wx) < 0.5 * t.len && math.abs(t.py - v.y1) < 0.5 && math.abs(v.y1 - v.y0) < 0.5) ? {
+          v.x1 = t.px; v.y1 = t.py; v.z1 = t.pz; t.merged = 1;
+        };
+      };
+      v.n == 3 ? {
+        t.ux = t.px - v.x1; t.uz = t.pz - v.z1;
+        t.wx = v.x2 - v.x1; t.wz = v.z2 - v.z1;
+        t.len = math.sqrt(t.ux*t.ux + t.uz*t.uz);
+        (t.len > 0.1 && t.len < 8 && math.abs(t.ux*t.wz - t.uz*t.wx) < 0.5 * t.len && math.abs(t.py - v.y2) < 0.5 && math.abs(v.y2 - v.y1) < 0.5) ? {
+          v.x2 = t.px; v.y2 = t.py; v.z2 = t.pz; t.merged = 1;
+        };
+      };
+      v.n == 4 ? {
+        t.ux = t.px - v.x2; t.uz = t.pz - v.z2;
+        t.wx = v.x3 - v.x2; t.wz = v.z3 - v.z2;
+        t.len = math.sqrt(t.ux*t.ux + t.uz*t.uz);
+        (t.len > 0.1 && t.len < 8 && math.abs(t.ux*t.wz - t.uz*t.wx) < 0.5 * t.len && math.abs(t.py - v.y3) < 0.5 && math.abs(v.y3 - v.y2) < 0.5) ? {
+          v.x3 = t.px; v.y3 = t.py; v.z3 = t.pz; t.merged = 1;
+        };
+      };
+      v.n == 5 ? {
+        t.ux = t.px - v.x3; t.uz = t.pz - v.z3;
+        t.wx = v.x4 - v.x3; t.wz = v.z4 - v.z3;
+        t.len = math.sqrt(t.ux*t.ux + t.uz*t.uz);
+        (t.len > 0.1 && t.len < 8 && math.abs(t.ux*t.wz - t.uz*t.wx) < 0.5 * t.len && math.abs(t.py - v.y4) < 0.5 && math.abs(v.y4 - v.y3) < 0.5) ? {
+          v.x4 = t.px; v.y4 = t.py; v.z4 = t.pz; t.merged = 1;
+        };
+      };
+      v.n == 6 ? {
+        t.ux = t.px - v.x4; t.uz = t.pz - v.z4;
+        t.wx = v.x5 - v.x4; t.wz = v.z5 - v.z4;
+        t.len = math.sqrt(t.ux*t.ux + t.uz*t.uz);
+        (t.len > 0.1 && t.len < 8 && math.abs(t.ux*t.wz - t.uz*t.wx) < 0.5 * t.len && math.abs(t.py - v.y5) < 0.5 && math.abs(v.y5 - v.y4) < 0.5) ? {
+          v.x5 = t.px; v.y5 = t.py; v.z5 = t.pz; t.merged = 1;
+        };
+      };
+      v.n == 7 ? {
+        t.ux = t.px - v.x5; t.uz = t.pz - v.z5;
+        t.wx = v.x6 - v.x5; t.wz = v.z6 - v.z5;
+        t.len = math.sqrt(t.ux*t.ux + t.uz*t.uz);
+        (t.len > 0.1 && t.len < 8 && math.abs(t.ux*t.wz - t.uz*t.wx) < 0.5 * t.len && math.abs(t.py - v.y6) < 0.5 && math.abs(v.y6 - v.y5) < 0.5) ? {
+          v.x6 = t.px; v.y6 = t.py; v.z6 = t.pz; t.merged = 1;
+        };
+      };
+      v.n == 8 ? {
+        t.ux = t.px - v.x6; t.uz = t.pz - v.z6;
+        t.wx = v.x7 - v.x6; t.wz = v.z7 - v.z6;
+        t.len = math.sqrt(t.ux*t.ux + t.uz*t.uz);
+        (t.len > 0.1 && t.len < 8 && math.abs(t.ux*t.wz - t.uz*t.wx) < 0.5 * t.len && math.abs(t.py - v.y7) < 0.5 && math.abs(v.y7 - v.y6) < 0.5) ? {
+          v.x7 = t.px; v.y7 = t.py; v.z7 = t.pz; t.merged = 1;
+        };
+      };
+      t.merged == 0 ? {
+        v.n == 0 ? { t.changed = 1; };
+        v.n == 0 ? { v.x0 = t.px; v.y0 = t.py; v.z0 = t.pz; };
+        v.n == 1 ? { v.x1 = t.px; v.y1 = t.py; v.z1 = t.pz; };
+        v.n == 2 ? { v.x2 = t.px; v.y2 = t.py; v.z2 = t.pz; };
+        v.n == 3 ? { v.x3 = t.px; v.y3 = t.py; v.z3 = t.pz; };
+        v.n == 4 ? { v.x4 = t.px; v.y4 = t.py; v.z4 = t.pz; };
+        v.n == 5 ? { v.x5 = t.px; v.y5 = t.py; v.z5 = t.pz; };
+        v.n == 6 ? { v.x6 = t.px; v.y6 = t.py; v.z6 = t.pz; };
+        v.n == 7 ? { v.x7 = t.px; v.y7 = t.py; v.z7 = t.pz; };
+        v.n = v.n + 1;
+      };
+      v.lx = t.px; v.ly = t.py; v.lz = t.pz;
+    };
+    t.gap = q.entity.distance_to_pos(t.px, t.py, t.pz);
+    t.mx = q.entity.x - v.sx; t.my = q.entity.y - v.sy; t.mz = q.entity.z - v.sz;
+    v.sx = q.entity.x; v.sy = q.entity.y; v.sz = q.entity.z;
+    (t.gap > 5 && t.mx*t.mx + t.my*t.my + t.mz*t.mz < 0.0025) ? { v.stuck = v.stuck + 1; } : { v.stuck = 0; };
+    (v.stuck >= 20 && v.n > 0) ? {
+      q.run_command('tp ' + q.entity.uuid() + ' ' + v.x0 + ' ' + v.y0 + ' ' + v.z0);
+      v.stuck = 0;
+    };
+    t.speed = 0.6;
+    t.gap > 7 ? { t.speed = 0.8; };
+    t.gap > 12 ? { t.speed = 1.0; };
+    (t.gap < 3 && q.entity.has_walk_target()) ? {
+      q.entity.walk_to(q.entity.x, q.entity.y, q.entity.z, 0.4);
+    };
+    (v.n > 0 && t.gap > 4) ? {
+      (t.changed || !q.entity.has_walk_target()) ? {
+        q.entity.walk_to(v.x0, v.y0, v.z0, t.speed);
+      };
+    };
+  };
+};
