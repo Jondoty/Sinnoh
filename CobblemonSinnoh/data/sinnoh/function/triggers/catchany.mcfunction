@@ -3,9 +3,9 @@
 
 
 #Plays the catch tune
-execute as @s[tag=!RadioOff] run stopsound @s record
-execute as @s[tag=!RadioOff] run playsound win_wild record @s ~ ~ ~ 1 1 1
-execute as @s[tag=!RadioOff] run scoreboard players set @s MusicCooldown 13
+execute as @s[tag=!RadioOff,scores={BattleStart=0,BattleEnd=0}] run stopsound @s record
+execute as @s[tag=!RadioOff,scores={BattleStart=0,BattleEnd=0}] run playsound win_wild record @s ~ ~ ~ 1 1 1
+execute as @s[tag=!RadioOff,scores={BattleStart=0,BattleEnd=0}] run scoreboard players set @s MusicCooldown 13
 
 
 #Teleports the player out of the Distortion World

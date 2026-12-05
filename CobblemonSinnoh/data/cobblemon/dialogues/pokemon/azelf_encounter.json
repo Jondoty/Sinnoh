@@ -1,0 +1,44 @@
+{
+    "initializationAction": [
+        "q.run_command('playsound minecraft:azelf ambient ' + q.player.username + ' ~ ~ ~ 1 1 1');"
+    ],
+    "escapeAction": [],
+    "speakers": {
+        "pokemon": {
+            "name": "Azelf",
+            "face": {
+                "type": "artificial",
+                "modelType": "pokemon",
+                "identifier": "cobblemon:azelf",
+                "isLeftSide": true
+            }
+        }
+    },
+    "pages": [
+        {
+            "id": "greeting",
+            "speaker": "pokemon",
+            "lines": [
+                "Piiuw!"
+            ],
+            "input": {
+                "type": "option",
+                "vertical": false,
+                "options": [
+                    {
+                        "text": "Close",
+                        "value": "close",
+                        "action": [
+                            "q.dialogue.close();",
+                            "q.run_command('data merge entity @e[x=3144,y=-24,z=853,distance=..5,type=cobblemon:pokemon,limit=1,nbt={Pokemon:{Species:\"cobblemon:azelf\"}}] {Pokemon:{PokemonData:[\"catchable\"]}}');",
+                            "q.run_command('data merge entity @e[x=3144,y=-24,z=853,distance=..5,type=cobblemon:pokemon,limit=1,nbt={Pokemon:{Species:\"cobblemon:azelf\"}}] {NoAI:0b}');",
+                            "q.run_command('data modify entity @e[x=3144,y=-24,z=853,distance=..5,type=cobblemon:pokemon,limit=1,nbt={Pokemon:{Species:\"cobblemon:azelf\"}}] Unbattleable set value 0b');",
+                            "q.run_command('kill @e[x=3144,y=-24,z=853,distance=..5,type=minecraft:interaction]');",
+                            "q.run_command('tag ' + q.player.username + ' add AzelfEncounter');"
+                        ]
+                    }
+                ]
+            }
+        }
+    ]
+}

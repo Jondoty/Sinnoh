@@ -5,6 +5,7 @@ difficulty peaceful
 gamerule commandModificationBlockLimit 2000000
 gamerule doFireTick false
 gamerule doPokemonLoot false
+gamerule doDaylightCycle true
 
 
 scoreboard objectives setdisplay sidebar

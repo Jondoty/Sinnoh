@@ -98,18 +98,18 @@ execute as @s[x=1921,y=41,z=-1195,dx=3,dy=3,dz=3] run tp @s 1853 53 -1194
 #Lake Valor
 
 #Regular lake
-execute as @s[x=3215,y=-24,z=800,dx=10,dy=10,dz=24] run playsound door ambient @s ~ ~ ~ 1 1 1
-execute as @s[x=3215,y=-24,z=800,dx=10,dy=10,dz=24] run tp @s 2653 66 -715
+execute as @s[x=3215,y=22,z=800,dx=10,dy=10,dz=24] run playsound door ambient @s ~ ~ ~ 1 1 1
+execute as @s[x=3215,y=22,z=800,dx=10,dy=10,dz=24] run tp @s 2653 66 -715
 
 execute as @s[x=2614,y=66,z=-725,dx=18,dy=10,dz=33] run playsound door ambient @s ~ ~ ~ 1 1 1
-execute as @s[x=2614,y=66,z=-725,dx=18,dy=10,dz=33] run tp @s 3212 -23 805
+execute as @s[x=2614,y=66,z=-725,dx=18,dy=10,dz=33] run tp @s 3212 28 805
 
 #Drained Lake
-execute as @s[x=2837,y=-24,z=875,dx=10,dy=10,dz=10] run playsound door ambient @s ~ ~ ~ 1 1 1
-execute as @s[x=2837,y=-24,z=875,dx=10,dy=10,dz=10] run tp @s 2653 66 -715
+execute as @s[x=2837,y=22,z=875,dx=10,dy=10,dz=10] run playsound door ambient @s ~ ~ ~ 1 1 1
+execute as @s[x=2837,y=22,z=875,dx=10,dy=10,dz=10] run tp @s 2653 66 -715
 
 execute as @s[x=2614,y=66,z=-725,dx=18,dy=10,dz=33] run playsound door ambient @s ~ ~ ~ 1 1 1
-execute as @s[x=2614,y=66,z=-725,dx=18,dy=10,dz=33] run tp @s 2832 -29 880
+execute as @s[x=2614,y=66,z=-725,dx=18,dy=10,dz=33] run tp @s 2832 21 880
 
 
 #------------

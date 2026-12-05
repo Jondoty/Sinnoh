@@ -78,6 +78,61 @@ execute positioned -958 -36 1019 as @e[distance=..5,type=cobblemon:pokemon,nbt={
 execute positioned -958 -36 1019 as @e[distance=..5,type=cobblemon:pokemon,nbt={Pokemon:{Species:"cobblemon:giratina"}},nbt={PersistenceRequired:0b}] run data modify entity @s PersistenceRequired set value 1
 
 
+#Shaymin Encounter
+execute as @s[x=3868,y=77,z=-3863,distance=..10,tag=!ShayminEncounter] unless entity @e[x=3874,y=78,z=-3895,distance=..5,type=cobblemon:pokemon] run summon minecraft:interaction 3874 78 -3895 {width:2,height:2,response:1,Tags:[NPCs]}
+execute as @s[x=3868,y=77,z=-3863,distance=..10,tag=!ShayminEncounter] unless entity @e[x=3874,y=78,z=-3895,distance=..5,type=cobblemon:pokemon] run pokespawnat 3874 78 -3895 shaymin no_ai=true moves=growth,magicalleaf,leechseed,synthesis level=30 held_item=cobblemon:lum_berry
+execute positioned 3874 78 -3895 as @e[distance=..5,type=cobblemon:pokemon,nbt={Pokemon:{Species:"cobblemon:shaymin"}},nbt={PersistenceRequired:0b}] run data merge entity @s {Pokemon:{PokemonData:["uncatchable"]}}
+execute positioned 3874 78 -3895 as @e[distance=..5,type=cobblemon:pokemon,nbt={Pokemon:{Species:"cobblemon:shaymin"}},nbt={PersistenceRequired:0b}] run data modify entity @s Unbattleable set value 1b
+execute positioned 3874 78 -3895 as @e[distance=..5,type=cobblemon:pokemon,nbt={Pokemon:{Species:"cobblemon:shaymin"}},nbt={PersistenceRequired:0b}] run data modify entity @s Invulnerable set value 1b
+execute positioned 3874 78 -3895 as @e[distance=..5,type=cobblemon:pokemon,nbt={Pokemon:{Species:"cobblemon:shaymin"}},nbt={PersistenceRequired:0b}] run data modify entity @s PersistenceRequired set value 1
+
+
+#Darkrai Encounter
+execute as @s[x=-605,y=78,z=-3668,distance=..10,tag=!DarkraiEncounter] unless entity @e[x=-634,y=72,z=-3692,distance=..5,type=cobblemon:pokemon] run summon minecraft:interaction -634 72 -3692 {width:2,height:2,response:1,Tags:[NPCs]}
+execute as @s[x=-605,y=78,z=-3668,distance=..10,tag=!DarkraiEncounter] unless entity @e[x=-634,y=72,z=-3692,distance=..5,type=cobblemon:pokemon] run pokespawnat -634 72 -3692 darkrai no_ai=true moves=hypnosis,faintattack,nightmare,doubleteam level=50
+execute positioned -634 72 -3692 as @e[distance=..5,type=cobblemon:pokemon,nbt={Pokemon:{Species:"cobblemon:darkrai"}},nbt={PersistenceRequired:0b}] run data merge entity @s {Pokemon:{PokemonData:["uncatchable"]}}
+execute positioned -634 72 -3692 as @e[distance=..5,type=cobblemon:pokemon,nbt={Pokemon:{Species:"cobblemon:darkrai"}},nbt={PersistenceRequired:0b}] run data modify entity @s Unbattleable set value 1b
+execute positioned -634 72 -3692 as @e[distance=..5,type=cobblemon:pokemon,nbt={Pokemon:{Species:"cobblemon:darkrai"}},nbt={PersistenceRequired:0b}] run data modify entity @s Invulnerable set value 1b
+execute positioned -634 72 -3692 as @e[distance=..5,type=cobblemon:pokemon,nbt={Pokemon:{Species:"cobblemon:darkrai"}},nbt={PersistenceRequired:0b}] run data modify entity @s PersistenceRequired set value 1
+
+
+#Uxie Encounter
+execute as @s[x=708,y=39,z=-3980,distance=..10,tag=!UxieEncounter,tag=GiratinaEncounter] unless entity @e[x=708,y=39,z=-4033,distance=..5,type=cobblemon:pokemon] run summon minecraft:interaction 708 39 -4033 {width:2,height:2,response:1,Tags:[NPCs]}
+execute as @s[x=708,y=39,z=-3980,distance=..10,tag=!UxieEncounter,tag=GiratinaEncounter] unless entity @e[x=708,y=39,z=-4033,distance=..5,type=cobblemon:pokemon] run pokespawnat 708 39 -4033 uxie no_ai=true moves=swift,yarn,futuresight,amnesia level=50
+execute positioned 708 39 -4033 as @e[distance=..5,type=cobblemon:pokemon,nbt={Pokemon:{Species:"cobblemon:uxie"}},nbt={PersistenceRequired:0b}] run data merge entity @s {Pokemon:{PokemonData:["uncatchable"]}}
+execute positioned 708 39 -4033 as @e[distance=..5,type=cobblemon:pokemon,nbt={Pokemon:{Species:"cobblemon:uxie"}},nbt={PersistenceRequired:0b}] run data modify entity @s Unbattleable set value 1b
+execute positioned 708 39 -4033 as @e[distance=..5,type=cobblemon:pokemon,nbt={Pokemon:{Species:"cobblemon:uxie"}},nbt={PersistenceRequired:0b}] run data modify entity @s Invulnerable set value 1b
+execute positioned 708 39 -4033 as @e[distance=..5,type=cobblemon:pokemon,nbt={Pokemon:{Species:"cobblemon:uxie"}},nbt={PersistenceRequired:0b}] run data modify entity @s PersistenceRequired set value 1
+
+
+#Azelf Encounter
+execute as @s[x=3144,y=-25,z=898,distance=..10,tag=!AzelfEncounter,tag=GiratinaEncounter] unless entity @e[x=3144,y=-24,z=853,distance=..5,type=cobblemon:pokemon] run summon minecraft:interaction 3144 -24 853 {width:2,height:2,response:1,Tags:[NPCs]}
+execute as @s[x=3144,y=-25,z=898,distance=..10,tag=!AzelfEncounter,tag=GiratinaEncounter] unless entity @e[x=3144,y=-24,z=853,distance=..5,type=cobblemon:pokemon] run pokespawnat 3144 -24 853 azelf no_ai=true moves=confusion,uproar,futuresight,nastyplot level=50
+execute positioned 3144 -24 853 as @e[distance=..5,type=cobblemon:pokemon,nbt={Pokemon:{Species:"cobblemon:azelf"}},nbt={PersistenceRequired:0b}] run data merge entity @s {Pokemon:{PokemonData:["uncatchable"]}}
+execute positioned 3144 -24 853 as @e[distance=..5,type=cobblemon:pokemon,nbt={Pokemon:{Species:"cobblemon:azelf"}},nbt={PersistenceRequired:0b}] run data modify entity @s Unbattleable set value 1b
+execute positioned 3144 -24 853 as @e[distance=..5,type=cobblemon:pokemon,nbt={Pokemon:{Species:"cobblemon:azelf"}},nbt={PersistenceRequired:0b}] run data modify entity @s Invulnerable set value 1b
+execute positioned 3144 -24 853 as @e[distance=..5,type=cobblemon:pokemon,nbt={Pokemon:{Species:"cobblemon:azelf"}},nbt={PersistenceRequired:0b}] run data modify entity @s PersistenceRequired set value 1
+
+
+#Regigigas Encounter (No golem trio required for now)
+execute as @s[x=1074,y=-49,z=-4159,distance=..15,tag=!RegigigasEncounter] unless entity @e[x=1093,y=-49,z=-4107,distance=..5,type=cobblemon:pokemon] run summon minecraft:interaction 1093 -49 -4108 {width:6,height:6,response:1,Tags:[NPCs]}
+execute as @s[x=1074,y=-49,z=-4159,distance=..15,tag=!RegigigasEncounter] unless entity @e[x=1093,y=-49,z=-4107,distance=..5,type=cobblemon:pokemon] run pokespawnat 1093 -49 -4108 regigigas no_ai=true moves=dizzypunch,knockoff,foresight,confuseray level=1
+execute positioned 1093 -49 -4108 as @e[distance=..5,type=cobblemon:pokemon,nbt={Pokemon:{Species:"cobblemon:regigigas"}},nbt={PersistenceRequired:0b}] run data merge entity @s {Pokemon:{PokemonData:["uncatchable"]}}
+execute positioned 1093 -49 -4108 as @e[distance=..5,type=cobblemon:pokemon,nbt={Pokemon:{Species:"cobblemon:regigigas"}},nbt={PersistenceRequired:0b}] run data modify entity @s Unbattleable set value 1b
+execute positioned 1093 -49 -4108 as @e[distance=..5,type=cobblemon:pokemon,nbt={Pokemon:{Species:"cobblemon:regigigas"}},nbt={PersistenceRequired:0b}] run data modify entity @s Invulnerable set value 1b
+execute positioned 1093 -49 -4108 as @e[distance=..5,type=cobblemon:pokemon,nbt={Pokemon:{Species:"cobblemon:regigigas"}},nbt={PersistenceRequired:0b}] run data modify entity @s PersistenceRequired set value 1
+
+
+#Arceus Encounter
+execute as @s[x=1840,y=309,z=987,distance=..15,tag=!ArceusEncounter] unless entity @e[x=1840,y=309,z=942,distance=..5,type=cobblemon:pokemon] run summon minecraft:interaction 1840 309 942 {width:5,height:5,response:1,Tags:[NPCs]}
+execute as @s[x=1840,y=309,z=987,distance=..15,tag=!ArceusEncounter] unless entity @e[x=1840,y=309,z=942,distance=..5,type=cobblemon:pokemon] run pokespawnat 1840 309 942 arceus no_ai=true moves=refresh,futuresight,recover,hyperbeam level=80
+execute positioned 1840 309 942 as @e[distance=..5,type=cobblemon:pokemon,nbt={Pokemon:{Species:"cobblemon:arceus"}},nbt={PersistenceRequired:0b}] run data merge entity @s {Pokemon:{PokemonData:["uncatchable"]}}
+execute positioned 1840 309 942 as @e[distance=..5,type=cobblemon:pokemon,nbt={Pokemon:{Species:"cobblemon:arceus"}},nbt={PersistenceRequired:0b}] run data modify entity @s Unbattleable set value 1b
+execute positioned 1840 309 942 as @e[distance=..5,type=cobblemon:pokemon,nbt={Pokemon:{Species:"cobblemon:arceus"}},nbt={PersistenceRequired:0b}] run data modify entity @s Invulnerable set value 1b
+execute positioned 1840 309 942 as @e[distance=..5,type=cobblemon:pokemon,nbt={Pokemon:{Species:"cobblemon:arceus"}},nbt={PersistenceRequired:0b}] run data modify entity @s PersistenceRequired set value 1
+
+
+
 
 
 
