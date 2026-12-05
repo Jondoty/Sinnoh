@@ -45,7 +45,7 @@
     "party": {
         "type": "simple",
         "pokemon": [
-            "Mime Jr level=20",
+            "MimeJr level=20",
             "Bonsly level=20"
         ]
     },

@@ -12,7 +12,7 @@
             "face": {
                 "type": "artificial",
                 "modelType": "npc",
-                "identifier": "cobblemon:rancher",
+                "identifier": "cobblemon:cowgirl",
                 "isLeftSide": true
             }
         }

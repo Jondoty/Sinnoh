@@ -1,6 +1,6 @@
 {
     "hitbox": "player",
-    "resourceIdentifier": "cobblemon:rancher",
+    "resourceIdentifier": "cobblemon:cowgirl",
     "ai": [
         {
             "type": "apply_behaviours",

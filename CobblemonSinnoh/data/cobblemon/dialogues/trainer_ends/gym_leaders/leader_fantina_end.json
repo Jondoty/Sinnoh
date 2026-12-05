@@ -2,7 +2,7 @@
     "initializationAction": [
         "c.npc.set_chatting();",
         "q.run_command('scoreboard players set ' + q.player.username + ' BattleEnd 2');",
-        "q.run_command('execute as ' + q.player.username + ' run givetm avalanch @s[tag=!Fantina]');",
+        "q.run_command('execute as ' + q.player.username + ' run givetm shadowclaw @s[tag=!Fantina]');",
         "q.run_command('execute as ' + q.player.username + ' run tag @s add Fantina');",
         "q.run_command('execute as ' + q.player.username + ' run function sinnoh:triggers/stopsound');",
         "q.run_command('tellraw ' + q.player.username + ' {\"text\":\"You got $3120 for winning!\",\"italic\":true,\"color\":\"gray\"}');",
