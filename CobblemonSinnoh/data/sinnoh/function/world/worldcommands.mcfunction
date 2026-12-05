@@ -40,7 +40,7 @@ tag @e[x=1389,y=62,z=-1662,dy=3,type=armor_stand,scores={DayTime=..1000},tag=Dai
 #Manages most story-driven dialogues and when they occur
 execute as @a[tag=!InDialogue] run function sinnoh:dialogue/dialoguetriggers
 
-
+execute as @a[scores={DialogueTrigger=1..}] run function sinnoh:dialogue/dialogues
 
 #----------------------------------------------------------------
 
@@ -92,6 +92,20 @@ execute as @a[scores={click=1..},nbt={SelectedItem:{components:{"minecraft:custo
 #Escape Rope used function
 execute as @a[scores={EscapeRopeUse=1..}] run function sinnoh:triggers/escaperope
 advancement revoke @a only sinnoh:click/ender_eye
+
+
+#Azure Flute
+execute as @a[scores={click=1..},nbt={SelectedItem:{components:{"minecraft:custom_model_data":4}}}] unless entity @s[x=1134,y=193,z=1086,dx=85,dy=30,dz=85] run stopsound @s record
+execute as @a[scores={click=1..},nbt={SelectedItem:{components:{"minecraft:custom_model_data":4}}}] unless entity @s[x=1134,y=193,z=1086,dx=85,dy=30,dz=85] run playsound minecraft:azure_flute_short ambient @s ~ ~ ~ 1 1 1
+execute as @a[scores={click=1..},nbt={SelectedItem:{components:{"minecraft:custom_model_data":4}}}] unless entity @s[x=1134,y=193,z=1086,dx=85,dy=30,dz=85] run scoreboard players set @s MusicCooldown 10
+execute as @a[scores={click=1..},nbt={SelectedItem:{components:{"minecraft:custom_model_data":4}}}] unless entity @s[x=1134,y=193,z=1086,dx=85,dy=30,dz=85] run scoreboard players set @s click 0
+
+execute as @a[scores={click=1..},nbt={SelectedItem:{components:{"minecraft:custom_model_data":4}}}] if entity @s[x=1134,y=193,z=1086,dx=85,dy=30,dz=85] run stopsound @s record
+execute as @a[scores={click=1..},nbt={SelectedItem:{components:{"minecraft:custom_model_data":4}}}] if entity @s[x=1134,y=193,z=1086,dx=85,dy=30,dz=85] run playsound minecraft:azure_flute ambient @s ~ ~ ~ 1 1 1
+execute as @a[scores={click=1..},nbt={SelectedItem:{components:{"minecraft:custom_model_data":4}}}] if entity @s[x=1134,y=193,z=1086,dx=85,dy=30,dz=85] run scoreboard players set @s MusicCooldown 30
+execute as @a[scores={click=1..},nbt={SelectedItem:{components:{"minecraft:custom_model_data":4}}}] if entity @s[x=1134,y=193,z=1086,dx=85,dy=30,dz=85] run tag @s remove Dialogue500
+execute as @a[scores={click=1..},nbt={SelectedItem:{components:{"minecraft:custom_model_data":4}}}] if entity @s[x=1134,y=193,z=1086,dx=85,dy=30,dz=85] run scoreboard players set @s DialogueTrigger 500
+execute as @a[scores={click=1..},nbt={SelectedItem:{components:{"minecraft:custom_model_data":4}}}] run scoreboard players set @s click 0
 
 
 #----------------------------------------------------------------

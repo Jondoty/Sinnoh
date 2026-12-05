@@ -383,6 +383,14 @@
       }
     ]
   },
+  "azure_flute_short": {
+    "sounds": [
+      {
+        "name": "sinnoh/events/azure_flute_short",
+        "stream": true
+      }
+    ]
+  },
   "get_item": {
     "sounds": [
       {
