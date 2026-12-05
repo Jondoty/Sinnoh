@@ -24,7 +24,13 @@ execute as @e[x=1389,y=62,z=-1662,dy=3,type=armor_stand,scores={WeekdayTrack=7}]
 
 
 
+#Resets Rotom if player does not have one, can be encountered daily until caught
+scoreboard players set @s Temp 0
+execute store result score @s Temp run teststore @s all rotom
+execute as @s[tag=RotomEncounter] unless entity @s[scores={Temp=1..}] run tag @s remove RotomEncounter
 
+#Resets the global Friday Drifloon cooldown
+execute as @e[x=1389,y=62,z=-1662,dy=3,type=armor_stand,scores={WeekdayTrack=6..7}] run tag @e[x=1389,y=62,z=-1662,dy=3,type=armor_stand] remove DrifloonSpawn
 
 
 #

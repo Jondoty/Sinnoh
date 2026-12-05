@@ -198,7 +198,8 @@ execute as @s[tag=!RadioOff,scores={BattleStart=40,MusicCooldown=0}] run playsou
 execute as @s[tag=!RadioOff,scores={BattleStart=40,MusicCooldown=0}] run scoreboard players set @s MusicCooldown 191
 
 
-
+#Drifloon, add back AI
+execute as @s[scores={BattleStart=40}] at @s if entity @e[distance=..15,type=cobblemon:pokemon,nbt={Pokemon:{Species:"cobblemon:drifloon",PokemonOriginalTrainerType:"NONE"}}] run data merge entity @n[distance=..15,type=cobblemon:pokemon,nbt={Pokemon:{Species:"cobblemon:drifloon"}}] {NoAI:0b}
 
 #----------------------------------------------------------------Battle Maison music----------------------------------------------------------------
 

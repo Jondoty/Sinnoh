@@ -1,12 +1,19 @@
 #Runs upon interaction with specific entities, managed via advancements
+#summon minecraft:interaction -958 -36 1019 {width:4.25,height:4.25,response:1,Tags:[NPCs]}
 
 #Rowan's Briefcase
 execute as @s[x=-700,y=68,z=-205,distance=..5] run tellraw @s[scores={StarterPick=1..}] {"text":"You've already picked a starter!","italic":true,"color":"gray"}
 execute as @s[x=-700,y=68,z=-205,distance=..5] unless entity @s[scores={StarterPick=1..}] run tp @s -831 31 -306 180 10
 
-
-
-
+#Spawns a Rotom upon clicking on TV
+execute as @s[x=-122,y=37,z=-2439,distance=..10,tag=RotomEncounter] run tellraw @s {"text":"The TV has an oddly malevolent feel... It's as if it is staring...","italic":true,"color":"gray"}
+execute as @s[x=-122,y=37,z=-2439,distance=..10,tag=!RotomEncounter] if entity @e[x=1389,y=62,z=-1662,dy=3,type=armor_stand,scores={DayTime=0..13000}] run tellraw @s {"text":"The TV has an oddly malevolent feel... It's as if it is staring...","italic":true,"color":"gray"}
+execute as @s[x=-122,y=37,z=-2439,distance=..10,tag=!RotomEncounter] unless entity @e[x=1389,y=62,z=-1662,dy=3,type=armor_stand,scores={DayTime=0..13000}] run tellraw @s {"text":"A Rotom jumped out of the TV set!","italic":true,"color":"gray"}
+execute as @s[x=-122,y=37,z=-2439,distance=..10,tag=!RotomEncounter] unless entity @e[x=1389,y=62,z=-1662,dy=3,type=armor_stand,scores={DayTime=0..13000}] run summon minecraft:interaction -122.0 37 -2439 {width:4.25,height:4.25,response:1,Tags:[NPCs]}
+execute as @s[x=-122,y=37,z=-2439,distance=..10,tag=!RotomEncounter] unless entity @e[x=1389,y=62,z=-1662,dy=3,type=armor_stand,scores={DayTime=0..13000}] run playsound cobblemon:pokemon.rotom.cry ambient @s ~ ~ ~ 1 1 1
+execute as @s[x=-122,y=37,z=-2439,distance=..10,tag=!RotomEncounter] unless entity @e[x=1389,y=62,z=-1662,dy=3,type=armor_stand,scores={DayTime=0..13000}] run particle minecraft:electric_spark -122.0 36 -2437 .5 .5 .5 0 100
+execute as @s[x=-122,y=37,z=-2439,distance=..10,tag=!RotomEncounter] unless entity @e[x=1389,y=62,z=-1662,dy=3,type=armor_stand,scores={DayTime=0..13000}] run pokespawnat -122.0 36 -2437 rotom level=20 moves=thundershock,confuseray,uproar,doubleteam
+execute as @s[x=-122,y=37,z=-2439,distance=..10,tag=!RotomEncounter] unless entity @e[x=1389,y=62,z=-1662,dy=3,type=armor_stand,scores={DayTime=0..13000}] run tag @s add RotomEncounter
 
 
 

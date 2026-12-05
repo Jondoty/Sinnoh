@@ -36,6 +36,15 @@ execute if entity @a[x=-856,y=29,z=-340,dx=50,dy=40,dz=50] as @e[x=-835,y=31,z=-
 execute if entity @a[x=-856,y=29,z=-340,dx=50,dy=40,dz=50] as @e[x=-835,y=31,z=-315,dx=10,dy=3,type=cobblemon:pokemon,nbt={PersistenceRequired:0b}] run data merge entity @s {PersistenceRequired:1b}
 
 
+#Spawns the Friday Drifloon
+execute if entity @a[x=27,y=90,z=-1317,distance=..50] if entity @e[x=1389,y=62,z=-1662,dy=3,type=armor_stand,scores={WeekdayTrack=5},tag=!DrifloonSpawn] unless entity @e[x=27,y=90,z=-1317,dy=3,type=cobblemon:pokemon] run pokespawnat 27 90 -1317 drifloon no_ai=yes level=15 moves=minimize,astonish,gust,focusenergy
+execute if entity @a[x=27,y=90,z=-1317,distance=..50] as @e[x=27,y=90,z=-1317,dy=3,type=cobblemon:pokemon,nbt={Pokemon:{Species:"cobblemon:drifloon"}},nbt={PersistenceRequired:0b}] run data merge entity @s {PersistenceRequired:1b}
+
+execute if entity @a[x=27,y=90,z=-1317,distance=..50] if entity @e[x=27,y=90,z=-1317,distance=..3,type=cobblemon:pokemon,nbt={Pokemon:{Species:"cobblemon:drifloon"}}] run tag @e[x=1389,y=62,z=-1662,dy=3,type=armor_stand] add DrifloonSpawn
+
+#Despawns Drifloon
+execute if entity @a[x=27,y=90,z=-1317,distance=..50] if entity @e[x=27,y=90,z=-1317,dy=3,type=cobblemon:pokemon,nbt={Pokemon:{Species:"cobblemon:drifloon"}}] unless entity @e[x=1389,y=62,z=-1662,dy=3,type=armor_stand,scores={WeekdayTrack=5}] run particle cloud 27 91 -1317 1 1 1 0.15 100
+execute if entity @a[x=27,y=90,z=-1317,distance=..50] if entity @e[x=27,y=90,z=-1317,dy=3,type=cobblemon:pokemon,nbt={Pokemon:{Species:"cobblemon:drifloon"}}] unless entity @e[x=1389,y=62,z=-1662,dy=3,type=armor_stand,scores={WeekdayTrack=5}] run tp @e[x=27,y=90,z=-1317,dy=3,type=cobblemon:pokemon,nbt={Pokemon:{Species:"cobblemon:drifloon"}}] 10000000 -50000 -10000000
 
 
 #
