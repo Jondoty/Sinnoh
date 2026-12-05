@@ -132,6 +132,15 @@ execute positioned 1840 309 942 as @e[distance=..5,type=cobblemon:pokemon,nbt={P
 execute positioned 1840 309 942 as @e[distance=..5,type=cobblemon:pokemon,nbt={Pokemon:{Species:"cobblemon:arceus"}},nbt={PersistenceRequired:0b}] run data modify entity @s PersistenceRequired set value 1
 
 
+#Heatran Encounter
+execute as @s[x=2888,y=-2,z=-3705,distance=..10,tag=!HeatranEncounter] unless entity @e[x=2888,y=-2,z=-3741,distance=..5,type=cobblemon:pokemon] run summon minecraft:interaction 2888 -2 -3741 {width:3,height:3,response:1,Tags:[NPCs]}
+execute as @s[x=2888,y=-2,z=-3705,distance=..10,tag=!HeatranEncounter] unless entity @e[x=2888,y=-2,z=-3741,distance=..5,type=cobblemon:pokemon] run pokespawnat 2888 -2 -3741 heatran no_ai=true moves=metalsound,crunch,scaryface,lavaplume level=50
+execute positioned 2888 -2 -3741 as @e[distance=..5,type=cobblemon:pokemon,nbt={Pokemon:{Species:"cobblemon:heatran"}},nbt={PersistenceRequired:0b}] run data merge entity @s {Pokemon:{PokemonData:["uncatchable"]}}
+execute positioned 2888 -2 -3741 as @e[distance=..5,type=cobblemon:pokemon,nbt={Pokemon:{Species:"cobblemon:heatran"}},nbt={PersistenceRequired:0b}] run data modify entity @s Unbattleable set value 1b
+execute positioned 2888 -2 -3741 as @e[distance=..5,type=cobblemon:pokemon,nbt={Pokemon:{Species:"cobblemon:heatran"}},nbt={PersistenceRequired:0b}] run data modify entity @s Invulnerable set value 1b
+execute positioned 2888 -2 -3741 as @e[distance=..5,type=cobblemon:pokemon,nbt={Pokemon:{Species:"cobblemon:heatran"}},nbt={PersistenceRequired:0b}] run data modify entity @s PersistenceRequired set value 1
+
+
 
 
 
