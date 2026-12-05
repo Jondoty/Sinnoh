@@ -7,7 +7,8 @@
 		{ "predicate": { "damage": 0 }, "model": "item/iron_hoe" },
 		{ "predicate": { "damaged": 1 }, "model": "item/iron_hoe" },
 
-		{"predicate": {"custom_model_data":1}, "model": "block/world/dimension_portal" }
+		{"predicate": {"custom_model_data":1}, "model": "block/world/dimension_portal" },
+		{"predicate": {"custom_model_data":2}, "model": "block/world/rowans_briefcase" }
 
 
 

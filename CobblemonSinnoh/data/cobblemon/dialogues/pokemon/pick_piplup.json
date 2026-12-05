@@ -1,0 +1,47 @@
+{
+    "initializationAction": [
+        "q.run_command('execute as ' + q.player.username + ' run playsound cobblemon:pokemon.piplup.cry ambient @s ~ ~ ~ 1 1 1');"
+    ],
+    "escapeAction": [],
+    "speakers": {
+        "npc": {
+            "name": "Piplup",
+            "face": {
+              "type": "artificial",
+              "modelType": "pokemon",
+              "identifier": "cobblemon:piplup",
+              "isLeftSide": true
+            }
+    }
+    },
+    "pages": [
+        {
+            "id": "greeting",
+            "speaker": "npc",
+            "lines": [
+                "You pick Piplup, the Water Pokémon?"
+            ],
+            "input": {
+                "type": "option",
+                "vertical": false,
+                "options": [
+                    {
+                        "text": "Yes",
+                        "value": "yes",
+                        "action": [
+                            "q.run_command('execute as ' + q.player.username + ' run pokegive piplup level=5');",
+                            "q.run_command('execute as ' + q.player.username + ' run tp @s -702.27 68.00 -198.16 -142.35 11.40');",
+                            "q.run_command('execute as ' + q.player.username + ' run scoreboard players set @s StarterPick 3');",
+                            "q.dialogue.close();"
+                        ]
+                    },
+                    {
+                        "text": "No",
+                        "value": "no",
+                        "action": "q.dialogue.close();"
+                    }
+                ]
+            }
+        }    
+    ]
+}

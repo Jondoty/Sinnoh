@@ -1,7 +1,8 @@
 #Runs upon interaction with specific entities, managed via advancements
 
-
-
+#Rowan's Briefcase
+execute as @s[x=-700,y=68,z=-205,distance=..5] run tellraw @s[scores={StarterPick=1..}] {"text":"You've already picked a starter!","italic":true,"color":"gray"}
+execute as @s[x=-700,y=68,z=-205,distance=..5] unless entity @s[scores={StarterPick=1..}] run tp @s -831 31 -306 180 10
 
 
 

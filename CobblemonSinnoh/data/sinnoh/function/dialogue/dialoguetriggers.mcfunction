@@ -1,7 +1,9 @@
 
 #Runs dialogues based on various criteria, usually tracked tags, to progress story beats.
 
-
+#Rowan's briefcase picking your starter
+execute as @s[x=-700,y=68,z=-205,distance=..50,scores={StarterPick=0}] unless entity @e[x=-700,y=68,z=-205,distance=..3,type=armor_stand] run summon minecraft:interaction -700 68 -205 {width:1.5,height:1.5,response:1,Tags:[NPCs]}
+execute as @s[x=-700,y=68,z=-205,distance=..50,scores={StarterPick=0}] unless entity @e[x=-700,y=68,z=-205,distance=..3,type=armor_stand] run summon minecraft:armor_stand -700 68 -205 {ShowArms:1b,Invisible:1b,ArmorItems:[{},{},{},{id:"iron_hoe",Count:1,components:{"minecraft:custom_model_data":2}}],ArmorDropChances:[0f,0f,0f,0f],DisabledSlots:4144959,Rotation:[0.0f,0.0f]}
 
 
 

@@ -25,6 +25,15 @@ tag @a[tag=!FlyResort,x=2987,y=0,z=-2789,dx=322,dy=260,dz=220] add FlyResort
 
 
 
+#Sets up starters if they're missing
+execute if entity @a[x=-856,y=29,z=-340,dx=50,dy=40,dz=50] unless entity @e[x=-835,y=31,z=-315,dy=3,type=cobblemon:pokemon] run pokespawnat -835 31 -315 turtwig no_ai=yes level=5
+execute if entity @a[x=-856,y=29,z=-340,dx=50,dy=40,dz=50] unless entity @e[x=-831,y=31,z=-315,dy=3,type=cobblemon:pokemon] run pokespawnat -831 31 -315 chimchar no_ai=yes level=5
+execute if entity @a[x=-856,y=29,z=-340,dx=50,dy=40,dz=50] unless entity @e[x=-827,y=31,z=-315,dy=3,type=cobblemon:pokemon] run pokespawnat -827 31 -315 piplup no_ai=yes level=5
+
+execute if entity @a[x=-856,y=29,z=-340,dx=50,dy=40,dz=50] as @e[x=-835,y=31,z=-315,dx=10,dy=3,type=cobblemon:pokemon,nbt={PersistenceRequired:0b}] run data modify entity @s Invulnerable set value 1b
+execute if entity @a[x=-856,y=29,z=-340,dx=50,dy=40,dz=50] as @e[x=-835,y=31,z=-315,dx=10,dy=3,type=cobblemon:pokemon,nbt={PersistenceRequired:0b}] run data modify entity @s Unbattleable set value 1b
+execute if entity @a[x=-856,y=29,z=-340,dx=50,dy=40,dz=50] as @e[x=-835,y=31,z=-315,dx=10,dy=3,type=cobblemon:pokemon,nbt={PersistenceRequired:0b}] run data merge entity @s {Pokemon:{PokemonData:["uncatchable"]}}
+execute if entity @a[x=-856,y=29,z=-340,dx=50,dy=40,dz=50] as @e[x=-835,y=31,z=-315,dx=10,dy=3,type=cobblemon:pokemon,nbt={PersistenceRequired:0b}] run data merge entity @s {PersistenceRequired:1b}
 
 
 
