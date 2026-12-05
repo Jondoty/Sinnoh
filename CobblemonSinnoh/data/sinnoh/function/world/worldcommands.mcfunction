@@ -34,6 +34,14 @@ execute if entity @e[x=1389,y=62,z=-1662,dy=3,type=armor_stand,scores={DayTime=1
 execute if entity @e[x=1389,y=62,z=-1662,dy=3,type=armor_stand,scores={DayTime=18000..},tag=!DailyExecuted] run tag @e[x=1389,y=62,z=-1662,dy=3,type=armor_stand] add DailyExecuted
 tag @e[x=1389,y=62,z=-1662,dy=3,type=armor_stand,scores={DayTime=..1000},tag=DailyExecuted] remove DailyExecuted
 
+
+#----------------------------------------------------------------
+#Game Dialogues
+#Manages most story-driven dialogues and when they occur
+execute as @a[tag=!InDialogue] run function sinnoh:dialogue/dialoguetriggers
+
+
+
 #----------------------------------------------------------------
 
 #Removes a MusicCooldown score each run, resets music at 0
@@ -93,8 +101,8 @@ advancement revoke @a only sinnoh:click/ender_eye
 execute as @a[x=-1348,y=-64,z=349,dx=1526,dy=383,dz=1399] run effect give @s minecraft:slow_falling 60 10 true
 execute as @a[x=-1348,y=-64,z=349,dx=1526,dy=383,dz=1399] run effect give @s minecraft:jump_boost 60 5 true
 
-
-
+#Return portal
+execute as @a[x=-1348,y=-100,z=349,dx=1526,dy=40,dz=1399] run tp @s -424.26 206.93 1353.95 538.50 17.55
 
 
 
