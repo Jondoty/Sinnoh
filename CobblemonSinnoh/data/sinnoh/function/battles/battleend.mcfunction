@@ -44,8 +44,25 @@ execute as @s[tag=!RadioOff,scores={BattleEnd=6}] run scoreboard players set @s 
 #If the player is in a trainer battle and wins, fills lilypads around them with air to return back to the sea
 execute as @s[scores={BattleEnd=1}] at @s run fill ~20 65 ~20 ~-20 66 ~-20 air replace minecraft:lily_pad
 
-
+#------------------------------------
 #Story-beat activations here
+
+#Teleports the player out of the Distortion World
+execute as @s[x=-1348,y=-64,z=349,dx=1526,dy=383,dz=1399,scores={BattleEnd=6}] run effect give @s minecraft:blindness 3 1 true
+execute as @s[x=-1348,y=-64,z=349,dx=1526,dy=383,dz=1399,scores={BattleEnd=6}] run tp @s 2971.5 72.10 -1217.5 0.00 5.00
+execute as @s[x=-1348,y=-64,z=349,dx=1526,dy=383,dz=1399,scores={BattleEnd=6}] run scoreboard players set @s Location 85
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 scoreboard players set @s BattleEnd 0

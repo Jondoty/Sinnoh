@@ -1,0 +1,43 @@
+{   
+    "speakers": {
+        "player": {
+         "face": "q.player.face(true);",
+         "name": {
+        "type": "expression",
+        "expression": "q.player.username"
+      }
+    }
+      },
+    "pages": [
+        {
+            "id": "greeting",
+            "speaker": "player",
+            "lines": [
+                "It's a portal leading to the Distortion World... Would you like to leap into the portal and go to the Distortion World?"
+            ],
+            "input": {
+                "type": "option",
+                "vertical": false,
+                "options": [
+                    {
+                        "text": "Yes",
+                        "value": "yes",
+                        "action": [
+                            "q.run_command('execute as ' + q.player.username + ' at @s run effect give @s minecraft:blindness 5 1 true');",
+                            "q.run_command('execute as ' + q.player.username + ' at @s run tp @s -424 206 1353 538 17');",
+                            "q.dialogue.close();"
+                        ]
+                    },
+                    {
+                        "text": "No",
+                        "value": "no",
+                        "action": [
+                            "q.run_command('execute as ' + q.player.username + ' at @s run tp @s ~ ~ ~5');",
+                            "q.dialogue.close();"
+                        ]
+                    }
+                ]
+            }
+        }
+        ]
+    }

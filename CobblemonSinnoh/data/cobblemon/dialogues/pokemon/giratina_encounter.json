@@ -1,0 +1,43 @@
+{
+    "initializationAction": [
+        "q.run_command('playsound minecraft:giratina ambient ' + q.player.username + ' ~ ~ ~ 1 1 1');"
+    ],
+    "escapeAction": [],
+    "speakers": {
+        "pokemon": {
+            "name": "Giratina",
+            "face": {
+                "type": "artificial",
+                "modelType": "pokemon",
+                "identifier": "cobblemon:giratina",
+                "isLeftSide": true
+            }
+        }
+    },
+    "pages": [
+        {
+            "id": "greeting",
+            "speaker": "pokemon",
+            "lines": [
+                "...Bishaan!"
+            ],
+            "input": {
+                "type": "option",
+                "vertical": false,
+                "options": [
+                    {
+                        "text": "Close",
+                        "value": "close",
+                        "action": [
+                            "q.dialogue.close();",
+                            "q.run_command('data merge entity @e[x=-958,y=-36,z=1019,distance=..5,type=cobblemon:pokemon,limit=1,nbt={Pokemon:{Species:\"cobblemon:giratina\"}}] {Pokemon:{PokemonData:[\"catchable\"]}}');",
+                            "q.run_command('data modify entity @e[x=-958,y=-36,z=1019,distance=..5,type=cobblemon:pokemon,limit=1,nbt={Pokemon:{Species:\"cobblemon:giratina\"}}] Unbattleable set value 0b');",
+                            "q.run_command('kill @e[x=-958,y=-36,z=1019,distance=..5,type=minecraft:interaction]');",
+                            "q.run_command('tag ' + q.player.username + ' add GiratinaEncounter');"
+                        ]
+                    }
+                ]
+            }
+        }
+    ]
+}

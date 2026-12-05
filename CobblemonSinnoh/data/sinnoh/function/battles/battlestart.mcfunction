@@ -145,6 +145,8 @@ execute as @s[scores={BattleStart=40}] at @s if entity @e[distance=..30,type=cob
 execute as @s[scores={BattleStart=40}] at @s if entity @e[distance=..30,type=cobblemon:pokemon,nbt={Pokemon:{Species:"cobblemon:dialga",PokemonOriginalTrainerType:"NONE"}}] run tag @s add LegendaryDP
 execute as @s[scores={BattleStart=40}] at @s if entity @e[distance=..30,type=cobblemon:pokemon,nbt={Pokemon:{Species:"cobblemon:palkia",PokemonOriginalTrainerType:"NONE"}}] run tag @s add LegendaryDP
 
+#Giratina, adds back AI to Giratina when battle starts, lacks it so it doesn't run away
+execute as @s[scores={BattleStart=40}] at @s if entity @e[distance=..30,type=cobblemon:pokemon,nbt={Pokemon:{Species:"cobblemon:giratina",PokemonOriginalTrainerType:"NONE"}}] run data merge entity @n[distance=..25,type=cobblemon:pokemon,nbt={Pokemon:{Species:"cobblemon:giratina"}}] {NoAI:0b}
 execute as @s[scores={BattleStart=40}] at @s if entity @e[distance=..30,type=cobblemon:pokemon,nbt={Pokemon:{Species:"cobblemon:giratina",PokemonOriginalTrainerType:"NONE"}}] run tag @s add LegendaryGiratina
 
 execute as @s[scores={BattleStart=40}] at @s if entity @e[distance=..30,type=cobblemon:pokemon,nbt={Pokemon:{Species:"cobblemon:rotom",PokemonOriginalTrainerType:"NONE"}}] run tag @s add LegendaryGeneral
