@@ -13,7 +13,7 @@
             "weight": 80,
             "condition": {
                 "canSeeSky": false,
-                "minX": 10000, "maxX": 10001, "minZ": 50000, "maxZ": 50001, "minY": 0, "maxY": 58
+                "minX": 905, "maxX": 1160, "minZ": -4202, "maxZ": -4022, "minY": 43, "maxY": 51
             }
         },
         {
@@ -26,7 +26,7 @@
             "weight": 10,
             "condition": {
                 "canSeeSky": false,
-                "minX": 10000, "maxX": 10001, "minZ": 50000, "maxZ": 50001, "minY": 0, "maxY": 58
+                "minX": 905, "maxX": 1160, "minZ": -4202, "maxZ": -4022, "minY": 43, "maxY": 51
             }
         },
         {
@@ -39,7 +39,7 @@
             "weight": 10,
             "condition": {
                 "canSeeSky": false,
-                "minX": 10000, "maxX": 10001, "minZ": 50000, "maxZ": 50001, "minY": 0, "maxY": 58
+                "minX": 905, "maxX": 1160, "minZ": -4202, "maxZ": -4022, "minY": 43, "maxY": 51
             }
         },
 
@@ -57,7 +57,7 @@
             "weight": 80,
             "condition": {
                 "canSeeSky": false,
-                "minX": 20000, "maxX": 20001, "minZ": 50000, "maxZ": 50001, "minY": 0, "maxY": 58
+                "minX": 905, "maxX": 1160, "minZ": -4202, "maxZ": -4022, "minY": -13, "maxY": 42
             }
         },
         {
@@ -70,7 +70,7 @@
             "weight": 10,
             "condition": {
                 "canSeeSky": false,
-                "minX": 20000, "maxX": 20001, "minZ": 50000, "maxZ": 50001, "minY": 0, "maxY": 58
+                "minX": 905, "maxX": 1160, "minZ": -4202, "maxZ": -4022, "minY": -13, "maxY": 42
             }
         },
         {
@@ -83,7 +83,7 @@
             "weight": 10,
             "condition": {
                 "canSeeSky": false,
-                "minX": 20000, "maxX": 20001, "minZ": 50000, "maxZ": 50001, "minY": 0, "maxY": 58
+                "minX": 905, "maxX": 1160, "minZ": -4202, "maxZ": -4022, "minY": -13, "maxY": 42
             }
         },
 
@@ -101,7 +101,7 @@
             "weight": 80,
             "condition": {
                 "canSeeSky": false,
-                "minX": 30000, "maxX": 30001, "minZ": 50000, "maxZ": 50001, "minY": 0, "maxY": 58
+                "minX": 905, "maxX": 1160, "minZ": -4202, "maxZ": -4022, "minY": -61, "maxY": -14
             }
         },
         {
@@ -114,7 +114,7 @@
             "weight": 10,
             "condition": {
                 "canSeeSky": false,
-                "minX": 30000, "maxX": 30001, "minZ": 50000, "maxZ": 50001, "minY": 0, "maxY": 58
+                "minX": 905, "maxX": 1160, "minZ": -4202, "maxZ": -4022, "minY": -61, "maxY": -14
             }
         },
         {
@@ -127,7 +127,7 @@
             "weight": 10,
             "condition": {
                 "canSeeSky": false,
-                "minX": 30000, "maxX": 30001, "minZ": 50000, "maxZ": 50001, "minY": 0, "maxY": 58
+                "minX": 905, "maxX": 1160, "minZ": -4202, "maxZ": -4022, "minY": -61, "maxY": -14
             }
         }
     ]

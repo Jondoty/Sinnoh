@@ -1,0 +1,89 @@
+{
+    "enabled": true,
+    "neededInstalledMods": [],
+    "neededUninstalledMods": [],
+    "spawns": [
+        {
+            "id": "geodude-1",
+            "pokemon": "geodude",
+            "type": "pokemon",
+            "context": "grounded",
+            "bucket": "common",
+            "level": "22-23",
+            "weight": 95,
+            "condition": {
+                "canSeeSky": false,
+                "minX": 2569, "maxX": 2630, "minZ": -1366, "maxZ": -1282, "minY": 38, "maxY": 42
+            }
+        },
+        {
+            "id": "hippopotas-1",
+            "pokemon": "hippopotas",
+            "type": "pokemon",
+            "context": "grounded",
+            "bucket": "common",
+            "level": "22-23",
+            "weight": 5,
+            "condition": {
+                "canSeeSky": false,
+                "minX": 2569, "maxX": 2630, "minZ": -1366, "maxZ": -1282, "minY": 38, "maxY": 42
+            }
+        },
+
+
+        {
+            "id": "geodude-1",
+            "pokemon": "geodude",
+            "type": "pokemon",
+            "context": "grounded",
+            "bucket": "common",
+            "level": "22-24",
+            "weight": 90,
+            "condition": {
+                "canSeeSky": false,
+                "minX": 2321, "maxX": 2630, "minZ": -1281, "maxZ": -1196, "minY": 38, "maxY": 42
+            }
+        },
+        {
+            "id": "hippopotas-1",
+            "pokemon": "hippopotas",
+            "type": "pokemon",
+            "context": "grounded",
+            "bucket": "common",
+            "level": "22-24",
+            "weight": 10,
+            "condition": {
+                "canSeeSky": false,
+                "minX": 2321, "maxX": 2630, "minZ": -1281, "maxZ": -1196, "minY": 38, "maxY": 42
+            }
+        },
+
+
+        {
+            "id": "geodude-1",
+            "pokemon": "geodude",
+            "type": "pokemon",
+            "context": "grounded",
+            "bucket": "common",
+            "level": "22-24",
+            "weight": 90,
+            "condition": {
+                "canSeeSky": false,
+                "minX": 2178, "maxX": 2630, "minZ": -1195, "maxZ": -1111, "minY": 38, "maxY": 42
+            }
+        },
+        {
+            "id": "hippopotas-1",
+            "pokemon": "hippopotas",
+            "type": "pokemon",
+            "context": "grounded",
+            "bucket": "common",
+            "level": "22-25",
+            "weight": 20,
+            "condition": {
+                "canSeeSky": false,
+                "minX": 2178, "maxX": 2630, "minZ": -1195, "maxZ": -1111, "minY": 38, "maxY": 42
+            }
+        }
+    ]
+}

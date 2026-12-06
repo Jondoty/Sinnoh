@@ -1,0 +1,23 @@
+{
+    "enabled": true,
+    "neededInstalledMods": [],
+    "neededUninstalledMods": [],
+    "spawns": [
+        {
+            "id": "unown-1",
+            "pokemon": "unown",
+            "type": "pokemon",
+            "context": "grounded",
+            "bucket": "common",
+            "level": "20-30",
+            "weight": 15,
+            "condition": {
+                "neededNearbyBlocks": [
+                    "minecraft:andesite"
+                ],
+                "canSeeSky": false,
+                "minX": 1599, "maxX": 1843, "minZ": -1537, "maxZ": -1398, "minY": -41, "maxY": 62
+            }
+        }
+    ]
+}

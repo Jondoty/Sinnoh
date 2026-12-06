@@ -13,8 +13,11 @@
             "weight": 25,
             "condition": {
                 "canSeeSky": false,
+                "neededNearbyBlocks": [
+                    "minecraft:andesite"
+                ],
                 "timeRange": "morning,evening,day,night",
-                "minX": 10000, "maxX": 10001, "minZ": 50000, "maxZ": 50001, "minY": 0, "maxY": 58
+                "minX": 2857, "maxX": 3066, "minZ": -1439, "maxZ": -1256, "minY": 20, "maxY": 58
             }
         },
         {
@@ -27,8 +30,11 @@
             "weight": 30,
             "condition": {
                 "canSeeSky": false,
+                "neededNearbyBlocks": [
+                    "minecraft:andesite"
+                ],
                 "timeRange": "morning,evening,day",
-                "minX": 10000, "maxX": 10001, "minZ": 50000, "maxZ": 50001, "minY": 0, "maxY": 58
+                "minX": 2857, "maxX": 3066, "minZ": -1439, "maxZ": -1256, "minY": 20, "maxY": 58
             }
         },
         {
@@ -41,8 +47,11 @@
             "weight": 20,
             "condition": {
                 "canSeeSky": false,
+                "neededNearbyBlocks": [
+                    "minecraft:andesite"
+                ],
                 "timeRange": "night",
-                "minX": 10000, "maxX": 10001, "minZ": 50000, "maxZ": 50001, "minY": 0, "maxY": 58
+                "minX": 2857, "maxX": 3066, "minZ": -1439, "maxZ": -1256, "minY": 20, "maxY": 58
             }
         },
         {
@@ -55,8 +64,11 @@
             "weight": 5,
             "condition": {
                 "canSeeSky": false,
+                "neededNearbyBlocks": [
+                    "minecraft:andesite"
+                ],
                 "timeRange": "morning,evening,day,night",
-                "minX": 10000, "maxX": 10001, "minZ": 50000, "maxZ": 50001, "minY": 0, "maxY": 58
+                "minX": 2857, "maxX": 3066, "minZ": -1439, "maxZ": -1256, "minY": 20, "maxY": 58
             }
         },
         {
@@ -69,8 +81,11 @@
             "weight": 10,
             "condition": {
                 "canSeeSky": false,
+                "neededNearbyBlocks": [
+                    "minecraft:andesite"
+                ],
                 "timeRange": "night",
-                "minX": 10000, "maxX": 10001, "minZ": 50000, "maxZ": 50001, "minY": 0, "maxY": 58
+                "minX": 2857, "maxX": 3066, "minZ": -1439, "maxZ": -1256, "minY": 20, "maxY": 58
             }
         },
         {
@@ -83,8 +98,11 @@
             "weight": 10,
             "condition": {
                 "canSeeSky": false,
+                "neededNearbyBlocks": [
+                    "minecraft:andesite"
+                ],
                 "timeRange": "morning,evening,day,night",
-                "minX": 10000, "maxX": 10001, "minZ": 50000, "maxZ": 50001, "minY": 0, "maxY": 58
+                "minX": 2857, "maxX": 3066, "minZ": -1439, "maxZ": -1256, "minY": 20, "maxY": 58
             }
         },
         {
@@ -97,8 +115,11 @@
             "weight": 20,
             "condition": {
                 "canSeeSky": false,
+                "neededNearbyBlocks": [
+                    "minecraft:andesite"
+                ],
                 "timeRange": "morning,evening,day,night",
-                "minX": 10000, "maxX": 10001, "minZ": 50000, "maxZ": 50001, "minY": 0, "maxY": 58
+                "minX": 2857, "maxX": 3066, "minZ": -1439, "maxZ": -1256, "minY": 20, "maxY": 58
             }
         },
 
@@ -116,8 +137,11 @@
             "weight": 25,
             "condition": {
                 "canSeeSky": false,
+                "neededNearbyBlocks": [
+                    "minecraft:andesite"
+                ],
                 "timeRange": "morning,evening,day,night",
-                "minX": 20000, "maxX": 20001, "minZ": 50000, "maxZ": 50001, "minY": 0, "maxY": 58
+                "minX": 2857, "maxX": 3066, "minZ": -1439, "maxZ": -1256, "minY": -14, "maxY": 19
             }
         },
         {
@@ -130,8 +154,11 @@
             "weight": 30,
             "condition": {
                 "canSeeSky": false,
+                "neededNearbyBlocks": [
+                    "minecraft:andesite"
+                ],
                 "timeRange": "morning,evening,day",
-                "minX": 20000, "maxX": 20001, "minZ": 50000, "maxZ": 50001, "minY": 0, "maxY": 58
+                "minX": 2857, "maxX": 3066, "minZ": -1439, "maxZ": -1256, "minY": -14, "maxY": 19
             }
         },
         {
@@ -144,8 +171,11 @@
             "weight": 20,
             "condition": {
                 "canSeeSky": false,
+                "neededNearbyBlocks": [
+                    "minecraft:andesite"
+                ],
                 "timeRange": "night",
-                "minX": 20000, "maxX": 20001, "minZ": 50000, "maxZ": 50001, "minY": 0, "maxY": 58
+                "minX": 2857, "maxX": 3066, "minZ": -1439, "maxZ": -1256, "minY": -14, "maxY": 19
             }
         },
         {
@@ -158,8 +188,11 @@
             "weight": 4,
             "condition": {
                 "canSeeSky": false,
+                "neededNearbyBlocks": [
+                    "minecraft:andesite"
+                ],
                 "timeRange": "morning,evening,day,night",
-                "minX": 20000, "maxX": 20001, "minZ": 50000, "maxZ": 50001, "minY": 0, "maxY": 58
+                "minX": 2857, "maxX": 3066, "minZ": -1439, "maxZ": -1256, "minY": -14, "maxY": 19
             }
         },
         {
@@ -172,8 +205,11 @@
             "weight": 10,
             "condition": {
                 "canSeeSky": false,
+                "neededNearbyBlocks": [
+                    "minecraft:andesite"
+                ],
                 "timeRange": "morning,evening,day",
-                "minX": 20000, "maxX": 20001, "minZ": 50000, "maxZ": 50001, "minY": 0, "maxY": 58
+                "minX": 2857, "maxX": 3066, "minZ": -1439, "maxZ": -1256, "minY": -14, "maxY": 19
             }
         },
         {
@@ -186,8 +222,11 @@
             "weight": 10,
             "condition": {
                 "canSeeSky": false,
+                "neededNearbyBlocks": [
+                    "minecraft:andesite"
+                ],
                 "timeRange": "night",
-                "minX": 20000, "maxX": 20001, "minZ": 50000, "maxZ": 50001, "minY": 0, "maxY": 58
+                "minX": 2857, "maxX": 3066, "minZ": -1439, "maxZ": -1256, "minY": -14, "maxY": 19
             }
         },
         {
@@ -200,8 +239,11 @@
             "weight": 9,
             "condition": {
                 "canSeeSky": false,
+                "neededNearbyBlocks": [
+                    "minecraft:andesite"
+                ],
                 "timeRange": "morning,evening,day,night",
-                "minX": 20000, "maxX": 20001, "minZ": 50000, "maxZ": 50001, "minY": 0, "maxY": 58
+                "minX": 2857, "maxX": 3066, "minZ": -1439, "maxZ": -1256, "minY": -14, "maxY": 19
             }
         },
         {
@@ -214,8 +256,11 @@
             "weight": 20,
             "condition": {
                 "canSeeSky": false,
+                "neededNearbyBlocks": [
+                    "minecraft:andesite"
+                ],
                 "timeRange": "morning,evening,day,night",
-                "minX": 20000, "maxX": 20001, "minZ": 50000, "maxZ": 50001, "minY": 0, "maxY": 58
+                "minX": 2857, "maxX": 3066, "minZ": -1439, "maxZ": -1256, "minY": -14, "maxY": 19
             }
         },
         {
@@ -228,8 +273,11 @@
             "weight": 1,
             "condition": {
                 "canSeeSky": false,
+                "neededNearbyBlocks": [
+                    "minecraft:andesite"
+                ],
                 "timeRange": "morning,evening,day,night",
-                "minX": 20000, "maxX": 20001, "minZ": 50000, "maxZ": 50001, "minY": 0, "maxY": 58
+                "minX": 2857, "maxX": 3066, "minZ": -1439, "maxZ": -1256, "minY": -14, "maxY": 19
             }
         },
 
@@ -247,7 +295,10 @@
             "weight": 25,
             "condition": {
                 "canSeeSky": false,
-                "minX": 30000, "maxX": 30001, "minZ": 50000, "maxZ": 50001, "minY": 0, "maxY": 58
+                "neededNearbyBlocks": [
+                    "minecraft:andesite"
+                ],
+                "minX": 2857, "maxX": 3066, "minZ": -1622, "maxZ": -1440, "minY": -14, "maxY": 58
             }
         },
         {
@@ -260,7 +311,10 @@
             "weight": 30,
             "condition": {
                 "canSeeSky": false,
-                "minX": 30000, "maxX": 30001, "minZ": 50000, "maxZ": 50001, "minY": 0, "maxY": 58
+                "neededNearbyBlocks": [
+                    "minecraft:andesite"
+                ],
+                "minX": 2857, "maxX": 3066, "minZ": -1622, "maxZ": -1440, "minY": -14, "maxY": 58
             }
         },
         {
@@ -273,7 +327,10 @@
             "weight": 5,
             "condition": {
                 "canSeeSky": false,
-                "minX": 30000, "maxX": 30001, "minZ": 50000, "maxZ": 50001, "minY": 0, "maxY": 58
+                "neededNearbyBlocks": [
+                    "minecraft:andesite"
+                ],
+                "minX": 2857, "maxX": 3066, "minZ": -1622, "maxZ": -1440, "minY": -14, "maxY": 58
             }
         },
         {
@@ -286,7 +343,10 @@
             "weight": 10,
             "condition": {
                 "canSeeSky": false,
-                "minX": 30000, "maxX": 30001, "minZ": 50000, "maxZ": 50001, "minY": 0, "maxY": 58
+                "neededNearbyBlocks": [
+                    "minecraft:andesite"
+                ],
+                "minX": 2857, "maxX": 3066, "minZ": -1622, "maxZ": -1440, "minY": -14, "maxY": 58
             }
         },
         {
@@ -299,7 +359,10 @@
             "weight": 20,
             "condition": {
                 "canSeeSky": false,
-                "minX": 30000, "maxX": 30001, "minZ": 50000, "maxZ": 50001, "minY": 0, "maxY": 58
+                "neededNearbyBlocks": [
+                    "minecraft:andesite"
+                ],
+                "minX": 2857, "maxX": 3066, "minZ": -1622, "maxZ": -1440, "minY": -14, "maxY": 58
             }
         }
     ]

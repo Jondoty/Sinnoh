@@ -112,6 +112,45 @@
                 "minX": -575, "maxX": -459, "minZ": -3338, "maxZ": -3225, "minY": -14, "maxY": 22
             }
         },
+                {
+            "id": "golbat-1",
+            "pokemon": "golbat",
+            "type": "pokemon",
+            "context": "grounded",
+            "bucket": "common",
+            "level": "30-33",
+            "weight": 20,
+            "condition": {
+                "canSeeSky": false,
+                "minX": -692, "maxX": -459, "minZ": -3289, "maxZ": -2884, "minY": -14, "maxY": 57
+            }
+        },
+        {
+            "id": "graveler-1",
+            "pokemon": "graveler",
+            "type": "pokemon",
+            "context": "grounded",
+            "bucket": "common",
+            "level": "30-33",
+            "weight": 70,
+            "condition": {
+                "canSeeSky": false,
+                "minX": -692, "maxX": -459, "minZ": -3289, "maxZ": -2884, "minY": -14, "maxY": 57
+            }
+        },
+        {
+            "id": "onix-1",
+            "pokemon": "onix",
+            "type": "pokemon",
+            "context": "grounded",
+            "bucket": "common",
+            "level": "30-33",
+            "weight": 10,
+            "condition": {
+                "canSeeSky": false,
+                "minX": -692, "maxX": -459, "minZ": -3289, "maxZ": -2884, "minY": -14, "maxY": 57
+            }
+        },
 
 
 
@@ -228,7 +267,7 @@
             "weight": 20,
             "condition": {
                 "canSeeSky": false,
-                "minX": -692, "maxX": -459, "minZ": -3189, "maxZ": -2884, "minY": -14, "maxY": 13
+                "minX": -692, "maxX": -459, "minZ": -3189, "maxZ": -2884, "minY": -14, "maxY": 58
             }
         },
         {
@@ -241,7 +280,7 @@
             "weight": 50,
             "condition": {
                 "canSeeSky": false,
-                "minX": -692, "maxX": -459, "minZ": -3189, "maxZ": -2884, "minY": -14, "maxY": 13
+                "minX": -692, "maxX": -459, "minZ": -3189, "maxZ": -2884, "minY": -14, "maxY": 58
             }
         },
         {
@@ -254,7 +293,7 @@
             "weight": 20,
             "condition": {
                 "canSeeSky": false,
-                "minX": -692, "maxX": -459, "minZ": -3189, "maxZ": -2884, "minY": -14, "maxY": 13
+                "minX": -692, "maxX": -459, "minZ": -3189, "maxZ": -2884, "minY": -14, "maxY": 58
             }
         },
         {
@@ -267,7 +306,7 @@
             "weight": 10,
             "condition": {
                 "canSeeSky": false,
-                "minX": -692, "maxX": -459, "minZ": -3189, "maxZ": -2884, "minY": -14, "maxY": 13
+                "minX": -692, "maxX": -459, "minZ": -3189, "maxZ": -2884, "minY": -14, "maxY": 58
             }
         },
 
