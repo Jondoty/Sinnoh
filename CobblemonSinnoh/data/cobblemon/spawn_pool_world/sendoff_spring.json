@@ -185,7 +185,7 @@
             "id": "golduck-1",
             "pokemon": "golduck",
             "type": "pokemon",
-            "spawnablePositionType": "submerged",
+            "spawnablePositionType": "surface",
             "bucket": "common",
             "level": "20-40",
             "weight": 100,
