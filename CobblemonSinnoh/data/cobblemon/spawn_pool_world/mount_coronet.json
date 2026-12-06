@@ -670,6 +670,25 @@
             }
         },
         {
+            "id": "feebas-1",
+            "pokemon": "feebas",
+            "type": "pokemon",
+            "context": "fishing",
+            "bucket": "common",
+            "level": "10-20",
+            "weight": 100,
+            "condition": {
+                "minX": 813, "maxX": 1002, "minZ": -2739, "maxZ": -2255, "minY": 19, "maxY": 58,
+                "minLureLevel": 1,
+                "maxLureLevel": 3,
+                "biomes": [
+                    "minecraft:river"
+                ]
+            }
+        },
+
+        
+        {
             "id": "clefairy-1",
             "pokemon": "clefairy",
             "type": "pokemon",

@@ -7,8 +7,15 @@ scoreboard players remove @e[x=1346,y=61,z=-1662,dx=20,dy=3,scores={Cooldown=2..
 execute as @a run function sinnoh:hms/cutregen
 
 
-
-
+#Rotates around Feebas Fishing tiles based ond day of week
+execute if entity @a[x=823,y=19,z=-2596,dx=180,dy=40,dz=342] run fillbiome 967 36 -2325 879 32 -2495 minecraft:jungle
+execute if entity @a[x=823,y=19,z=-2596,dx=180,dy=40,dz=342] if entity @e[x=1389,y=62,z=-1662,dy=3,type=armor_stand,scores={WeekdayTrack=1}] run fillbiome 903 32 -2483 913 36 -2473 minecraft:river
+execute if entity @a[x=823,y=19,z=-2596,dx=180,dy=40,dz=342] if entity @e[x=1389,y=62,z=-1662,dy=3,type=armor_stand,scores={WeekdayTrack=2}] run fillbiome 889 32 -2408 899 36 -2398 minecraft:river
+execute if entity @a[x=823,y=19,z=-2596,dx=180,dy=40,dz=342] if entity @e[x=1389,y=62,z=-1662,dy=3,type=armor_stand,scores={WeekdayTrack=3}] run fillbiome 914 32 -2356 924 36 -2346 minecraft:river
+execute if entity @a[x=823,y=19,z=-2596,dx=180,dy=40,dz=342] if entity @e[x=1389,y=62,z=-1662,dy=3,type=armor_stand,scores={WeekdayTrack=4}] run fillbiome 933 32 -2467 943 36 -2457 minecraft:river
+execute if entity @a[x=823,y=19,z=-2596,dx=180,dy=40,dz=342] if entity @e[x=1389,y=62,z=-1662,dy=3,type=armor_stand,scores={WeekdayTrack=5}] run fillbiome 915 32 -2392 925 36 -2382 minecraft:river
+execute if entity @a[x=823,y=19,z=-2596,dx=180,dy=40,dz=342] if entity @e[x=1389,y=62,z=-1662,dy=3,type=armor_stand,scores={WeekdayTrack=6}] run fillbiome 886 32 -2454 896 36 -2444 minecraft:river
+execute if entity @a[x=823,y=19,z=-2596,dx=180,dy=40,dz=342] if entity @e[x=1389,y=62,z=-1662,dy=3,type=armor_stand,scores={WeekdayTrack=7}] run fillbiome 952 32 -2361 962 36 -2351 minecraft:river
 
 
 

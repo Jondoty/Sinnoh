@@ -143,7 +143,12 @@ execute positioned 2888 -2 -3741 as @e[distance=..5,type=cobblemon:pokemon,nbt={
 execute positioned 2888 -2 -3741 as @e[distance=..5,type=cobblemon:pokemon,nbt={Pokemon:{Species:"cobblemon:heatran"}},nbt={PersistenceRequired:0b}] run data modify entity @s PersistenceRequired set value 1
 
 
-
+#Spiritomb, just toss an Odd Keystone into the tower
+execute as @e[x=1794,y=72,z=-984,dx=2,dy=1,dz=2,nbt={Item:{count:1,id:"minecraft:miner_pottery_sherd"}}] at @s run tellraw @a[distance=..10] ["",{"text":"<"},{"text":"Spiritomb","color":"light_purple"},{"text":"> "},{"text":"Yulaaah","obfuscated":true},{"text":"!"}]
+execute as @e[x=1794,y=72,z=-984,dx=2,dy=1,dz=2,nbt={Item:{count:1,id:"minecraft:miner_pottery_sherd"}}] at @s run playsound cobblemon:pokemon.spiritomb.cry ambient @a[distance=..10] ~ ~ ~ 1 1 1
+execute as @e[x=1794,y=72,z=-984,dx=2,dy=1,dz=2,nbt={Item:{count:1,id:"minecraft:miner_pottery_sherd"}}] at @s run particle cloud ~ ~ ~ 1 1 1 1 100
+execute as @e[x=1794,y=72,z=-984,dx=2,dy=1,dz=2,nbt={Item:{count:1,id:"minecraft:miner_pottery_sherd"}}] at @s run pokespawn spiritomb level=25
+execute as @e[x=1794,y=72,z=-984,dx=2,dy=1,dz=2,nbt={Item:{count:1,id:"minecraft:miner_pottery_sherd"}}] run kill @s[nbt={Item:{count:1,id:"minecraft:miner_pottery_sherd"}}]
 
 
 
