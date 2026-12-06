@@ -1272,28 +1272,29 @@ execute as @s[x=2959,y=72,z=-1231,dx=7,dy=3] run tp @s 2962 24 -1305
 
 #------------
 #Ruin Maniac Tunnel
-
+#Runs a check on how many Unown forms you have caught in storage
+execute as @s[x=2617,y=72,z=-1243,dz=8,dy=3] run function sinnoh:tools/unowncheck
 
 #Full Tunnel
 execute as @s[x=2617,y=40,z=-1155,dz=5,dy=3] run playsound door ambient @s ~ ~ ~ 1 1 1
 execute as @s[x=2617,y=40,z=-1155,dz=5,dy=3] run tp @s 2618 72 -1239
 
-execute as @s[x=2617,y=72,z=-1243,dz=8,dy=3] run playsound door ambient @s ~ ~ ~ 1 1 1
-execute as @s[x=2617,y=72,z=-1243,dz=8,dy=3] run tp @s 2616 40 -1153
+execute as @s[x=2617,y=72,z=-1243,dz=8,dy=3,scores={PokeHave=26..}] run playsound door ambient @s ~ ~ ~ 1 1 1
+execute as @s[x=2617,y=72,z=-1243,dz=8,dy=3,scores={PokeHave=26..}] run tp @s 2616 40 -1153
 
 #Medium tunnel
 execute as @s[x=2618,y=40,z=-1241,dz=5,dy=3] run playsound door ambient @s ~ ~ ~ 1 1 1
 execute as @s[x=2618,y=40,z=-1241,dz=5,dy=3] run tp @s 2618 72 -1239
 
-execute as @s[x=2617,y=72,z=-1243,dz=8,dy=3] run playsound door ambient @s ~ ~ ~ 1 1 1
-execute as @s[x=2617,y=72,z=-1243,dz=8,dy=3] run tp @s 2617 40 -1239
+execute as @s[x=2617,y=72,z=-1243,dz=8,dy=3,scores={PokeHave=11..25}] run playsound door ambient @s ~ ~ ~ 1 1 1
+execute as @s[x=2617,y=72,z=-1243,dz=8,dy=3,scores={PokeHave=11..25}] run tp @s 2617 40 -1239
 
 #Shortest tunnel, default
 execute as @s[x=2618,y=40,z=-1327,dz=5,dy=3] run playsound door ambient @s ~ ~ ~ 1 1 1
 execute as @s[x=2618,y=40,z=-1327,dz=5,dy=3] run tp @s 2618 72 -1239
 
-execute as @s[x=2617,y=72,z=-1243,dz=8,dy=3] run playsound door ambient @s ~ ~ ~ 1 1 1
-execute as @s[x=2617,y=72,z=-1243,dz=8,dy=3] run tp @s 2617 40 -1325
+execute as @s[x=2617,y=72,z=-1243,dz=8,dy=3,scores={PokeHave=..10}] run playsound door ambient @s ~ ~ ~ 1 1 1
+execute as @s[x=2617,y=72,z=-1243,dz=8,dy=3,scores={PokeHave=..10}] run tp @s 2617 40 -1325
 
 
 #Full Tunnel Exit to Solaceon Ruins 2F
