@@ -35,6 +35,9 @@ execute if entity @e[x=1389,y=62,z=-1662,dy=3,type=armor_stand,scores={DayTime=1
 tag @e[x=1389,y=62,z=-1662,dy=3,type=armor_stand,scores={DayTime=..1000},tag=DailyExecuted] remove DailyExecuted
 
 
+#Runs seal particles on nearby Pokemon
+execute as @a at @s if entity @e[distance=..15,type=cobblemon:pokemon] run function sinnoh:triggers/seals
+
 #----------------------------------------------------------------
 #Game Dialogues
 #Manages most story-driven dialogues and when they occur
