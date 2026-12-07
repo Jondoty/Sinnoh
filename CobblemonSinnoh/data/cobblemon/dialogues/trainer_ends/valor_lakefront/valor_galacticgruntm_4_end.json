@@ -40,25 +40,7 @@
             "id": "page3",
             "speaker": "npc",
             "lines": [
-                "The no."
-            ],
-            "input": {
-                "type": "option",
-                "vertical": false,
-                "options": [
-                    {
-                        "text": "Next",
-                        "value": "next",
-                        "action": "q.dialogue.set_page('page4');"
-                    }
-                ]
-            }
-        },
-        {
-            "id": "page4",
-            "speaker": "npc",
-            "lines": [
-                "1 syndicate in the world!"
+                "The no. 1 syndicate in the world!"
             ],
             "input": {
                 "type": "option",

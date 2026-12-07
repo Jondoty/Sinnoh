@@ -33,7 +33,7 @@
       "id": "page2",
       "speaker": "npc",
       "lines": [
-        "I should be trading Pokémon more! The more trades I make, the better my odds of winning the Pokémon"
+        "I should be trading Pokémon more! The more trades I make, the better my odds of winning the Pokémon Lottery!"
       ],
       "input": {
         "type": "option",
@@ -51,7 +51,7 @@
       "id": "page3",
       "speaker": "npc",
       "lines": [
-        "Lottery! Why? Because the ID No. of a Pokémon is different from Trainer to Trainer!"
+        "Why? Because the ID No. of a Pokémon is different from Trainer to Trainer!"
       ],
       "input": {
         "type": "option",

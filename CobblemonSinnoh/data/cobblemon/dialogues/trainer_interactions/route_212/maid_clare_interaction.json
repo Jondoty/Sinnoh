@@ -39,25 +39,7 @@
             "id": "page2",
             "speaker": "npc",
             "lines": [
-                "Prepare for no."
-            ],
-            "input": {
-                "type": "option",
-                "vertical": false,
-                "options": [
-                    {
-                        "text": "Next",
-                        "value": "next",
-                        "action": "q.dialogue.set_page('page3');"
-                    }
-                ]
-            }
-        },
-        {
-            "id": "page3",
-            "speaker": "npc",
-            "lines": [
-                "5!"
+                "Prepare for no. 5!"
             ],
             "input": {
                 "type": "option",

@@ -320,7 +320,7 @@
             "lines": [
                 {
                     "type": "expression",
-                    "expression": "' + q.player.username + ', I can not explain what it means to be strong.';"
+                    "expression": "q.player.username + ' , I can not explain what it means to be strong.';"
                 }
             ],
             "input": {

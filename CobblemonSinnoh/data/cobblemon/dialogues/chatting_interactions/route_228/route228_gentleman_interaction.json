@@ -58,8 +58,13 @@
         "vertical": false,
         "options": [
           {
-            "text": "Next",
-            "value": "next",
+            "text": "Yes",
+            "value": "yes",
+            "action": "q.dialogue.set_page('page5');"
+          },
+          {
+            "text": "No",
+            "value": "no",
             "action": "q.dialogue.set_page('page4');"
           }
         ]
@@ -69,7 +74,7 @@
       "id": "page4",
       "speaker": "npc",
       "lines": [
-        "No) Ah... Pay me no heed, then. I only hoped to unburden myself of some guilt..."
+        "Ah... Pay me no heed, then. I only hoped to unburden myself of some guilt..."
       ],
       "input": {
         "type": "option",
@@ -78,7 +83,7 @@
           {
             "text": "Next",
             "value": "next",
-            "action": "q.dialogue.set_page('page5');"
+            "action": "q.dialogue.close();"
           }
         ]
       }
@@ -87,7 +92,7 @@
       "id": "page5",
       "speaker": "npc",
       "lines": [
-        "Yes) No... I shouldn't burden you with this. My grandson grew up in that city by the sea."
+        "No... I shouldn't burden you with this. My grandson grew up in that city by the sea."
       ],
       "input": {
         "type": "option",
