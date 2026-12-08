@@ -1,5 +1,6 @@
 {
     "hitbox": "player",
+    "skill": 4,
     "resourceIdentifier": "cobblemon:schoolboy",
     "ai": [
         {

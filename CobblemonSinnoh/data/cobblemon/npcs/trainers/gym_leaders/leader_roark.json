@@ -1,5 +1,6 @@
 {
     "hitbox": "player",
+    "skill": 5,
     "resourceIdentifier": "cobblemon:roark",
     "ai": [
         {
