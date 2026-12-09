@@ -46,11 +46,11 @@
     "party": {
         "type": "simple",
         "pokemon": [
-            "Whiscash level=66",
-            "Gliscor level=69",
-            "Hippowdon level=68",
-            "Golem level=68",
-            "Rhyperior level=71"
+            "Whiscash level=66 moves=earthpower,aquatail,zenheadbutt,sandstorm attack_iv=30 defence_iv=30 hp_iv=30 special_attack_iv=30 special_defence_iv=30 speed_iv=30",
+            "Gliscor level=69 moves=earthquake,icefang,firefang,thunderfang attack_iv=30 defence_iv=30 hp_iv=30 special_attack_iv=30 special_defence_iv=30 speed_iv=30",
+            "Hippowdon level=68 moves=earthquake,stoneedge,crunch,yarn attack_iv=30 defence_iv=30 hp_iv=30 special_attack_iv=30 special_defence_iv=30 speed_iv=30",
+            "Golem level=68 moves=earthquake,firepunch,thunderpunch,sandstorm attack_iv=30 defence_iv=30 hp_iv=30 special_attack_iv=30 special_defence_iv=30 speed_iv=30",
+            "Rhyperior level=71 moves=earthquake,rockwrecker,megahorn,avalanche held_item=cobblemon:sitrus_berry attack_iv=30 defence_iv=30 hp_iv=30 special_attack_iv=30 special_defence_iv=30 speed_iv=30"
         ]
     },
     "config": [

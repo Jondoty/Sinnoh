@@ -42,7 +42,7 @@
         "type": "dialogue",
         "dialogue": "cobblemon:leader_candice_interaction"
     },
-    "name": "Leader",
+    "name": "Candice",
     "party": {
         "type": "simple",
         "pokemon": [

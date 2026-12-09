@@ -46,11 +46,11 @@
     "party": {
         "type": "simple",
         "pokemon": [
-            "MrMine level=69",
-            "Espeon level=71",
-            "Bronzong level=70",
-            "Alakazam level=72",
-            "Gallade level=75"
+            "MrMime level=69 moves=psychic,thunderbolt,reflect,lightscreen attack_iv=30 defence_iv=30 hp_iv=30 special_attack_iv=30 special_defence_iv=30 speed_iv=30",
+            "Espeon level=71 moves=psychic,shadowball,quickattack,signalbeam attack_iv=30 defence_iv=30 hp_iv=30 special_attack_iv=30 special_defence_iv=30 speed_iv=30",
+            "Bronzong level=70 moves=psychic,gyroball,earthquake,calmmind attack_iv=30 defence_iv=30 hp_iv=30 special_attack_iv=30 special_defence_iv=30 speed_iv=30",
+            "Alakazam level=72 moves=psychic,energyball,focusblast,recover attack_iv=30 defence_iv=30 hp_iv=30 special_attack_iv=30 special_defence_iv=30 speed_iv=30",
+            "Gallade level=75 moves=drainpunch,psychocut,leafblade,stoneedge held_item=cobblemon:sitrus_berry attack_iv=30 defence_iv=30 hp_iv=30 special_attack_iv=30 special_defence_iv=30 speed_iv=30"
         ]
     },
     "config": [

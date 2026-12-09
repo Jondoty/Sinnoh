@@ -45,12 +45,12 @@
     "name": "Aaron",
     "party": {
         "type": "simple",
-        "pokemon": [
-            "Yanmega level=65",
-            "Scizor level=65",
-            "Vespiquen level=66",
-            "Heracross level=67",
-            "Drapion level=69"
+        "pokemon": [      
+            "Yanmega level=65 moves=airslash,bugbuzz,uturn,doubleteam attack_iv=30 defence_iv=30 hp_iv=30 special_attack_iv=30 special_defence_iv=30 speed_iv=30",
+            "Scizor level=65 moves=ironhead,xscissor,nightslash,quickattack attack_iv=30 defence_iv=30 hp_iv=30 special_attack_iv=30 special_defence_iv=30 speed_iv=30",
+            "Vespiquen level=66 moves=attackorder,defendorder,healorder,powergem attack_iv=30 defence_iv=30 hp_iv=30 special_attack_iv=30 special_defence_iv=30 speed_iv=30",
+            "Heracross level=67 moves=megahorn,closecombat,stoneedge,nightslash attack_iv=30 defence_iv=30 hp_iv=30 special_attack_iv=30 special_defence_iv=30 speed_iv=30",
+            "Drapion level=69 moves=,xscissor,crosspoison,icefang,aerialace held_item=cobblemon:sitrus_berry attack_iv=30 defence_iv=30 hp_iv=30 special_attack_iv=30 special_defence_iv=30 speed_iv=30"
         ]
     },
     "config": [

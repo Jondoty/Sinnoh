@@ -46,12 +46,12 @@
     "party": {
         "type": "simple",
         "pokemon": [
-            "Spiritomb level=58",
-            "Roserade level=58",
-            "Togekiss level=60",
-            "Lucario level=60",
-            "Milotic level=58",
-            "Garchomp level=62"
+            "Spiritomb level=58 moves=darkpulse,psychic,silverwind,ominouswind ability=pressure attack_iv=30 defence_iv=30 hp_iv=30 special_attack_iv=30 special_defence_iv=30 speed_iv=30",
+            "Roserade level=58 moves=energyball,sludgebomb,shadowball,extrasensory ability=naturalcure attack_iv=30 defence_iv=30 hp_iv=30 special_attack_iv=30 special_defence_iv=30 speed_iv=30",
+            "Togekiss level=60 moves=airslash,aurasphere,waterpulse,psychic ability=hustle attack_iv=30 defence_iv=30 hp_iv=30 special_attack_iv=30 special_defence_iv=30 speed_iv=30",
+            "Lucario level=60 moves=aurasphere,dragonpulse,psychic,earthquake ability=steadyfast attack_iv=30 defence_iv=30 hp_iv=30 special_attack_iv=30 special_defence_iv=30 speed_iv=30",
+            "Milotic level=58 moves=surf,icebeam,mirrorcoat,aquaring ability=marvelscale attack_iv=30 defence_iv=30 hp_iv=30 special_attack_iv=30 special_defence_iv=30 speed_iv=30",
+            "Garchomp level=62 moves=dragonrush,earthquake,brickbreak,gigaimpact held_item=cobblemon:sitrus_berry ability=sandveil attack_iv=30 defence_iv=30 hp_iv=30 special_attack_iv=30 special_defence_iv=30 speed_iv=30"
         ]
     },
     "config": [
