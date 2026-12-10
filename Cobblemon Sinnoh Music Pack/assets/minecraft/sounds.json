@@ -519,6 +519,14 @@
       }
     ]
   },
+  "elitefour": {
+    "sounds": [
+      {
+        "name": "sinnoh/world/elitefour",
+        "stream": true
+      }
+    ]
+  },
   "eterna_city_night": {
     "sounds": [
       {
@@ -655,10 +663,10 @@
       }
     ]
   },
-  "amity_Square": {
+  "amity_square": {
     "sounds": [
       {
-        "name": "sinnoh/world/amity_Square",
+        "name": "sinnoh/world/amity_square",
         "stream": true
       }
     ]

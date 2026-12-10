@@ -176,7 +176,7 @@
                         "text": "§c⚔ Battle ⚔§r",
                         "value": "battle",
                         "action": [
-                            "q.run_command('scoreboard players set ' + q.player.username + ' BattleStart 36');",
+                            "q.run_command('scoreboard players set ' + q.player.username + ' BattleStart 31');",
                             "q.run_command('execute as ' + q.player.username + ' run function sinnoh:triggers/stopsound');",
                             "v.battle = q.npc.start_battle(q.player);"
                         ]

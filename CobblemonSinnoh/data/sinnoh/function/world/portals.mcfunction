@@ -2268,6 +2268,217 @@ execute as @s[x=-375,y=3,z=-2896,dx=1,dy=3] run tp @s -374 45 -2898
 
 
 
+#-----------------------------------------
+#Pokemon League
+
+#Verifies badges
+execute as @s[x=3520,y=-36,z=-2089,dx=4,dy=3,tag=Roark,tag=Gardenia,tag=Maylene,tag=Wake,tag=Fantina,tag=Byron,tag=Candice,tag=Volkner] run tag @s add AllGyms
+execute as @s[x=3520,y=-36,z=-2089,dx=4,dy=3,tag=!AllGyms] run tellraw @s {"text":"To access the Elite Four, you still need more gym badges!","italic":true,"color":"gray"}
+execute as @s[x=3520,y=-36,z=-2089,dx=4,dy=3,tag=!Roark] run tellraw @s ["",{"text":"The ","italic":true,"color":"gray"},{"text":"Coal Badge","bold":true,"italic":true,"color":"gray"}]
+execute as @s[x=3520,y=-36,z=-2089,dx=4,dy=3,tag=!Gardenia] run tellraw @s ["",{"text":"The ","italic":true,"color":"gray"},{"text":"Forest Badge","bold":true,"italic":true,"color":"gray"}]
+execute as @s[x=3520,y=-36,z=-2089,dx=4,dy=3,tag=!Maylene] run tellraw @s ["",{"text":"The ","italic":true,"color":"gray"},{"text":"Cobble Badge","bold":true,"italic":true,"color":"gray"}]
+execute as @s[x=3520,y=-36,z=-2089,dx=4,dy=3,tag=!Wake] run tellraw @s ["",{"text":"The ","italic":true,"color":"gray"},{"text":"Fen Badge","bold":true,"italic":true,"color":"gray"}]
+execute as @s[x=3520,y=-36,z=-2089,dx=4,dy=3,tag=!Fantina] run tellraw @s ["",{"text":"The ","italic":true,"color":"gray"},{"text":"Relic Badge","bold":true,"italic":true,"color":"gray"}]
+execute as @s[x=3520,y=-36,z=-2089,dx=4,dy=3,tag=!Byron] run tellraw @s ["",{"text":"The ","italic":true,"color":"gray"},{"text":"Mine Badge","bold":true,"italic":true,"color":"gray"}]
+execute as @s[x=3520,y=-36,z=-2089,dx=4,dy=3,tag=!Candice] run tellraw @s ["",{"text":"The ","italic":true,"color":"gray"},{"text":"Icicle Badge","bold":true,"italic":true,"color":"gray"}]
+execute as @s[x=3520,y=-36,z=-2089,dx=4,dy=3,tag=!Volkner] run tellraw @s ["",{"text":"The ","italic":true,"color":"gray"},{"text":"Beacon Badge","bold":true,"italic":true,"color":"gray"}]
+execute as @s[x=3520,y=-36,z=-2089,dx=4,dy=3,tag=!AllGyms] at @s run tp @s ~ ~ ~5
+
+
+#Lobby to Elite Four
+execute as @s[x=3521,y=-36,z=-2097,dx=3,dy=3] run playsound door ambient @s ~ ~ ~ 1 1 1
+execute as @s[x=3521,y=-36,z=-2097,dx=3,dy=3] run tp @s 3522 -36 -2088
+
+execute as @s[x=3520,y=-36,z=-2089,dx=4,dy=3] run tag @s remove Aaron
+execute as @s[x=3520,y=-36,z=-2089,dx=4,dy=3] run tag @s remove Bertha
+execute as @s[x=3520,y=-36,z=-2089,dx=4,dy=3] run tag @s remove Flint
+execute as @s[x=3520,y=-36,z=-2089,dx=4,dy=3] run tag @s remove Lucian
+execute as @s[x=3520,y=-36,z=-2089,dx=4,dy=3] run tag @s remove Cynthia
+execute as @s[x=3520,y=-36,z=-2089,dx=4,dy=3,tag=AllGyms] run playsound door ambient @s ~ ~ ~ 1 1 1
+execute as @s[x=3520,y=-36,z=-2089,dx=4,dy=3,tag=AllGyms] run tp @s 3522 -36 -2098
+
+
+#--------------------
+#Aaron's lift
+execute as @s[x=3520,y=-35,z=-2118,dx=4,dy=3,dz=1] run playsound door ambient @s ~ ~ ~ 1 1 1
+execute as @s[x=3520,y=-35,z=-2118,dx=4,dy=3,dz=1] run tp @s 3522 13 -2123
+
+execute as @s[x=3521,y=13,z=-2122,dx=2,dy=3] run playsound door ambient @s ~ ~ ~ 1 1 1
+execute as @s[x=3521,y=13,z=-2122,dx=2,dy=3] run tp @s 3522 -35 -2116
+
+
+#Aaron's Battle Room Entrance
+execute as @s[x=3518,y=13,z=-2177,dx=8,dy=3] run playsound door ambient @s ~ ~ ~ 1 1 1
+execute as @s[x=3518,y=13,z=-2177,dx=8,dy=3,scores={PokemonLeague=0}] run tp @s 3522 -36 -2187
+execute as @s[x=3518,y=13,z=-2177,dx=8,dy=3,scores={PokemonLeague=1..}] run tp @s 3522 -18 -2187
+
+execute as @s[x=3518,y=-36,z=-2186,dx=8,dy=25] run playsound door ambient @s ~ ~ ~ 1 1 1
+execute as @s[x=3518,y=-36,z=-2186,dx=8,dy=25] run tp @s 3522 13 -2176
+
+
+#Aaron's Exit
+execute as @s[x=3518,y=-36,z=-2258,dx=8,dy=25,tag=!Aaron] run tellraw @s {"text":"Defeat Aaron to continue!","italic":true,"color":"gray"}
+execute as @s[x=3518,y=-36,z=-2258,dx=8,dy=25,tag=!Aaron] at @s run tp @s ~ ~ ~10 
+execute as @s[x=3518,y=-36,z=-2258,dx=8,dy=25,tag=Aaron] run playsound door ambient @s ~ ~ ~ 1 1 1
+execute as @s[x=3518,y=-36,z=-2258,dx=8,dy=25,tag=Aaron] run tp @s 3621 -36 -2102
+
+execute as @s[x=3620,y=-36,z=-2101,dx=3,dy=25] run playsound door ambient @s ~ ~ ~ 1 1 1
+execute as @s[x=3620,y=-36,z=-2101,dx=3,dy=25,scores={PokemonLeague=0}] run tp @s 3522 -36 -2257
+execute as @s[x=3620,y=-36,z=-2101,dx=3,dy=25,scores={PokemonLeague=1..}] run tp @s 3522 -18 -2257
+
+#--------------------
+#Bertha's lift
+execute as @s[x=3619,y=-35,z=-2122,dx=4,dy=3,dz=1] run playsound door ambient @s ~ ~ ~ 1 1 1
+execute as @s[x=3619,y=-35,z=-2122,dx=4,dy=3,dz=1] run tp @s 3621 -5 -2127
+
+execute as @s[x=3620,y=-5,z=-2126,dx=2,dy=3] run playsound door ambient @s ~ ~ ~ 1 1 1
+execute as @s[x=3620,y=-5,z=-2126,dx=2,dy=3] run tp @s 3621 -35 -2120
+
+
+#Bertha's Battle Room Entrance
+execute as @s[x=3617,y=-5,z=-2168,dx=8,dy=3] run playsound door ambient @s ~ ~ ~ 1 1 1
+execute as @s[x=3617,y=-5,z=-2168,dx=8,dy=3,scores={PokemonLeague=0}] run tp @s 3621 -36 -2187
+execute as @s[x=3617,y=-5,z=-2168,dx=8,dy=3,scores={PokemonLeague=1..}] run tp @s 3621 -18 -2187
+
+execute as @s[x=3617,y=-36,z=-2186,dx=8,dy=25] run playsound door ambient @s ~ ~ ~ 1 1 1
+execute as @s[x=3617,y=-36,z=-2186,dx=8,dy=25] run tp @s 3621 -5 -2167
+
+
+#Bertha's Exit
+execute as @s[x=3617,y=-36,z=-2258,dx=8,dy=25,tag=!Bertha] run tellraw @s {"text":"Defeat Bertha to continue!","italic":true,"color":"gray"}
+execute as @s[x=3617,y=-36,z=-2258,dx=8,dy=25,tag=!Bertha] at @s run tp @s ~ ~ ~10 
+execute as @s[x=3617,y=-36,z=-2258,dx=8,dy=25,tag=Bertha] run playsound door ambient @s ~ ~ ~ 1 1 1
+execute as @s[x=3617,y=-36,z=-2258,dx=8,dy=25,tag=Bertha] run tp @s 3716 -36 -2095
+
+execute as @s[x=3715,y=-36,z=-2094,dx=3,dy=25] run playsound door ambient @s ~ ~ ~ 1 1 1
+execute as @s[x=3715,y=-36,z=-2094,dx=3,dy=25,scores={PokemonLeague=0}] run tp @s 3621 -36 -2257
+execute as @s[x=3715,y=-36,z=-2094,dx=3,dy=25,scores={PokemonLeague=1..}] run tp @s 3621 -18 -2257
+
+#--------------------
+#Flint's lift
+execute as @s[x=3714,y=-35,z=-2115,dx=4,dy=3,dz=1] run playsound door ambient @s ~ ~ ~ 1 1 1
+execute as @s[x=3714,y=-35,z=-2115,dx=4,dy=3,dz=1] run tp @s 3716 -5 -2120
+
+execute as @s[x=3715,y=-5,z=-2119,dx=2,dy=3] run playsound door ambient @s ~ ~ ~ 1 1 1
+execute as @s[x=3715,y=-5,z=-2119,dx=2,dy=3] run tp @s 3716 -35 -2113
+
+
+#Flint's Battle Room Entrance
+execute as @s[x=3712,y=-5,z=-2161,dx=8,dy=3] run playsound door ambient @s ~ ~ ~ 1 1 1
+execute as @s[x=3712,y=-5,z=-2161,dx=8,dy=3,scores={PokemonLeague=0}] run tp @s 3716 -36 -2187
+execute as @s[x=3712,y=-5,z=-2161,dx=8,dy=3,scores={PokemonLeague=1..}] run tp @s 3716 -18 -2187
+
+execute as @s[x=3712,y=-36,z=-2186,dx=8,dy=25] run playsound door ambient @s ~ ~ ~ 1 1 1
+execute as @s[x=3712,y=-36,z=-2186,dx=8,dy=25] run tp @s 3716 -5 -2160
+
+
+#Flint's Exit
+execute as @s[x=3712,y=-36,z=-2258,dx=8,dy=25,tag=!Flint] run tellraw @s {"text":"Defeat Flint to continue!","italic":true,"color":"gray"}
+execute as @s[x=3712,y=-36,z=-2258,dx=8,dy=25,tag=!Flint] at @s run tp @s ~ ~ ~10 
+execute as @s[x=3712,y=-36,z=-2258,dx=8,dy=25,tag=Flint] run playsound door ambient @s ~ ~ ~ 1 1 1
+execute as @s[x=3712,y=-36,z=-2258,dx=8,dy=25,tag=Flint] run tp @s 3811 -36 -2095
+
+execute as @s[x=3810,y=-36,z=-2094,dx=8,dy=25] run playsound door ambient @s ~ ~ ~ 1 1 1
+execute as @s[x=3810,y=-36,z=-2094,dx=8,dy=25,scores={PokemonLeague=0}] run tp @s 3716 -36 -2257
+execute as @s[x=3810,y=-36,z=-2094,dx=8,dy=25,scores={PokemonLeague=1..}] run tp @s 3716 -18 -2257
+
+
+#--------------------
+#Lucian's lift
+execute as @s[x=3809,y=-35,z=-2115,dx=4,dy=3,dz=1] run playsound door ambient @s ~ ~ ~ 1 1 1
+execute as @s[x=3809,y=-35,z=-2115,dx=4,dy=3,dz=1] run tp @s 3811 -5 -2120
+
+execute as @s[x=3810,y=-5,z=-2119,dx=2,dy=3] run playsound door ambient @s ~ ~ ~ 1 1 1
+execute as @s[x=3810,y=-5,z=-2119,dx=2,dy=3] run tp @s 3811 -35 -2113
+
+#Lucian's Battle Room Entrance
+execute as @s[x=3807,y=-5,z=-2161,dx=8,dy=3] run playsound door ambient @s ~ ~ ~ 1 1 1
+execute as @s[x=3807,y=-5,z=-2161,dx=8,dy=3,scores={PokemonLeague=0}] run tp @s 3811 -36 -2187
+execute as @s[x=3807,y=-5,z=-2161,dx=8,dy=3,scores={PokemonLeague=1..}] run tp @s 3811 -18 -2187
+
+execute as @s[x=3807,y=-36,z=-2186,dx=8,dy=25] run playsound door ambient @s ~ ~ ~ 1 1 1
+execute as @s[x=3807,y=-36,z=-2186,dx=8,dy=25] run tp @s 3811 -5 -2160
+
+
+#Lucian's Exit
+execute as @s[x=3807,y=-36,z=-2258,dx=8,dy=25,tag=!Lucian] run tellraw @s {"text":"Defeat Lucian to continue!","italic":true,"color":"gray"}
+execute as @s[x=3807,y=-36,z=-2258,dx=8,dy=25,tag=!Lucian] at @s run tp @s ~ ~ ~10 
+execute as @s[x=3807,y=-36,z=-2258,dx=8,dy=25,tag=Lucian] run playsound door ambient @s ~ ~ ~ 1 1 1
+execute as @s[x=3807,y=-36,z=-2258,dx=8,dy=25,tag=Lucian] run tp @s 3909 -37 -2066
+
+execute as @s[x=3907,y=-37,z=-2065,dx=8,dy=25] run playsound door ambient @s ~ ~ ~ 1 1 1
+execute as @s[x=3907,y=-37,z=-2065,dx=8,dy=25,scores={PokemonLeague=0}] run tp @s 3811 -36 -2257
+execute as @s[x=3907,y=-37,z=-2065,dx=8,dy=25,scores={PokemonLeague=1..}] run tp @s 3811 -18 -2257
+
+
+#--------------------
+#Cynthia's lift
+execute as @s[x=3907,y=-36,z=-2086,dx=3,dy=3,dz=1] run playsound door ambient @s ~ ~ ~ 1 1 1
+execute as @s[x=3907,y=-36,z=-2086,dx=3,dy=3,dz=1] run tp @s 3908 -13 -2092
+
+execute as @s[x=3907,y=-13,z=-2091,dx=3,dy=3] run playsound door ambient @s ~ ~ ~ 1 1 1
+execute as @s[x=3907,y=-13,z=-2091,dx=3,dy=3] run tp @s 3908 -36 -2084
+
+
+#Cynthia's Battle Room Entrance
+execute as @s[x=3904,y=-13,z=-2185,dx=8,dy=3] run playsound door ambient @s ~ ~ ~ 1 1 1
+execute as @s[x=3904,y=-13,z=-2185,dx=8,dy=3,scores={PokemonLeague=0}] run tp @s 3908 -37 -2198
+execute as @s[x=3904,y=-13,z=-2185,dx=8,dy=3,scores={PokemonLeague=1..}] run tp @s 3908 -37 -2316
+
+execute as @s[x=3907,y=-37,z=-2197,dx=3,dy=3] run playsound door ambient @s ~ ~ ~ 1 1 1
+execute as @s[x=3907,y=-37,z=-2315,dx=3,dy=3] run playsound door ambient @s ~ ~ ~ 1 1 1
+execute as @s[x=3907,y=-37,z=-2197,dx=3,dy=3] run tp @s 3908 -13 -2184
+execute as @s[x=3907,y=-37,z=-2315,dx=3,dy=3] run tp @s 3908 -13 -2184
+
+
+#Fist Cynthia's Lift Exit
+execute as @s[x=3906,y=-36,z=-2247,dx=4,dy=3,dz=1,tag=!Cynthia] run tellraw @s {"text":"Defeat Cynthia to continue!","italic":true,"color":"gray"}
+execute as @s[x=3906,y=-36,z=-2247,dx=4,dy=3,dz=1,tag=!Cynthia] at @s run tp @s ~ ~ ~10 
+execute as @s[x=3906,y=-36,z=-2247,dx=4,dy=3,dz=1,tag=Cynthia] run playsound door ambient @s ~ ~ ~ 1 1 1
+execute as @s[x=3906,y=-36,z=-2247,dx=4,dy=3,dz=1,tag=Cynthia] run tp @s 3908 36 -2252
+
+execute as @s[x=3907,y=36,z=-2251,dx=2,dy=3] run playsound door ambient @s ~ ~ ~ 1 1 1
+execute as @s[x=3907,y=36,z=-2251,dx=2,dy=3] run tp @s 3908 -36 -2245
+
+
+#Rematch Cynthia's Lift Exit
+execute as @s[x=3906,y=-36,z=-2365,dx=4,dy=3,dz=1,tag=!Cynthia] run tellraw @s {"text":"Defeat Cynthia to continue!","italic":true,"color":"gray"}
+execute as @s[x=3906,y=-36,z=-2365,dx=4,dy=3,dz=1,tag=!Cynthia] at @s run tp @s ~ ~ ~10 
+execute as @s[x=3906,y=-36,z=-2365,dx=4,dy=3,dz=1,tag=Cynthia] run playsound door ambient @s ~ ~ ~ 1 1 1
+execute as @s[x=3906,y=-36,z=-2365,dx=4,dy=3,dz=1,tag=Cynthia] run tp @s 3908 36 -2370
+
+execute as @s[x=3907,y=36,z=-2369,dx=2,dy=3] run playsound door ambient @s ~ ~ ~ 1 1 1
+execute as @s[x=3907,y=36,z=-2369,dx=2,dy=3] run tp @s 3908 -36 -2363
+
+
+#First Cynthia to Hall of Fame pre-hallway
+execute as @s[x=3904,y=36,z=-2281,dx=8,dy=3] run function sinnoh:triggers/stopsound
+execute as @s[x=3904,y=36,z=-2281,dx=8,dy=3] run playsound door ambient @s ~ ~ ~ 1 1 1
+execute as @s[x=3904,y=36,z=-2281,dx=8,dy=3] run tp @s 4007.0 -37 -2069
+
+execute as @s[x=4004,y=-37,z=-2068,dx=5,dy=3,scores={PokemonLeague=0}] run playsound door ambient @s ~ ~ ~ 1 1 1
+execute as @s[x=4004,y=-37,z=-2068,dx=5,dy=3,scores={PokemonLeague=0}] run tp @s 3908 36 -2280
+
+
+#Rematch Cynthia to Hall of Fame pre-hallway
+execute as @s[x=3904,y=36,z=-2399,dx=8,dy=3] run function sinnoh:triggers/stopsound
+execute as @s[x=3904,y=36,z=-2399,dx=8,dy=3] run playsound door ambient @s ~ ~ ~ 1 1 1
+execute as @s[x=3904,y=36,z=-2399,dx=8,dy=3] run tp @s 4007.0 -37 -2069
+
+execute as @s[x=4004,y=-37,z=-2068,dx=5,dy=3,scores={PokemonLeague=1..}] run playsound door ambient @s ~ ~ ~ 1 1 1
+execute as @s[x=4004,y=-37,z=-2068,dx=5,dy=3,scores={PokemonLeague=1..}] run tp @s 3908 36 -2398
+
+
+#--------------------
+#Hall of Fame Hallway to healer room
+execute as @s[x=4002,y=-37,z=-2188,dx=8,dy=3] run playsound door ambient @s ~ ~ ~ 1 1 1
+execute as @s[x=4002,y=-37,z=-2188,dx=8,dy=3] run tp @s 4006 -37 -2196
+
+execute as @s[x=4002,y=-37,z=-2195,dx=8,dy=3] run playsound door ambient @s ~ ~ ~ 1 1 1
+execute as @s[x=4002,y=-37,z=-2195,dx=8,dy=3] run tp @s 4007 -37 -2187
+
+
+
 
 #-----------------------------------------
 #Grand Underground

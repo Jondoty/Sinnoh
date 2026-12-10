@@ -249,20 +249,16 @@ scoreboard players set @s[x=2102,y=37,z=-3330,dx=214,dy=21,dz=134,scores={MusicC
 playsound galactic_eterna record @s[x=359,y=52,z=-2151,dx=74,dy=44,dz=57,scores={MusicCooldown=0}] ~ ~ ~ 1 1 1
 scoreboard players set @s[x=359,y=52,z=-2151,dx=74,dy=44,dz=57,scores={MusicCooldown=0}] MusicCooldown 102
 
+#Hall of Fame Room
+playsound hall_of_fame record @s[x=3961,y=-45,z=-2278,dx=101,dy=32,dz=237,scores={MusicCooldown=0}] ~ ~ ~ 1 1 1
+scoreboard players set @s[x=3961,y=-45,z=-2278,dx=101,dy=32,dz=237,scores={MusicCooldown=0}] MusicCooldown 198
 
 #Elite Four Chambers
-playsound pokemon_league_day record @s[x=3472,y=-40,z=-2306,dx=601,dy=98,dz=277,tag=PlayDay,scores={MusicCooldown=0}] ~ ~ ~ 1 1 1
-scoreboard players set @s[x=3472,y=-40,z=-2306,dx=601,dy=98,dz=277,tag=PlayDay,scores={MusicCooldown=0}] MusicCooldown 245
+playsound elitefour record @s[x=3472,y=-40,z=-2306,dx=601,dy=98,dz=277,scores={MusicCooldown=0},tag=!Cynthia] ~ ~ ~ 1 1 1
+scoreboard players set @s[x=3472,y=-40,z=-2306,dx=601,dy=98,dz=277,scores={MusicCooldown=0}] MusicCooldown 219
 
-playsound pokemon_league_night record @s[x=3472,y=-40,z=-2306,dx=601,dy=98,dz=277,tag=PlayNight,scores={MusicCooldown=0}] ~ ~ ~ 1 1 1
-scoreboard players set @s[x=3472,y=-40,z=-2306,dx=601,dy=98,dz=277,tag=PlayNight,scores={MusicCooldown=0}] MusicCooldown 242
-
-
-playsound pokemon_league_day record @s[x=3867,y=-38,z=-2413,dx=82,dy=93,dz=101,tag=PlayDay,scores={MusicCooldown=0}] ~ ~ ~ 1 1 1
-scoreboard players set @s[x=3867,y=-38,z=-2413,dx=82,dy=93,dz=101,tag=PlayDay,scores={MusicCooldown=0}] MusicCooldown 245
-
-playsound pokemon_league_night record @s[x=3867,y=-38,z=-2413,dx=82,dy=93,dz=101,tag=PlayNight,scores={MusicCooldown=0}] ~ ~ ~ 1 1 1
-scoreboard players set @s[x=3867,y=-38,z=-2413,dx=82,dy=93,dz=101,tag=PlayNight,scores={MusicCooldown=0}] MusicCooldown 242
+playsound elitefour record @s[x=3867,y=-38,z=-2413,dx=82,dy=93,dz=101,scores={MusicCooldown=0},tag=!Cynthia] ~ ~ ~ 1 1 1
+scoreboard players set @s[x=3867,y=-38,z=-2413,dx=82,dy=93,dz=101,scores={MusicCooldown=0}] MusicCooldown 219
 
 
 #Fuego Ironworks (Int)
