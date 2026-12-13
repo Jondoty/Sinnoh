@@ -13,7 +13,7 @@
             "weight": 20,
             "condition": {
                 "neededNearbyBlocks": [
-                    "minecraft:short_grass"
+                    "minecraft:tall_grass"
                 ],
                 "timeRange": "morning,evening",
                 "minX": 1588, "maxX": 1855, "minZ": -1884, "maxZ": -1437, "minY": 59, "maxY": 319
@@ -29,7 +29,7 @@
             "weight": 20,
             "condition": {
                 "neededNearbyBlocks": [
-                    "minecraft:short_grass"
+                    "minecraft:tall_grass"
                 ],
                 "timeRange": "day",
                 "minX": 1588, "maxX": 1855, "minZ": -1884, "maxZ": -1437, "minY": 59, "maxY": 319
@@ -45,7 +45,7 @@
             "weight": 20,
             "condition": {
                 "neededNearbyBlocks": [
-                    "minecraft:short_grass"
+                    "minecraft:tall_grass"
                 ],
                 "timeRange": "night",
                 "minX": 1588, "maxX": 1855, "minZ": -1884, "maxZ": -1437, "minY": 59, "maxY": 319
@@ -62,7 +62,7 @@
             "weight": 25,
             "condition": {
                 "neededNearbyBlocks": [
-                    "minecraft:short_grass"
+                    "minecraft:tall_grass"
                 ],
                 "timeRange": "morning,evening",
                 "minX": 1588, "maxX": 1855, "minZ": -1884, "maxZ": -1437, "minY": 59, "maxY": 319
@@ -78,7 +78,7 @@
             "weight": 35,
             "condition": {
                 "neededNearbyBlocks": [
-                    "minecraft:short_grass"
+                    "minecraft:tall_grass"
                 ],
                 "timeRange": "day",
                 "minX": 1588, "maxX": 1855, "minZ": -1884, "maxZ": -1437, "minY": 59, "maxY": 319
@@ -94,7 +94,7 @@
             "weight": 15,
             "condition": {
                 "neededNearbyBlocks": [
-                    "minecraft:short_grass"
+                    "minecraft:tall_grass"
                 ],
                 "timeRange": "night",
                 "minX": 1588, "maxX": 1855, "minZ": -1884, "maxZ": -1437, "minY": 59, "maxY": 319
@@ -111,7 +111,7 @@
             "weight": 5,
             "condition": {
                 "neededNearbyBlocks": [
-                    "minecraft:short_grass"
+                    "minecraft:tall_grass"
                 ],
                 "timeRange": "morning,evening",
                 "minX": 1588, "maxX": 1855, "minZ": -1884, "maxZ": -1437, "minY": 59, "maxY": 319
@@ -127,7 +127,7 @@
             "weight": 5,
             "condition": {
                 "neededNearbyBlocks": [
-                    "minecraft:short_grass"
+                    "minecraft:tall_grass"
                 ],
                 "timeRange": "day",
                 "minX": 1588, "maxX": 1855, "minZ": -1884, "maxZ": -1437, "minY": 59, "maxY": 319
@@ -143,7 +143,7 @@
             "weight": 5,
             "condition": {
                 "neededNearbyBlocks": [
-                    "minecraft:short_grass"
+                    "minecraft:tall_grass"
                 ],
                 "timeRange": "night",
                 "minX": 1588, "maxX": 1855, "minZ": -1884, "maxZ": -1437, "minY": 59, "maxY": 319
@@ -160,7 +160,7 @@
             "weight": 15,
             "condition": {
                 "neededNearbyBlocks": [
-                    "minecraft:short_grass"
+                    "minecraft:tall_grass"
                 ],
                 "timeRange": "morning,evening",
                 "minX": 1588, "maxX": 1855, "minZ": -1884, "maxZ": -1437, "minY": 59, "maxY": 319
@@ -176,7 +176,7 @@
             "weight": 5,
             "condition": {
                 "neededNearbyBlocks": [
-                    "minecraft:short_grass"
+                    "minecraft:tall_grass"
                 ],
                 "timeRange": "day",
                 "minX": 1588, "maxX": 1855, "minZ": -1884, "maxZ": -1437, "minY": 59, "maxY": 319
@@ -192,7 +192,7 @@
             "weight": 5,
             "condition": {
                 "neededNearbyBlocks": [
-                    "minecraft:short_grass"
+                    "minecraft:tall_grass"
                 ],
                 "timeRange": "night",
                 "minX": 1588, "maxX": 1855, "minZ": -1884, "maxZ": -1437, "minY": 59, "maxY": 319
@@ -209,7 +209,7 @@
             "weight": 10,
             "condition": {
                 "neededNearbyBlocks": [
-                    "minecraft:short_grass"
+                    "minecraft:tall_grass"
                 ],
                 "timeRange": "night",
                 "minX": 1588, "maxX": 1855, "minZ": -1884, "maxZ": -1437, "minY": 59, "maxY": 319
@@ -226,7 +226,7 @@
             "weight": 10,
             "condition": {
                 "neededNearbyBlocks": [
-                    "minecraft:short_grass"
+                    "minecraft:tall_grass"
                 ],
                 "timeRange": "night",
                 "minX": 1588, "maxX": 1855, "minZ": -1884, "maxZ": -1437, "minY": 59, "maxY": 319
@@ -243,7 +243,7 @@
             "weight": 15,
             "condition": {
                 "neededNearbyBlocks": [
-                    "minecraft:short_grass"
+                    "minecraft:tall_grass"
                 ],
                 "timeRange": "morning,evening",
                 "minX": 1588, "maxX": 1855, "minZ": -1884, "maxZ": -1437, "minY": 59, "maxY": 319
@@ -259,7 +259,7 @@
             "weight": 15,
             "condition": {
                 "neededNearbyBlocks": [
-                    "minecraft:short_grass"
+                    "minecraft:tall_grass"
                 ],
                 "timeRange": "day",
                 "minX": 1588, "maxX": 1855, "minZ": -1884, "maxZ": -1437, "minY": 59, "maxY": 319
@@ -275,7 +275,7 @@
             "weight": 15,
             "condition": {
                 "neededNearbyBlocks": [
-                    "minecraft:short_grass"
+                    "minecraft:tall_grass"
                 ],
                 "timeRange": "night",
                 "minX": 1588, "maxX": 1855, "minZ": -1884, "maxZ": -1437, "minY": 59, "maxY": 319
@@ -292,7 +292,7 @@
             "weight": 20,
             "condition": {
                 "neededNearbyBlocks": [
-                    "minecraft:short_grass"
+                    "minecraft:tall_grass"
                 ],
                 "timeRange": "morning,evening",
                 "minX": 1588, "maxX": 1855, "minZ": -1884, "maxZ": -1437, "minY": 59, "maxY": 319
@@ -308,7 +308,7 @@
             "weight": 20,
             "condition": {
                 "neededNearbyBlocks": [
-                    "minecraft:short_grass"
+                    "minecraft:tall_grass"
                 ],
                 "timeRange": "day",
                 "minX": 1588, "maxX": 1855, "minZ": -1884, "maxZ": -1437, "minY": 59, "maxY": 319
@@ -324,7 +324,7 @@
             "weight": 20,
             "condition": {
                 "neededNearbyBlocks": [
-                    "minecraft:short_grass"
+                    "minecraft:tall_grass"
                 ],
                 "timeRange": "night",
                 "minX": 1588, "maxX": 1855, "minZ": -1884, "maxZ": -1437, "minY": 59, "maxY": 319
