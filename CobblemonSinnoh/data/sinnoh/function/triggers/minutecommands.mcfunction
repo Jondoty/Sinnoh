@@ -18,11 +18,17 @@ execute if entity @a[x=823,y=19,z=-2596,dx=180,dy=40,dz=342] if entity @e[x=1389
 execute if entity @a[x=823,y=19,z=-2596,dx=180,dy=40,dz=342] if entity @e[x=1389,y=62,z=-1662,dy=3,type=armor_stand,scores={WeekdayTrack=7}] run fillbiome 952 32 -2361 962 36 -2351 minecraft:river
 
 
-
-
-
-
-
+#Calculates the player's current badge count
+scoreboard players set @a[tag=!AllGyms,tag=!AllGyms] Badges 0
+scoreboard players add @a[tag=!AllGyms,tag=Byron] Badges 1
+scoreboard players add @a[tag=!AllGyms,tag=Gardenia] Badges 1
+scoreboard players add @a[tag=!AllGyms,tag=Roark] Badges 1
+scoreboard players add @a[tag=!AllGyms,tag=Candice] Badges 1
+scoreboard players add @a[tag=!AllGyms,tag=Fantina] Badges 1
+scoreboard players add @a[tag=!AllGyms,tag=Volkner] Badges 1
+scoreboard players add @a[tag=!AllGyms,tag=Wake] Badges 1
+scoreboard players add @a[tag=!AllGyms,tag=Maylene] Badges 1
+tag @a[tag=!AllGyms,scores={Badges=8..}] add AllGyms
 
 
 

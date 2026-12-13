@@ -5,6 +5,18 @@
 execute as @s[x=-700,y=68,z=-205,distance=..5] run tellraw @s[scores={StarterPick=1..}] {"text":"You've already picked a starter!","italic":true,"color":"gray"}
 execute as @s[x=-700,y=68,z=-205,distance=..5] unless entity @s[scores={StarterPick=1..}] run tp @s -831 31 -306 180 10
 
+
+
+#Poke marts
+#Dynamically change as you progress badges
+execute as @s at @s if entity @e[nbt={NPCClass:"cobblemon:shop_generic"},distance=..5] run opendialogue base_badges_shop_interaction @s
+execute as @s at @s if entity @e[nbt={NPCClass:"cobblemon:shop_generic"},distance=..5] if entity @s[scores={Badges=1}] run opendialogue 1_badges_shop_interaction @s
+execute as @s at @s if entity @e[nbt={NPCClass:"cobblemon:shop_generic"},distance=..5] if entity @s[scores={Badges=3}] run opendialogue 3_badges_shop_interaction @s
+execute as @s at @s if entity @e[nbt={NPCClass:"cobblemon:shop_generic"},distance=..5] if entity @s[scores={Badges=5}] run opendialogue 5_badges_shop_interaction @s
+execute as @s at @s if entity @e[nbt={NPCClass:"cobblemon:shop_generic"},distance=..5] if entity @s[scores={Badges=7}] run opendialogue 7_badges_shop_interaction @s
+execute as @s at @s if entity @e[nbt={NPCClass:"cobblemon:shop_generic"},distance=..5] if entity @s[tag=AllGyms] run opendialogue all_badges_shop_interaction @s
+
+
 #Spawns a Rotom upon clicking on TV
 execute as @s[x=-122,y=37,z=-2439,distance=..10,tag=RotomEncounter] run tellraw @s {"text":"The TV has an oddly malevolent feel... It's as if it is staring...","italic":true,"color":"gray"}
 execute as @s[x=-122,y=37,z=-2439,distance=..10,tag=!RotomEncounter] if entity @e[x=1389,y=62,z=-1662,dy=3,type=armor_stand,scores={DayTime=0..13000}] run tellraw @s {"text":"The TV has an oddly malevolent feel... It's as if it is staring...","italic":true,"color":"gray"}

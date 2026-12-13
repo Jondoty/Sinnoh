@@ -25,6 +25,7 @@ scoreboard objectives setdisplay list
 #Player tags
 
 #Misc scores
+team join default
 scoreboard players set @s Badges 0
 scoreboard players set @s PokemonLeague 0
 scoreboard players set @s MusicCooldown 0
