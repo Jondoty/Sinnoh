@@ -1,0 +1,592 @@
+{
+    "initializationAction": [
+        "q.run_command('execute as ' + q.player.username + ' run function sinnoh:tools/testformoney');"
+    ],
+    "escapeAction": [
+        "q.run_command('execute as ' + q.player.username + ' run function sinnoh:tools/removemoneytags');",
+        "q.dialogue.close();"
+    ],
+    "names": [
+        "Poké Mart Clerk"
+    ],
+    "speakers": {
+        "npc": {
+            "name": "Poké Mart Clerk",
+            "face": {
+                "type": "artificial",
+                "modelType": "npc",
+                "identifier": "cobblemon:shopman",
+                "isLeftSide": true
+            }
+        }
+    },
+    "pages": [
+        {
+            "id": "greeting",
+            "speaker": "npc",
+            "lines": [
+                "Welcome! How may I help you?"
+            ],
+            "input": {
+                "type": "option",
+                "vertical": false,
+                "options": [
+                    {
+                        "text": "Buy",
+                        "value": "buy",
+                        "action": "q.dialogue.set_page('buy1');"
+                    },
+                    {
+                        "text": "No Thanks",
+                        "value": "nothanks",
+                        "action": "q.dialogue.set_page('end');"
+                    }
+                ]
+            }
+        },
+        {
+            "id": "buy1",
+            "speaker": "npc",
+            "lines": [
+                "Which item would you like to purchase?"
+            ],
+            "input": {
+                "type": "option",
+                "vertical": true,
+                "options": [
+                    {
+                        "text": "Dusk Ball",
+                        "value": "duskball",
+                        "action": "q.dialogue.set_page('pickduskball');"
+                    },
+                    {
+                        "text": "Quick Ball",
+                        "value": "quickball",
+                        "action": "q.dialogue.set_page('pickquickball');"
+                    },
+                    {
+                        "text": "Timer Ball",
+                        "value": "timerball",
+                        "action": "q.dialogue.set_page('picktimerball');"
+                    },
+                    {
+                        "text": "Leave",
+                        "value": "leave",
+                        "action": "q.dialogue.set_page('end');"
+                    }
+                ]
+            }
+        },        {
+            "id": "pickquickball",
+            "speaker": "npc",
+            "lines": [
+                "You'd like to purchase a Quick Ball for $1000 each?"
+            ],
+            "input": {
+                "type": "option",
+                "vertical": false,
+                "options": [
+                    {   
+                        "isSelectable": "q.player.has_tag('MoneyHave1000')",
+                        "text": "Buy x1",
+                        "value": "buy1",
+                        "action": [
+                            "q.run_command('execute as ' + q.player.username + ' run give @s cobblemon:quick_ball 1');",
+                            "q.run_command('execute as ' + q.player.username + ' run playsound minecraft:get_item ambient @s ~ ~ ~ 1 1 1');",
+                            "q.run_command('execute as ' + q.player.username + ' run scoreboard players remove @s Money 1000');",
+                            "q.dialogue.set_page('buyend');"
+                        ]
+                    },
+                    {
+                        "isSelectable": "q.player.has_tag('MoneyHave5000')",
+                        "text": "Buy x5",
+                        "value": "buy5",
+                        "action": [
+                            "q.run_command('execute as ' + q.player.username + ' run give @s cobblemon:quick_ball 5');",
+                            "q.run_command('execute as ' + q.player.username + ' run playsound minecraft:get_item ambient @s ~ ~ ~ 1 1 1');",
+                            "q.run_command('execute as ' + q.player.username + ' run scoreboard players remove @s Money 5000');",
+                            "q.dialogue.set_page('buyend');"
+                        ]
+                    },
+                    {
+                        "isSelectable": "q.player.has_tag('MoneyHave10000')",
+                        "text": "Buy x10",
+                        "value": "buy10",
+                        "action": [
+                            "q.run_command('execute as ' + q.player.username + ' run give @s cobblemon:quick_ball 10');",
+                            "q.run_command('execute as ' + q.player.username + ' run give @s cobblemon:premier_ball 1');",
+                            "q.run_command('execute as ' + q.player.username + ' run playsound minecraft:get_item ambient @s ~ ~ ~ 1 1 1');",
+                            "q.run_command('execute as ' + q.player.username + ' run scoreboard players remove @s Money 10000');",
+                            "q.dialogue.set_page('buyend');"
+                        ]
+                    }
+                ]
+            }
+        },
+        {
+            "id": "pickdiveball",
+            "speaker": "npc",
+            "lines": [
+                "You'd like to purchase a Dive Ball for $1000 each?"
+            ],
+            "input": {
+                "type": "option",
+                "vertical": false,
+                "options": [
+                    {
+                        "isSelectable": "q.player.has_tag('MoneyHave1000')",
+                        "text": "Buy x1",
+                        "value": "buy1",
+                        "action": [
+                            "q.run_command('execute as ' + q.player.username + ' run give @s cobblemon:dive_ball 1');",
+                            "q.run_command('execute as ' + q.player.username + ' run playsound minecraft:get_item ambient @s ~ ~ ~ 1 1 1');",
+                            "q.run_command('execute as ' + q.player.username + ' run scoreboard players remove @s Money 1000');",
+                            "q.dialogue.set_page('buyend');"
+                        ]
+                    },
+                    {
+                        "isSelectable": "q.player.has_tag('MoneyHave5000')",
+                        "text": "Buy x5",
+                        "value": "buy5",
+                        "action": [
+                            "q.run_command('execute as ' + q.player.username + ' run give @s cobblemon:dive_ball 5');",
+                            "q.run_command('execute as ' + q.player.username + ' run playsound minecraft:get_item ambient @s ~ ~ ~ 1 1 1');",
+                            "q.run_command('execute as ' + q.player.username + ' run scoreboard players remove @s Money 5000');",
+                            "q.dialogue.set_page('buyend');"
+                        ]
+                    },
+                    {
+                        "isSelectable": "q.player.has_tag('MoneyHave10000')",
+                        "text": "Buy x10",
+                        "value": "buy10",
+                        "action": [
+                            "q.run_command('execute as ' + q.player.username + ' run give @s cobblemon:dive_ball 10');",
+                            "q.run_command('execute as ' + q.player.username + ' run give @s cobblemon:premier_ball 1');",
+                            "q.run_command('execute as ' + q.player.username + ' run playsound minecraft:get_item ambient @s ~ ~ ~ 1 1 1');",
+                            "q.run_command('execute as ' + q.player.username + ' run scoreboard players remove @s Money 10000');",
+                            "q.dialogue.set_page('buyend');"
+                        ]
+                    }
+                ]
+            }
+        },
+        {
+            "id": "picktimerball",
+            "speaker": "npc",
+            "lines": [
+                "You'd like to purchase a Timer Ball for $1000 each?"
+            ],
+            "input": {
+                "type": "option",
+                "vertical": false,
+                "options": [
+                    {
+                        "isSelectable": "q.player.has_tag('MoneyHave1000')",
+                        "text": "Buy x1",
+                        "value": "buy1",
+                        "action": [
+                            "q.run_command('execute as ' + q.player.username + ' run give @s cobblemon:timer_ball 1');",
+                            "q.run_command('execute as ' + q.player.username + ' run playsound minecraft:get_item ambient @s ~ ~ ~ 1 1 1');",
+                            "q.run_command('execute as ' + q.player.username + ' run scoreboard players remove @s Money 1000');",
+                            "q.dialogue.set_page('buyend');"
+                        ]
+                    },
+                    {
+                        "isSelectable": "q.player.has_tag('MoneyHave5000')",
+                        "text": "Buy x5",
+                        "value": "buy5",
+                        "action": [
+                            "q.run_command('execute as ' + q.player.username + ' run give @s cobblemon:timer_ball 5');",
+                            "q.run_command('execute as ' + q.player.username + ' run playsound minecraft:get_item ambient @s ~ ~ ~ 1 1 1');",
+                            "q.run_command('execute as ' + q.player.username + ' run scoreboard players remove @s Money 5000');",
+                            "q.dialogue.set_page('buyend');"
+                        ]
+                    },
+                    {
+                        "isSelectable": "q.player.has_tag('MoneyHave10000')",
+                        "text": "Buy x10",
+                        "value": "buy10",
+                        "action": [
+                            "q.run_command('execute as ' + q.player.username + ' run give @s cobblemon:timer_ball 10');",
+                            "q.run_command('execute as ' + q.player.username + ' run give @s cobblemon:premier_ball 1');",
+                            "q.run_command('execute as ' + q.player.username + ' run playsound minecraft:get_item ambient @s ~ ~ ~ 1 1 1');",
+                            "q.run_command('execute as ' + q.player.username + ' run scoreboard players remove @s Money 10000');",
+                            "q.dialogue.set_page('buyend');"
+                        ]
+                    }
+                ]
+            }
+        },
+        {
+            "id": "pickpremierball",
+            "speaker": "npc",
+            "lines": [
+                "You'd like to purchase a Premier Ball for $200 each?"
+            ],
+            "input": {
+                "type": "option",
+                "vertical": false,
+                "options": [
+                    {
+                        "isSelectable": "q.player.has_tag('MoneyHave200')",
+                        "text": "Buy x1",
+                        "value": "buy1",
+                        "action": [
+                            "q.run_command('execute as ' + q.player.username + ' run give @s cobblemon:premier_ball 1');",
+                            "q.run_command('execute as ' + q.player.username + ' run playsound minecraft:get_item ambient @s ~ ~ ~ 1 1 1');",
+                            "q.run_command('execute as ' + q.player.username + ' run scoreboard players remove @s Money 200');",
+                            "q.dialogue.set_page('buyend');"
+                        ]
+                    },
+                    {
+                        "isSelectable": "q.player.has_tag('MoneyHave1000')",
+                        "text": "Buy x5",
+                        "value": "buy5",
+                        "action": [
+                            "q.run_command('execute as ' + q.player.username + ' run give @s cobblemon:premier_ball 5');",
+                            "q.run_command('execute as ' + q.player.username + ' run playsound minecraft:get_item ambient @s ~ ~ ~ 1 1 1');",
+                            "q.run_command('execute as ' + q.player.username + ' run scoreboard players remove @s Money 1000');",
+                            "q.dialogue.set_page('buyend');"
+                        ]
+                    },
+                    {
+                        "isSelectable": "q.player.has_tag('MoneyHave2000')",
+                        "text": "Buy x10",
+                        "value": "buy10",
+                        "action": [
+                            "q.run_command('execute as ' + q.player.username + ' run give @s cobblemon:premier_ball 11');",
+                            "q.run_command('execute as ' + q.player.username + ' run playsound minecraft:get_item ambient @s ~ ~ ~ 1 1 1');",
+                            "q.run_command('execute as ' + q.player.username + ' run scoreboard players remove @s Money 2000');",
+                            "q.dialogue.set_page('buyend');"
+                        ]
+                    }
+                ]
+            }
+        },
+        {
+            "id": "pickhealball",
+            "speaker": "npc",
+            "lines": [
+                "You'd like to purchase a Heal Ball for $300 each?"
+            ],
+            "input": {
+                "type": "option",
+                "vertical": false,
+                "options": [
+                    {
+                        "isSelectable": "q.player.has_tag('MoneyHave300')",
+                        "text": "Buy x1",
+                        "value": "buy1",
+                        "action": [
+                            "q.run_command('execute as ' + q.player.username + ' run give @s cobblemon:heal_ball 1');",
+                            "q.run_command('execute as ' + q.player.username + ' run playsound minecraft:get_item ambient @s ~ ~ ~ 1 1 1');",
+                            "q.run_command('execute as ' + q.player.username + ' run scoreboard players remove @s Money 300');",
+                            "q.dialogue.set_page('buyend');"
+                        ]
+                    },
+                    {
+                        "isSelectable": "q.player.has_tag('MoneyHave1500')",
+                        "text": "Buy x5",
+                        "value": "buy5",
+                        "action": [
+                            "q.run_command('execute as ' + q.player.username + ' run give @s cobblemon:heal_ball 5');",
+                            "q.run_command('execute as ' + q.player.username + ' run playsound minecraft:get_item ambient @s ~ ~ ~ 1 1 1');",
+                            "q.run_command('execute as ' + q.player.username + ' run scoreboard players remove @s Money 1500');",
+                            "q.dialogue.set_page('buyend');"
+                        ]
+                    },
+                    {
+                        "isSelectable": "q.player.has_tag('MoneyHave3000')",
+                        "text": "Buy x10",
+                        "value": "buy10",
+                        "action": [
+                            "q.run_command('execute as ' + q.player.username + ' run give @s cobblemon:heal_ball 10');",
+                            "q.run_command('execute as ' + q.player.username + ' run give @s cobblemon:premier_ball 1');",
+                            "q.run_command('execute as ' + q.player.username + ' run playsound minecraft:get_item ambient @s ~ ~ ~ 1 1 1');",
+                            "q.run_command('execute as ' + q.player.username + ' run scoreboard players remove @s Money 3000');",
+                            "q.dialogue.set_page('buyend');"
+                        ]
+                    }
+                ]
+            }
+        },
+        {
+            "id": "picknetball",
+            "speaker": "npc",
+            "lines": [
+                "You'd like to purchase a Net Ball for $1000 each?"
+            ],
+            "input": {
+                "type": "option",
+                "vertical": false,
+                "options": [
+                    {
+                        "isSelectable": "q.player.has_tag('MoneyHave1000')",
+                        "text": "Buy x1",
+                        "value": "buy1",
+                        "action": [
+                            "q.run_command('execute as ' + q.player.username + ' run give @s cobblemon:net_ball 1');",
+                            "q.run_command('execute as ' + q.player.username + ' run playsound minecraft:get_item ambient @s ~ ~ ~ 1 1 1');",
+                            "q.run_command('execute as ' + q.player.username + ' run scoreboard players remove @s Money 1000');",
+                            "q.dialogue.set_page('buyend');"
+                        ]
+                    },
+                    {
+                        "isSelectable": "q.player.has_tag('MoneyHave5000')",
+                        "text": "Buy x5",
+                        "value": "buy5",
+                        "action": [
+                            "q.run_command('execute as ' + q.player.username + ' run give @s cobblemon:net_ball 5');",
+                            "q.run_command('execute as ' + q.player.username + ' run playsound minecraft:get_item ambient @s ~ ~ ~ 1 1 1');",
+                            "q.run_command('execute as ' + q.player.username + ' run scoreboard players remove @s Money 5000');",
+                            "q.dialogue.set_page('buyend');"
+                        ]
+                    },
+                    {
+                        "isSelectable": "q.player.has_tag('MoneyHave10000')",
+                        "text": "Buy x10",
+                        "value": "buy10",
+                        "action": [
+                            "q.run_command('execute as ' + q.player.username + ' run give @s cobblemon:net_ball 10');",
+                            "q.run_command('execute as ' + q.player.username + ' run give @s cobblemon:premier_ball 1');",
+                            "q.run_command('execute as ' + q.player.username + ' run playsound minecraft:get_item ambient @s ~ ~ ~ 1 1 1');",
+                            "q.run_command('execute as ' + q.player.username + ' run scoreboard players remove @s Money 10000');",
+                            "q.dialogue.set_page('buyend');"
+                        ]
+                    }
+                ]
+            }
+        },
+        {
+            "id": "picknestball",
+            "speaker": "npc",
+            "lines": [
+                "You'd like to purchase a Nest Ball for $1000 each?"
+            ],
+            "input": {
+                "type": "option",
+                "vertical": false,
+                "options": [
+                    {
+                        "isSelectable": "q.player.has_tag('MoneyHave1000')",
+                        "text": "Buy x1",
+                        "value": "buy1",
+                        "action": [
+                            "q.run_command('execute as ' + q.player.username + ' run give @s cobblemon:nest_ball 1');",
+                            "q.run_command('execute as ' + q.player.username + ' run playsound minecraft:get_item ambient @s ~ ~ ~ 1 1 1');",
+                            "q.run_command('execute as ' + q.player.username + ' run scoreboard players remove @s Money 1000');",
+                            "q.dialogue.set_page('buyend');"
+                        ]
+                    },
+                    {
+                        "isSelectable": "q.player.has_tag('MoneyHave5000')",
+                        "text": "Buy x5",
+                        "value": "buy5",
+                        "action": [
+                            "q.run_command('execute as ' + q.player.username + ' run give @s cobblemon:nest_ball 5');",
+                            "q.run_command('execute as ' + q.player.username + ' run playsound minecraft:get_item ambient @s ~ ~ ~ 1 1 1');",
+                            "q.run_command('execute as ' + q.player.username + ' run scoreboard players remove @s Money 5000');",
+                            "q.dialogue.set_page('buyend');"
+                        ]
+                    },
+                    {
+                        "isSelectable": "q.player.has_tag('MoneyHave10000')",
+                        "text": "Buy x10",
+                        "value": "buy10",
+                        "action": [
+                            "q.run_command('execute as ' + q.player.username + ' run give @s cobblemon:nest_ball 10');",
+                            "q.run_command('execute as ' + q.player.username + ' run give @s cobblemon:premier_ball 1');",
+                            "q.run_command('execute as ' + q.player.username + ' run playsound minecraft:get_item ambient @s ~ ~ ~ 1 1 1');",
+                            "q.run_command('execute as ' + q.player.username + ' run scoreboard players remove @s Money 10000');",
+                            "q.dialogue.set_page('buyend');"
+                        ]
+                    }
+                ]
+            }
+        },
+        {
+            "id": "pickduskball",
+            "speaker": "npc",
+            "lines": [
+                "You'd like to purchase a Dusk Ball for $1000 each?"
+            ],
+            "input": {
+                "type": "option",
+                "vertical": false,
+                "options": [
+                    {
+                        "isSelectable": "q.player.has_tag('MoneyHave1000')",
+                        "text": "Buy x1",
+                        "value": "buy1",
+                        "action": [
+                            "q.run_command('execute as ' + q.player.username + ' run give @s cobblemon:dusk_ball 1');",
+                            "q.run_command('execute as ' + q.player.username + ' run playsound minecraft:get_item ambient @s ~ ~ ~ 1 1 1');",
+                            "q.run_command('execute as ' + q.player.username + ' run scoreboard players remove @s Money 1000');",
+                            "q.dialogue.set_page('buyend');"
+                        ]
+                    },
+                    {
+                        "isSelectable": "q.player.has_tag('MoneyHave5000')",
+                        "text": "Buy x5",
+                        "value": "buy5",
+                        "action": [
+                            "q.run_command('execute as ' + q.player.username + ' run give @s cobblemon:dusk_ball 5');",
+                            "q.run_command('execute as ' + q.player.username + ' run playsound minecraft:get_item ambient @s ~ ~ ~ 1 1 1');",
+                            "q.run_command('execute as ' + q.player.username + ' run scoreboard players remove @s Money 5000');",
+                            "q.dialogue.set_page('buyend');"
+                        ]
+                    },
+                    {
+                        "isSelectable": "q.player.has_tag('MoneyHave10000')",
+                        "text": "Buy x10",
+                        "value": "buy10",
+                        "action": [
+                            "q.run_command('execute as ' + q.player.username + ' run give @s cobblemon:dusk_ball 10');",
+                            "q.run_command('execute as ' + q.player.username + ' run give @s cobblemon:premier_ball 1');",
+                            "q.run_command('execute as ' + q.player.username + ' run playsound minecraft:get_item ambient @s ~ ~ ~ 1 1 1');",
+                            "q.run_command('execute as ' + q.player.username + ' run scoreboard players remove @s Money 10000');",
+                            "q.dialogue.set_page('buyend');"
+                        ]
+                    }
+                ]
+            }
+        },
+        {
+            "id": "pickrepeatball",
+            "speaker": "npc",
+            "lines": [
+                "You'd like to purchase a Repeat Ball for $1000 each?"
+            ],
+            "input": {
+                "type": "option",
+                "vertical": false,
+                "options": [
+                    {
+                        "isSelectable": "q.player.has_tag('MoneyHave1000')",
+                        "text": "Buy x1",
+                        "value": "buy1",
+                        "action": [
+                            "q.run_command('execute as ' + q.player.username + ' run give @s cobblemon:repeat_ball 1');",
+                            "q.run_command('execute as ' + q.player.username + ' run playsound minecraft:get_item ambient @s ~ ~ ~ 1 1 1');",
+                            "q.run_command('execute as ' + q.player.username + ' run scoreboard players remove @s Money 1000');",
+                            "q.dialogue.set_page('buyend');"
+                        ]
+                    },
+                    {
+                        "isSelectable": "q.player.has_tag('MoneyHave5000')",
+                        "text": "Buy x5",
+                        "value": "buy5",
+                        "action": [
+                            "q.run_command('execute as ' + q.player.username + ' run give @s cobblemon:repeat_ball 5');",
+                            "q.run_command('execute as ' + q.player.username + ' run playsound minecraft:get_item ambient @s ~ ~ ~ 1 1 1');",
+                            "q.run_command('execute as ' + q.player.username + ' run scoreboard players remove @s Money 5000');",
+                            "q.dialogue.set_page('buyend');"
+                        ]
+                    },
+                    {
+                        "isSelectable": "q.player.has_tag('MoneyHave10000')",
+                        "text": "Buy x10",
+                        "value": "buy10",
+                        "action": [
+                            "q.run_command('execute as ' + q.player.username + ' run give @s cobblemon:repeat_ball 10');",
+                            "q.run_command('execute as ' + q.player.username + ' run give @s cobblemon:premier_ball 1');",
+                            "q.run_command('execute as ' + q.player.username + ' run playsound minecraft:get_item ambient @s ~ ~ ~ 1 1 1');",
+                            "q.run_command('execute as ' + q.player.username + ' run scoreboard players remove @s Money 10000');",
+                            "q.dialogue.set_page('buyend');"
+                        ]
+                    }
+                ]
+            }
+        },
+        {
+            "id": "pickluxuryball",
+            "speaker": "npc",
+            "lines": [
+                "You'd like to purchase a Luxury Ball for $1000 each?"
+            ],
+            "input": {
+                "type": "option",
+                "vertical": false,
+                "options": [
+                    {
+                        "isSelectable": "q.player.has_tag('MoneyHave1000')",
+                        "text": "Buy x1",
+                        "value": "buy1",
+                        "action": [
+                            "q.run_command('execute as ' + q.player.username + ' run give @s cobblemon:luxury_ball 1');",
+                            "q.run_command('execute as ' + q.player.username + ' run playsound minecraft:get_item ambient @s ~ ~ ~ 1 1 1');",
+                            "q.run_command('execute as ' + q.player.username + ' run scoreboard players remove @s Money 1000');",
+                            "q.dialogue.set_page('buyend');"
+                        ]
+                    },
+                    {
+                        "isSelectable": "q.player.has_tag('MoneyHave5000')",
+                        "text": "Buy x5",
+                        "value": "buy5",
+                        "action": [
+                            "q.run_command('execute as ' + q.player.username + ' run give @s cobblemon:luxury_ball 5');",
+                            "q.run_command('execute as ' + q.player.username + ' run playsound minecraft:get_item ambient @s ~ ~ ~ 1 1 1');",
+                            "q.run_command('execute as ' + q.player.username + ' run scoreboard players remove @s Money 5000');",
+                            "q.dialogue.set_page('buyend');"
+                        ]
+                    },
+                    {
+                        "isSelectable": "q.player.has_tag('MoneyHave10000')",
+                        "text": "Buy x10",
+                        "value": "buy10",
+                        "action": [
+                            "q.run_command('execute as ' + q.player.username + ' run give @s cobblemon:luxury_ball 10');",
+                            "q.run_command('execute as ' + q.player.username + ' run give @s cobblemon:premier_ball 1');",
+                            "q.run_command('execute as ' + q.player.username + ' run playsound minecraft:get_item ambient @s ~ ~ ~ 1 1 1');",
+                            "q.run_command('execute as ' + q.player.username + ' run scoreboard players remove @s Money 10000');",
+                            "q.dialogue.set_page('buyend');"
+                        ]
+                    }
+                ]
+            }
+        },
+                
+        {
+            "id": "buyend",
+            "speaker": "npc",
+            "lines": [
+                "Here you are! Thank you!"
+            ],
+            "input": {
+                "type": "option",
+                "vertical": false,
+                "options": [
+                    {
+                        "text": "Close",
+                        "value": "close",
+                        "action": [
+                            "q.run_command('execute as ' + q.player.username + ' run function sinnoh:tools/removemoneytags');",
+                            "q.dialogue.close();"
+                        ]
+                    }
+                ]
+            }
+        },
+        {
+            "id": "end",
+            "speaker": "npc",
+            "lines": [
+                "Do come again!"
+            ],
+            "input": {
+                "type": "option",
+                "vertical": false,
+                "options": [
+                    {
+                        "text": "Close",
+                        "value": "close",
+                        "action": [
+                            "q.run_command('execute as ' + q.player.username + ' run function sinnoh:tools/removemoneytags');",
+                            "q.dialogue.close();"
+                        ]
+                    }
+                ]
+            }
+        }
+    ]
+}
