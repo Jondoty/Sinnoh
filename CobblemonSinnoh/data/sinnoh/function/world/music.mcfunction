@@ -679,11 +679,11 @@ scoreboard players set @s[tag=PlayNight,x=1075,y=0,z=-871,dx=231,dy=260,dz=535,s
 
 
 #Route 213
-playsound valor_lakefront_day record @s[tag=PlayDay,x=2211,y=0,z=-490,dx=553,dy=16,dz=372,scores={MusicCooldown=0}] ~ ~ ~ 1 1 1
-scoreboard players set @s[tag=PlayDay,x=2211,y=0,z=-490,dx=553,dy=16,dz=372,scores={MusicCooldown=0}] MusicCooldown 225
+playsound valor_lakefront_day record @s[tag=PlayDay,x=2211,y=60,z=-490,dx=553,dy=16,dz=372,scores={MusicCooldown=0}] ~ ~ ~ 1 1 1
+scoreboard players set @s[tag=PlayDay,x=2211,y=60,z=-490,dx=553,dy=16,dz=372,scores={MusicCooldown=0}] MusicCooldown 225
 
-playsound valor_lakefront_night record @s[tag=PlayNight,x=2211,y=0,z=-490,dx=553,dy=16,dz=372,scores={MusicCooldown=0}] ~ ~ ~ 1 1 1
-scoreboard players set @s[tag=PlayNight,x=2211,y=0,z=-490,dx=553,dy=16,dz=372,scores={MusicCooldown=0}] MusicCooldown 225
+playsound valor_lakefront_night record @s[tag=PlayNight,x=2211,y=60,z=-490,dx=553,dy=16,dz=372,scores={MusicCooldown=0}] ~ ~ ~ 1 1 1
+scoreboard players set @s[tag=PlayNight,x=2211,y=60,z=-490,dx=553,dy=16,dz=372,scores={MusicCooldown=0}] MusicCooldown 225
 
 
 #Route 214

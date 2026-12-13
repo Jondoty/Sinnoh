@@ -441,9 +441,9 @@ execute as @s[x=1075,y=0,z=-871,dx=231,dy=260,dz=535,tag=!Indoors] unless entity
 execute as @s[x=1075,y=0,z=-871,dx=231,dy=260,dz=535,tag=!Indoors] unless entity @s[scores={Location=31}] run scoreboard players set @s Location 31
 
 #Route 213
-execute as @s[x=2211,y=0,z=-490,dx=553,dy=16,dz=372,tag=!Indoors] unless entity @s[scores={Location=32}] run title @s actionbar {"text":"Route 213"}
-execute as @s[x=2211,y=0,z=-490,dx=553,dy=16,dz=372,tag=!Indoors] unless entity @s[scores={Location=14}] unless entity @s[scores={Location=32}] unless entity @s[scores={Location=96}] run function sinnoh:triggers/stopsound
-execute as @s[x=2211,y=0,z=-490,dx=553,dy=16,dz=372,tag=!Indoors] unless entity @s[scores={Location=32}] run scoreboard players set @s Location 32
+execute as @s[x=2211,y=60,z=-490,dx=553,dy=16,dz=372,tag=!Indoors] unless entity @s[scores={Location=32}] run title @s actionbar {"text":"Route 213"}
+execute as @s[x=2211,y=60,z=-490,dx=553,dy=16,dz=372,tag=!Indoors] unless entity @s[scores={Location=14}] unless entity @s[scores={Location=32}] unless entity @s[scores={Location=96}] run function sinnoh:triggers/stopsound
+execute as @s[x=2211,y=60,z=-490,dx=553,dy=16,dz=372,tag=!Indoors] unless entity @s[scores={Location=32}] run scoreboard players set @s Location 32
 
 #Route 214
 execute as @s[x=2569,y=0,z=-1397,dx=195,dy=260,dz=529,tag=!Indoors] unless entity @s[scores={Location=33}] run title @s actionbar {"text":"Route 214"}
