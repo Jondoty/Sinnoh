@@ -55,9 +55,11 @@ execute as @s[x=-684,y=70,z=-84,dx=4,dy=3] run tp @s -682 48 -85
 #------------
 #Lake Verity
 
+execute as @s[x=-965,y=31,z=-401,dx=2,dy=3] run function sinnoh:triggers/stopsound
 execute as @s[x=-965,y=31,z=-401,dx=2,dy=3] run playsound door ambient @s ~ ~ ~ 1 1 1
 execute as @s[x=-965,y=31,z=-401,dx=2,dy=3] run tp @s -965 68 -400
 
+execute as @s[x=-968,y=68,z=-401,dx=8,dy=3] run function sinnoh:triggers/stopsound
 execute as @s[x=-968,y=68,z=-401,dx=8,dy=3] run playsound door ambient @s ~ ~ ~ 1 1 1
 execute as @s[x=-968,y=68,z=-401,dx=8,dy=3] run tp @s -964 31 -402
 
@@ -1238,17 +1240,21 @@ execute as @s[x=2645,y=86,z=-598,dx=3,dy=3] run tp @s 2647 48 -599
 #Lake Valor
 
 #Drained
+execute as @s[x=2787,y=-24,z=975,dx=3,dy=3] run function sinnoh:triggers/stopsound
 execute as @s[x=2787,y=-24,z=975,dx=3,dy=3] run playsound door ambient @s ~ ~ ~ 1 1 1
 execute as @s[x=2787,y=-24,z=975,dx=3,dy=3] run tp @s 2788 10 976
 
+execute as @s[x=2784,y=10,z=975,dx=8,dy=3] run function sinnoh:triggers/stopsound
 execute as @s[x=2784,y=10,z=975,dx=8,dy=3] run playsound door ambient @s ~ ~ ~ 1 1 1
 execute as @s[x=2784,y=10,z=975,dx=8,dy=3] run tp @s 2788 -24 974
 
 
 #Normal
+execute as @s[x=3143,y=-24,z=911,dx=3,dy=3] run function sinnoh:triggers/stopsound
 execute as @s[x=3143,y=-24,z=911,dx=3,dy=3] run playsound door ambient @s ~ ~ ~ 1 1 1
 execute as @s[x=3143,y=-24,z=911,dx=3,dy=3] run tp @s 3144 27 912
 
+execute as @s[x=3140,y=27,z=911,dx=8,dy=3] run function sinnoh:triggers/stopsound
 execute as @s[x=3140,y=27,z=911,dx=8,dy=3] run playsound door ambient @s ~ ~ ~ 1 1 1
 execute as @s[x=3140,y=27,z=911,dx=8,dy=3] run tp @s 3144 -24 910
 
@@ -1601,9 +1607,11 @@ execute as @s[x=673,y=79,z=-3537,dx=3,dy=3] run tp @s 675 48 -3538
 
 #------------
 #Lake Acuity
+execute as @s[x=707,y=39,z=-3975,dx=2,dy=3] run function sinnoh:triggers/stopsound
 execute as @s[x=707,y=39,z=-3975,dx=2,dy=3] run playsound door ambient @s ~ ~ ~ 1 1 1
 execute as @s[x=707,y=39,z=-3975,dx=2,dy=3] run tp @s 708 77 -3974
 
+execute as @s[x=704,y=77,z=-3975,dx=8,dy=3] run function sinnoh:triggers/stopsound
 execute as @s[x=704,y=77,z=-3975,dx=8,dy=3] run playsound door ambient @s ~ ~ ~ 1 1 1
 execute as @s[x=704,y=77,z=-3975,dx=8,dy=3] run tp @s 708 39 -3976
 

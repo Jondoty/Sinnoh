@@ -59,8 +59,21 @@ scoreboard players set @s[x=3360,y=-7,z=-832,dx=79,dy=50,dz=263,scores={MusicCoo
 playsound pokemon_lab record @s[x=-396,y=47,z=-302,dx=41,dy=9,dz=29,scores={MusicCooldown=0}] ~ ~ ~ 1 1 1
 scoreboard players set @s[x=-396,y=47,z=-302,dx=41,dy=9,dz=29,scores={MusicCooldown=0}] MusicCooldown 198
 
+#Lake Acuity Interior
+playsound lake_cavern record @s[x=656,y=38,z=-4074,dx=108,dy=15,dz=108,scores={MusicCooldown=0}] ~ ~ ~ 1 1 1
+scoreboard players set @s[x=656,y=38,z=-4074,dx=108,dy=15,dz=108,scores={MusicCooldown=0}] MusicCooldown 169
 
+#Lake Valor Interior
+playsound lake_cavern record @s[x=2736,y=-25,z=876,dx=108,dy=15,dz=108,scores={MusicCooldown=0}] ~ ~ ~ 1 1 1
+scoreboard players set @s[x=2736,y=-25,z=876,dx=108,dy=15,dz=108,scores={MusicCooldown=0}] MusicCooldown 169
 
+#Lake Valor Interior (normal)
+playsound lake_cavern record @s[x=3092,y=-25,z=812,dx=108,dy=15,dz=108,scores={MusicCooldown=0}] ~ ~ ~ 1 1 1
+scoreboard players set @s[x=3092,y=-25,z=812,dx=108,dy=15,dz=108,scores={MusicCooldown=0}] MusicCooldown 169
+
+#Lake Verity Interior
+playsound lake_cavern record @s[x=-1016,y=30,z=-500,dx=108,dy=15,dz=108,scores={MusicCooldown=0}] ~ ~ ~ 1 1 1
+scoreboard players set @s[x=-1016,y=30,z=-500,dx=108,dy=15,dz=108,scores={MusicCooldown=0}] MusicCooldown 169
 
 
 
