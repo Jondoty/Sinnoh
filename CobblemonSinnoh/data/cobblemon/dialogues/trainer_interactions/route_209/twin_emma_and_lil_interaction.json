@@ -12,20 +12,31 @@
         "Emma & Lil"
     ],
     "speakers": {
-        "npc": {
-            "name": {
-                "type": "expression",
-                "expression": "q.npc.name"
-            },
-            "face": "q.npc.face();"
+        "emma": {
+            "name": "Emma",
+            "face": {
+                "type": "artificial",
+                "modelType": "npc",
+                "identifier": "cobblemon:twin",
+                "isLeftSide": true
+            }
+        },
+        "lil": {
+            "name": "Lil",
+            "face": {
+                "type": "artificial",
+                "modelType": "npc",
+                "identifier": "cobblemon:twin",
+                "isLeftSide": false
+            }
         }
     },
     "pages": [
         {
             "id": "greeting",
-            "speaker": "npc",
+            "speaker": "lil",
             "lines": [
-                "Emma: We're tough because we battle together!"
+                "We're tough because we battle together!"
             ],
             "input": {
                 "type": "option",
@@ -41,9 +52,9 @@
         },
         {
             "id": "page2",
-            "speaker": "npc",
+            "speaker": "emma",
             "lines": [
-                "Emma: When I battle with Lil, we shouldn't lose!"
+                "When I battle with Lil, we shouldn't lose!"
             ],
             "input": {
                 "type": "option",

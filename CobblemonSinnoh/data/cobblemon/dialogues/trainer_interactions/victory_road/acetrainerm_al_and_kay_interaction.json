@@ -12,20 +12,31 @@
         "Al & Kay"
     ],
     "speakers": {
-        "npc": {
-            "name": {
-                "type": "expression",
-                "expression": "q.npc.name"
-            },
-            "face": "q.npc.face();"
+        "al": {
+            "name": "Al",
+            "face": {
+                "type": "artificial",
+                "modelType": "npc",
+                "identifier": "cobblemon:acetrainerm",
+                "isLeftSide": true
+            }
+        },
+        "kay": {
+            "name": "Kay",
+            "face": {
+                "type": "artificial",
+                "modelType": "npc",
+                "identifier": "cobblemon:acetrainerf",
+                "isLeftSide": false
+            }
         }
     },
     "pages": [
         {
             "id": "greeting",
-            "speaker": "npc",
+            "speaker": "al",
             "lines": [
-                "Al: I intend to perfect my Double Battle technique."
+                "I intend to perfect my Double Battle technique."
             ],
             "input": {
                 "type": "option",
@@ -41,7 +52,7 @@
         },
         {
             "id": "page2",
-            "speaker": "npc",
+            "speaker": "al",
             "lines": [
                 "That will make me better all around."
             ],
@@ -59,9 +70,9 @@
         },
         {
             "id": "page3",
-            "speaker": "npc",
+            "speaker": "kay",
             "lines": [
-                "Kay: I want to improve my doubles technique as much as I can."
+                "I want to improve my doubles technique as much as I can."
             ],
             "input": {
                 "type": "option",
@@ -77,7 +88,7 @@
         },
         {
             "id": "page4",
-            "speaker": "npc",
+            "speaker": "kay",
             "lines": [
                 "That will improve me as a Trainer."
             ],

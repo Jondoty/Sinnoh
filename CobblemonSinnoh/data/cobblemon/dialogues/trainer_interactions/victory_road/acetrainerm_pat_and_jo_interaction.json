@@ -12,20 +12,31 @@
         "Pat & Jo"
     ],
     "speakers": {
-        "npc": {
-            "name": {
-                "type": "expression",
-                "expression": "q.npc.name"
-            },
-            "face": "q.npc.face();"
+        "pat": {
+            "name": "Pat",
+            "face": {
+                "type": "artificial",
+                "modelType": "npc",
+                "identifier": "cobblemon:acetrainerf",
+                "isLeftSide": true
+            }
+        },
+        "jo": {
+            "name": "Jo",
+            "face": {
+                "type": "artificial",
+                "modelType": "npc",
+                "identifier": "cobblemon:acetrainerm",
+                "isLeftSide": false
+            }
         }
     },
     "pages": [
         {
             "id": "greeting",
-            "speaker": "npc",
+            "speaker": "pat",
             "lines": [
-                "Pat: It's a doubles team of aces!"
+                "It's a doubles team of aces!"
             ],
             "input": {
                 "type": "option",
@@ -41,7 +52,7 @@
         },
         {
             "id": "page2",
-            "speaker": "npc",
+            "speaker": "pat",
             "lines": [
                 "We're gonna overwhelm you!"
             ],
@@ -59,9 +70,9 @@
         },
         {
             "id": "page3",
-            "speaker": "npc",
+            "speaker": "jo",
             "lines": [
-                "Jo: We form a combination that's in perfect sync!"
+                "We form a combination that's in perfect sync!"
             ],
             "input": {
                 "type": "option",
@@ -77,7 +88,7 @@
         },
         {
             "id": "page4",
-            "speaker": "npc",
+            "speaker": "jo",
             "lines": [
                 "How do you expect to counter that?"
             ],

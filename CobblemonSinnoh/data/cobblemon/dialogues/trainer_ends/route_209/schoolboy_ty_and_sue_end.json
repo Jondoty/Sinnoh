@@ -7,22 +7,31 @@
         "q.run_command('scoreboard players add ' + q.player.username + ' Money 2944');"
     ],
     "speakers": {
-        "npc": {
-            "name": "Ty & Sue",
+        "ty": {
+            "name": "Ty",
             "face": {
                 "type": "artificial",
                 "modelType": "npc",
                 "identifier": "cobblemon:schoolboy",
                 "isLeftSide": true
             }
+        },
+        "sue": {
+            "name": "Sue",
+            "face": {
+                "type": "artificial",
+                "modelType": "npc",
+                "identifier": "cobblemon:schoolgirl",
+                "isLeftSide": false
+            }
         }
     },
     "pages": [
         {
             "id": "page2",
-            "speaker": "npc",
+            "speaker": "ty",
             "lines": [
-                "Ty: I only have eyes for Sue."
+                "I only have eyes for Sue."
             ],
             "input": {
                 "type": "option",
@@ -38,7 +47,7 @@
         },
         {
             "id": "page3",
-            "speaker": "npc",
+            "speaker": "ty",
             "lines": [
                 "Maybe that's why we lost?"
             ],
@@ -56,9 +65,9 @@
         },
         {
             "id": "page4",
-            "speaker": "npc",
+            "speaker": "sue",
             "lines": [
-                "Sue: We lost..."
+                "We lost..."
             ],
             "input": {
                 "type": "option",
@@ -74,7 +83,7 @@
         },
         {
             "id": "page5",
-            "speaker": "npc",
+            "speaker": "sue",
             "lines": [
                 "Ty, I need a hug to make it all better!"
             ],

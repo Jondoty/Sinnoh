@@ -12,20 +12,31 @@
         "Ty & Sue"
     ],
     "speakers": {
-        "npc": {
-            "name": {
-                "type": "expression",
-                "expression": "q.npc.name"
-            },
-            "face": "q.npc.face();"
+        "ty": {
+            "name": "Ty",
+            "face": {
+                "type": "artificial",
+                "modelType": "npc",
+                "identifier": "cobblemon:schoolboy",
+                "isLeftSide": true
+            }
+        },
+        "sue": {
+            "name": "Sue",
+            "face": {
+                "type": "artificial",
+                "modelType": "npc",
+                "identifier": "cobblemon:schoolgirl",
+                "isLeftSide": false
+            }
         }
     },
     "pages": [
         {
             "id": "greeting",
-            "speaker": "npc",
+            "speaker": "ty",
             "lines": [
-                "Ty: You're not supposed to intrude on my time with Sue!"
+                "You're not supposed to intrude on my time with Sue!"
             ],
             "input": {
                 "type": "option",
@@ -41,9 +52,9 @@
         },
         {
             "id": "page2",
-            "speaker": "npc",
+            "speaker": "sue",
             "lines": [
-                "Sue: Huh?"
+                "Huh?"
             ],
             "input": {
                 "type": "option",
@@ -59,7 +70,7 @@
         },
         {
             "id": "page3",
-            "speaker": "npc",
+            "speaker": "ty",
             "lines": [
                 "You want to battle with me?"
             ],
@@ -77,7 +88,7 @@
         },
         {
             "id": "page4",
-            "speaker": "npc",
+            "speaker": "sue",
             "lines": [
                 "I will if I can team with Ty!"
             ],

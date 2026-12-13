@@ -12,20 +12,31 @@
         "Mike & Nat"
     ],
     "speakers": {
-        "npc": {
-            "name": {
-                "type": "expression",
-                "expression": "q.npc.name"
-            },
-            "face": "q.npc.face();"
+        "mike": {
+            "name": "Mike",
+            "face": {
+                "type": "artificial",
+                "modelType": "npc",
+                "identifier": "cobblemon:schoolboy",
+                "isLeftSide": true
+            }
+        },
+        "nat": {
+            "name": "Nat",
+            "face": {
+                "type": "artificial",
+                "modelType": "npc",
+                "identifier": "cobblemon:schoolgirl",
+                "isLeftSide": false
+            }
         }
     },
     "pages": [
         {
             "id": "greeting",
-            "speaker": "npc",
+            "speaker": "mike",
             "lines": [
-                "Mike: I can't embarrass myself again."
+                "I can't embarrass myself again."
             ],
             "input": {
                 "type": "option",
@@ -41,7 +52,7 @@
         },
         {
             "id": "page2",
-            "speaker": "npc",
+            "speaker": "mike",
             "lines": [
                 "Not in front of my girlfriend!"
             ],
@@ -59,9 +70,9 @@
         },
         {
             "id": "page3",
-            "speaker": "npc",
+            "speaker": "nat",
             "lines": [
-                "Nat: I don't want to look bad again."
+                "I don't want to look bad again."
             ],
             "input": {
                 "type": "option",
@@ -77,7 +88,7 @@
         },
         {
             "id": "page4",
-            "speaker": "npc",
+            "speaker": "nat",
             "lines": [
                 "Not when my boyfriend is watching!"
             ],

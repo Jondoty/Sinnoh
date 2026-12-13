@@ -12,20 +12,31 @@
         "Ava & Matt"
     ],
     "speakers": {
-        "npc": {
-            "name": {
-                "type": "expression",
-                "expression": "q.npc.name"
-            },
-            "face": "q.npc.face();"
+        "ava": {
+            "name": "Ava",
+            "face": {
+                "type": "artificial",
+                "modelType": "npc",
+                "identifier": "cobblemon:cowgirl",
+                "isLeftSide": true
+            }
+        },
+        "matt": {
+            "name": "Matt",
+            "face": {
+                "type": "artificial",
+                "modelType": "npc",
+                "identifier": "cobblemon:rancher",
+                "isLeftSide": false
+            }
         }
     },
     "pages": [
         {
             "id": "greeting",
-            "speaker": "npc",
+            "speaker": "matt",
             "lines": [
-                "Matt: Uhohoho!"
+                "Uhohoho!"
             ],
             "input": {
                 "type": "option",
@@ -41,7 +52,7 @@
         },
         {
             "id": "page2",
-            "speaker": "npc",
+            "speaker": "matt",
             "lines": [
                 "I'll show y'all how tightly I've bonded with my daughter!"
             ],
@@ -59,9 +70,9 @@
         },
         {
             "id": "page3",
-            "speaker": "npc",
+            "speaker": "ava",
             "lines": [
-                "Ava: I can get away with slacking off if I have my Pokémon out!"
+                "I can get away with slacking off if I have my Pokémon out!"
             ],
             "input": {
                 "type": "option",

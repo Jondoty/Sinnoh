@@ -12,20 +12,31 @@
         "Zac & Jen"
     ],
     "speakers": {
-        "npc": {
-            "name": {
-                "type": "expression",
-                "expression": "q.npc.name"
-            },
-            "face": "q.npc.face();"
+        "zac": {
+            "name": "Zac & Jen",
+            "face": {
+                "type": "artificial",
+                "modelType": "npc",
+                "identifier": "cobblemon:acetrainerm",
+                "isLeftSide": true
+            }
+        },
+        "jen": {
+            "name": "Jen",
+            "face": {
+                "type": "artificial",
+                "modelType": "npc",
+                "identifier": "cobblemon:acetrainerf",
+                "isLeftSide": false
+            }
         }
     },
     "pages": [
         {
             "id": "greeting",
-            "speaker": "npc",
+            "speaker": "zac",
             "lines": [
-                "Zac: Jen, watch this!"
+                "Jen, watch this!"
             ],
             "input": {
                 "type": "option",
@@ -41,7 +52,7 @@
         },
         {
             "id": "page2",
-            "speaker": "npc",
+            "speaker": "zac",
             "lines": [
                 "I'm going to use everything you've taught me!"
             ],
@@ -59,9 +70,9 @@
         },
         {
             "id": "page3",
-            "speaker": "npc",
+            "speaker": "jen",
             "lines": [
-                "Jen: Here comes a Trainer."
+                "Here comes a Trainer."
             ],
             "input": {
                 "type": "option",
@@ -77,7 +88,7 @@
         },
         {
             "id": "page4",
-            "speaker": "npc",
+            "speaker": "jen",
             "lines": [
                 "Zac, you ready?"
             ],
@@ -95,7 +106,7 @@
         },
         {
             "id": "page5",
-            "speaker": "npc",
+            "speaker": "zac",
             "lines": [
                 "Let's do this!"
             ],

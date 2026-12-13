@@ -7,20 +7,29 @@
         "q.run_command('scoreboard players add ' + q.player.username + ' Money 2576');"
     ],
     "speakers": {
-        "npc": {
-            "name": "Beth & Bob",
+        "beth": {
+            "name": "Beth",
+            "face": {
+                "type": "artificial",
+                "modelType": "npc",
+                "identifier": "cobblemon:cowgirl",
+                "isLeftSide": true
+            }
+        },
+        "bob": {
+            "name": "Bob",
             "face": {
                 "type": "artificial",
                 "modelType": "npc",
                 "identifier": "cobblemon:rancher",
-                "isLeftSide": true
+                "isLeftSide": false
             }
         }
     },
     "pages": [
         {
             "id": "page2",
-            "speaker": "npc",
+            "speaker": "beth",
             "lines": [
                 "Over a long life, you'll be certain to have some sad farewells."
             ],
@@ -38,7 +47,7 @@
         },
         {
             "id": "page3",
-            "speaker": "npc",
+            "speaker": "bob",
             "lines": [
                 "But I reckon there are also some new beginnings."
             ],

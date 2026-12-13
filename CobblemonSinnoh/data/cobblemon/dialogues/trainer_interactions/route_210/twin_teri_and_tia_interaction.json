@@ -12,20 +12,31 @@
         "Teri & Tia"
     ],
     "speakers": {
-        "npc": {
-            "name": {
-                "type": "expression",
-                "expression": "q.npc.name"
-            },
-            "face": "q.npc.face();"
+        "teri": {
+            "name": "Teri",
+            "face": {
+                "type": "artificial",
+                "modelType": "npc",
+                "identifier": "cobblemon:twin",
+                "isLeftSide": true
+            }
+        },
+        "tia": {
+            "name": "Tia",
+            "face": {
+                "type": "artificial",
+                "modelType": "npc",
+                "identifier": "cobblemon:twin",
+                "isLeftSide": false
+            }
         }
     },
     "pages": [
         {
             "id": "greeting",
-            "speaker": "npc",
+            "speaker": "teri",
             "lines": [
-                "Teri: Yay!"
+                "Yay!"
             ],
             "input": {
                 "type": "option",
@@ -41,7 +52,7 @@
         },
         {
             "id": "page2",
-            "speaker": "npc",
+            "speaker": "teri",
             "lines": [
                 "We're gonna battle with lots of Pokémon again!"
             ],
@@ -59,9 +70,9 @@
         },
         {
             "id": "page3",
-            "speaker": "npc",
+            "speaker": "tia",
             "lines": [
-                "Tia: Yay!"
+                "Yay!"
             ],
             "input": {
                 "type": "option",
@@ -77,7 +88,7 @@
         },
         {
             "id": "page4",
-            "speaker": "npc",
+            "speaker": "tia",
             "lines": [
                 "We're all going to battle!"
             ],

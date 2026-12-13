@@ -12,20 +12,31 @@
         "Liv & Liz"
     ],
     "speakers": {
-        "npc": {
-            "name": {
-                "type": "expression",
-                "expression": "q.npc.name"
-            },
-            "face": "q.npc.face();"
+        "liv": {
+            "name": "Liv",
+            "face": {
+                "type": "artificial",
+                "modelType": "npc",
+                "identifier": "cobblemon:twin",
+                "isLeftSide": true
+            }
+        },
+        "liz": {
+            "name": "Liz",
+            "face": {
+                "type": "artificial",
+                "modelType": "npc",
+                "identifier": "cobblemon:twin",
+                "isLeftSide": false
+            }
         }
     },
     "pages": [
         {
             "id": "greeting",
-            "speaker": "npc",
+            "speaker": "liv",
             "lines": [
-                "Liv: We can one-shot this Trainer, can't we, Liz?"
+                "We can one-shot this Trainer, can't we, Liz?"
             ],
             "input": {
                 "type": "option",
@@ -41,9 +52,9 @@
         },
         {
             "id": "page2",
-            "speaker": "npc",
+            "speaker": "liz",
             "lines": [
-                "Liz: Oh, oh, oh?"
+                "Oh, oh, oh?"
             ],
             "input": {
                 "type": "option",

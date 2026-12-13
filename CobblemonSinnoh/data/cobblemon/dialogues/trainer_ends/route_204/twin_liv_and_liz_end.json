@@ -7,22 +7,31 @@
         "q.run_command('scoreboard players add ' + q.player.username + ' Money 352');"
     ],
     "speakers": {
-        "npc": {
-            "name": "Liv & Liz",
+        "liv": {
+            "name": "Liv",
             "face": {
                 "type": "artificial",
                 "modelType": "npc",
                 "identifier": "cobblemon:twin",
                 "isLeftSide": true
             }
+        },
+        "liz": {
+            "name": "Liz",
+            "face": {
+                "type": "artificial",
+                "modelType": "npc",
+                "identifier": "cobblemon:twin",
+                "isLeftSide": false
+            }
         }
     },
     "pages": [
         {
             "id": "page2",
-            "speaker": "npc",
+            "speaker": "liz",
             "lines": [
-                "Liz: We're the best in our class."
+                "We're the best in our class."
             ],
             "input": {
                 "type": "option",
@@ -38,7 +47,7 @@
         },
         {
             "id": "page3",
-            "speaker": "npc",
+            "speaker": "liv",
             "lines": [
                 "We can't be losers all the time!"
             ],

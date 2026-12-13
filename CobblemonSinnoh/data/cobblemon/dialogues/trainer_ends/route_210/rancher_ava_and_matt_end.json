@@ -7,22 +7,31 @@
         "q.run_command('scoreboard players add ' + q.player.username + ' Money 2688');"
     ],
     "speakers": {
-        "npc": {
-            "name": "Ava & Matt",
+        "ava": {
+            "name": "Ava",
+            "face": {
+                "type": "artificial",
+                "modelType": "npc",
+                "identifier": "cobblemon:cowgirl",
+                "isLeftSide": true
+            }
+        },
+        "matt": {
+            "name": "Matt",
             "face": {
                 "type": "artificial",
                 "modelType": "npc",
                 "identifier": "cobblemon:rancher",
-                "isLeftSide": true
+                "isLeftSide": false
             }
         }
     },
     "pages": [
         {
             "id": "page2",
-            "speaker": "npc",
+            "speaker": "matt",
             "lines": [
-                "Matt: I reckon the bonds between you and your Pokémon are like the bonds parents share with their kids."
+                "I reckon the bonds between you and your Pokémon are like the bonds parents share with their kids."
             ],
             "input": {
                 "type": "option",
@@ -38,9 +47,9 @@
         },
         {
             "id": "page3",
-            "speaker": "npc",
+            "speaker": "ava",
             "lines": [
-                "Ava: Papa, I'm so sorry!"
+                "Papa, I'm so sorry!"
             ],
             "input": {
                 "type": "option",
@@ -56,7 +65,7 @@
         },
         {
             "id": "page4",
-            "speaker": "npc",
+            "speaker": "ava",
             "lines": [
                 "I'll work harder from tomorrow on!"
             ],
@@ -74,7 +83,7 @@
         },
         {
             "id": "page5",
-            "speaker": "npc",
+            "speaker": "matt",
             "lines": [
                 "...Yup, tomorrow's when I'm going to start working."
             ],

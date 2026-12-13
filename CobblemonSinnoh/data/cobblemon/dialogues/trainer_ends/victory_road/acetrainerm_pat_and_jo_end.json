@@ -7,22 +7,31 @@
         "q.run_command('scoreboard players add ' + q.player.username + ' Money 12000');"
     ],
     "speakers": {
-        "npc": {
-            "name": "Pat & Jo",
+        "pat": {
+            "name": "Pat",
+            "face": {
+                "type": "artificial",
+                "modelType": "npc",
+                "identifier": "cobblemon:acetrainerf",
+                "isLeftSide": true
+            }
+        },
+        "jo": {
+            "name": "Jo",
             "face": {
                 "type": "artificial",
                 "modelType": "npc",
                 "identifier": "cobblemon:acetrainerm",
-                "isLeftSide": true
+                "isLeftSide": false
             }
         }
     },
     "pages": [
         {
             "id": "page2",
-            "speaker": "npc",
+            "speaker": "pat",
             "lines": [
-                "Pat: The combination of you and your awesome Pokémon..."
+                "The combination of you and your awesome Pokémon..."
             ],
             "input": {
                 "type": "option",
@@ -38,7 +47,7 @@
         },
         {
             "id": "page3",
-            "speaker": "npc",
+            "speaker": "pat",
             "lines": [
                 "It's the ultimate tag team!"
             ],
@@ -56,9 +65,9 @@
         },
         {
             "id": "page4",
-            "speaker": "npc",
+            "speaker": "jo",
             "lines": [
-                "Jo: Yup, the way you battle is fantastic!"
+                "Yup, the way you battle is fantastic!"
             ],
             "input": {
                 "type": "option",
@@ -74,7 +83,7 @@
         },
         {
             "id": "page5",
-            "speaker": "npc",
+            "speaker": "jo",
             "lines": [
                 "You should try to take the Elite Four right now--not later!"
             ],

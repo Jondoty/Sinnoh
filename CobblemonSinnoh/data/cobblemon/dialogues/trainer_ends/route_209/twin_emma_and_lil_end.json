@@ -7,22 +7,31 @@
         "q.run_command('scoreboard players add ' + q.player.username + ' Money 704');"
     ],
     "speakers": {
-        "npc": {
-            "name": "Emma & Lil",
+        "emma": {
+            "name": "Emma",
             "face": {
                 "type": "artificial",
                 "modelType": "npc",
                 "identifier": "cobblemon:twin",
                 "isLeftSide": true
             }
+        },
+        "lil": {
+            "name": "Lil",
+            "face": {
+                "type": "artificial",
+                "modelType": "npc",
+                "identifier": "cobblemon:twin",
+                "isLeftSide": false
+            }
         }
     },
     "pages": [
         {
             "id": "page2",
-            "speaker": "npc",
+            "speaker": "emma",
             "lines": [
-                "Emma: That was awesome!"
+                "That was awesome!"
             ],
             "input": {
                 "type": "option",
@@ -38,7 +47,7 @@
         },
         {
             "id": "page3",
-            "speaker": "npc",
+            "speaker": "emma",
             "lines": [
                 "Are you maybe a Pokémon genius?"
             ],
@@ -56,7 +65,7 @@
         },
         {
             "id": "page4",
-            "speaker": "npc",
+            "speaker": "emma",
             "lines": [
                 "You're well deserving of respect!"
             ],
@@ -74,9 +83,9 @@
         },
         {
             "id": "page5",
-            "speaker": "npc",
+            "speaker": "lil",
             "lines": [
-                "Lil: We're going to be super-strong Trainers like you!"
+                "We're going to be super-strong Trainers like you!"
             ],
             "input": {
                 "type": "option",
@@ -92,7 +101,7 @@
         },
         {
             "id": "page6",
-            "speaker": "npc",
+            "speaker": "lil",
             "lines": [
                 "I just decided now!"
             ],
@@ -110,7 +119,7 @@
         },
         {
             "id": "page7",
-            "speaker": "npc",
+            "speaker": "lil",
             "lines": [
                 "Please cheer for us!"
             ],

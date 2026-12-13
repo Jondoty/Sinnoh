@@ -12,18 +12,29 @@
         "Beth & Bob"
     ],
     "speakers": {
-        "npc": {
-            "name": {
-                "type": "expression",
-                "expression": "q.npc.name"
-            },
-            "face": "q.npc.face();"
+        "beth": {
+            "name": "Beth",
+            "face": {
+                "type": "artificial",
+                "modelType": "npc",
+                "identifier": "cobblemon:cowgirl",
+                "isLeftSide": true
+            }
+        },
+        "bob": {
+            "name": "Bob",
+            "face": {
+                "type": "artificial",
+                "modelType": "npc",
+                "identifier": "cobblemon:rancher",
+                "isLeftSide": false
+            }
         }
     },
     "pages": [
         {
             "id": "greeting",
-            "speaker": "npc",
+            "speaker": "bob",
             "lines": [
                 "It makes no difference where we are."
             ],
@@ -41,7 +52,7 @@
         },
         {
             "id": "page2",
-            "speaker": "npc",
+            "speaker": "beth",
             "lines": [
                 "If you have Pokémon with you, I reckon you ought to battle."
             ],
