@@ -1,7 +1,7 @@
 {
   "speakers": {
     "npc": {
-      "name": "     ",
+      "name": "Mom",
       "face": {
         "type": "artificial",
         "modelType": "npc",
@@ -46,6 +46,8 @@
             "text": "Close",
             "value": "close",
             "action": [
+              "q.run_command('execute as ' + q.player.username + ' run playsound minecraft:get_heal ambient @s ~ ~ ~ 1 1 1');",
+              "q.run_command('execute as ' + q.player.username + ' run pokeheal @s');",
               "q.dialogue.close();"
             ]
           }

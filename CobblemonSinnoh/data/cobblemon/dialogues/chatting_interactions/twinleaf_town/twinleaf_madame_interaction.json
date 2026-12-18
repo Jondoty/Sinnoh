@@ -1,7 +1,7 @@
 {
   "speakers": {
     "npc": {
-      "name": "     ",
+      "name": "Barry's Mom",
       "face": {
         "type": "artificial",
         "modelType": "npc",

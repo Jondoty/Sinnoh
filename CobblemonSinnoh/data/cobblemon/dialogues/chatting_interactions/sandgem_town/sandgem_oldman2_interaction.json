@@ -33,7 +33,7 @@
       "id": "page2",
       "speaker": "npc",
       "lines": [
-        "That fancy blue one?"
+        "That fancy gray one?"
       ],
       "input": {
         "type": "option",

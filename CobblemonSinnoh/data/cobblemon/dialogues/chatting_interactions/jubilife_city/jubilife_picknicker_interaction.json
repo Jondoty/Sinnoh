@@ -5,7 +5,7 @@
       "face": {
         "type": "artificial",
         "modelType": "npc",
-        "identifier": "cobblemon:picknicker",
+        "identifier": "cobblemon:picnicker",
         "isLeftSide": true
       }
     }

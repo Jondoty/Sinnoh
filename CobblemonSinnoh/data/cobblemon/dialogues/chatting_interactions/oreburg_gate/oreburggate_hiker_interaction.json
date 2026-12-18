@@ -78,7 +78,10 @@
           {
             "text": "Next",
             "value": "next",
-            "action": "q.dialogue.set_page('page5');"
+            "action": [              
+              "q.run_command('execute as ' + q.player.username + ' run function sinnoh:triggers/itemlootgive');",
+              "q.dialogue.set_page('page5');"
+            ]
           }
         ]
       }
@@ -87,7 +90,47 @@
       "id": "page5",
       "speaker": "npc",
       "lines": [
-        "That Hidden Machine, or HM for short, contains the hidden move Rock Smash. A Pokémon learning Rock Smash can smash small boulders in the field. But the Trainer has to have  the Gym Badge from Oreburgh City. If you don't have that Badge, you can't make a Pokémon use the hidden move Rock Smash outside of battle."
+        "That Hidden Machine, or HM for short, contains the hidden move Rock Smash."
+      ],
+      "input": {
+        "type": "option",
+        "vertical": false,
+        "options": [
+          {
+            "text": "Next",
+            "value": "next",
+            "action": [              
+              "q.dialogue.set_page('page6');"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "page6",
+      "speaker": "npc",
+      "lines": [
+        "A Pokémon learning Rock Smash can smash small boulders in the field. But the Trainer has to have the Gym Badge from Oreburgh City."
+      ],
+      "input": {
+        "type": "option",
+        "vertical": false,
+        "options": [
+          {
+            "text": "Next",
+            "value": "next",
+            "action": [              
+              "q.dialogue.set_page('page7');"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "page7",
+      "speaker": "npc",
+      "lines": [
+        "If you don't have that Badge, you can't make a Pokémon use the hidden move Rock Smash outside of battle."
       ],
       "input": {
         "type": "option",

@@ -18,7 +18,7 @@ execute as @s[x=-687,y=48,z=-30,distance=..4,tag=!ItemLoot2] run tag @s add Item
 
 execute as @s[x=-555,y=68,z=-273,distance=..4,tag=ItemLoot3] run tellraw @s {"text":"You've already claimed this loot!","italic":true,"color":"gray"}
 execute as @s[x=-555,y=68,z=-273,distance=..4,tag=!ItemLoot3] run give @s cobblemon:potion
-execute as @s[x=-555,y=68,z=-273,distance=..4,tag=!ItemLoot3] run tellraw @s {"text":"You found a Potion!","italic":true,"color":"gray"}
+execute as @s[x=-555,y=68,z=-273,distance=..4,tag=!ItemLoot3] run tellraw @s {"text":"You received a Potion!","italic":true,"color":"gray"}
 execute as @s[x=-555,y=68,z=-273,distance=..4,tag=!ItemLoot3] run playsound minecraft:get_item ambient @s ~ ~ ~ 1 1 1
 execute as @s[x=-555,y=68,z=-273,distance=..4,tag=!ItemLoot3] run tag @s add ItemLoot3
 
@@ -156,7 +156,7 @@ execute as @s[x=-377,y=73,z=-534,distance=..4,tag=!ItemLoot27] run tag @s add It
 
 execute as @s[x=-328,y=38,z=-771,distance=..4,tag=ItemLoot29] run tellraw @s {"text":"You've already claimed this loot!","italic":true,"color":"gray"}
 execute as @s[x=-328,y=38,z=-771,distance=..4,tag=!ItemLoot29] run give @s cobblemon:quick_claw
-execute as @s[x=-328,y=38,z=-771,distance=..4,tag=!ItemLoot29] run tellraw @s {"text":"You found a Quick Claw!","italic":true,"color":"gray"}
+execute as @s[x=-328,y=38,z=-771,distance=..4,tag=!ItemLoot29] run tellraw @s {"text":"You received a Quick Claw!","italic":true,"color":"gray"}
 execute as @s[x=-328,y=38,z=-771,distance=..4,tag=!ItemLoot29] run playsound minecraft:get_item ambient @s ~ ~ ~ 1 1 1
 execute as @s[x=-328,y=38,z=-771,distance=..4,tag=!ItemLoot29] run tag @s add ItemLoot29
 
@@ -168,7 +168,7 @@ execute as @s[x=-512,y=73,z=-691,distance=..4,tag=!ItemLoot30] run tag @s add It
 
 execute as @s[x=-647,y=70,z=-734,distance=..4,tag=ItemLoot31] run tellraw @s {"text":"You've already claimed this loot!","italic":true,"color":"gray"}
 execute as @s[x=-647,y=70,z=-734,distance=..4,tag=!ItemLoot31] run give @s cobblemon:poke_rod[custom_name='["",{"text":"Old Rod","italic":false}]',lore=['["",{"text":"An old and beat-up fishing rod.","italic":false}]','["",{"text":"Use it by any body of water to","italic":false}]','["",{"text":"fish for wild aquatic Pokémon.","italic":false}]'],enchantment_glint_override=false,enchantments={levels:{lure:1},show_in_tooltip:false},unbreakable={}]
-execute as @s[x=-647,y=70,z=-734,distance=..4,tag=!ItemLoot31] run tellraw @s {"text":"You found an Old Rod!","italic":true,"color":"gray"}
+execute as @s[x=-647,y=70,z=-734,distance=..4,tag=!ItemLoot31] run tellraw @s {"text":"You received an Old Rod!","italic":true,"color":"gray"}
 execute as @s[x=-647,y=70,z=-734,distance=..4,tag=!ItemLoot31] run playsound minecraft:get_item ambient @s ~ ~ ~ 1 1 1
 execute as @s[x=-647,y=70,z=-734,distance=..4,tag=!ItemLoot31] run tag @s add ItemLoot31
 
@@ -258,7 +258,7 @@ execute as @s[x=-26,y=85,z=-766,distance=..4,tag=!ItemLoot49] run tag @s add Ite
 
 execute as @s[x=70,y=46,z=-798,distance=..4,tag=RockSmash] run tellraw @s {"text":"You've already claimed this loot!","italic":true,"color":"gray"}
 execute as @s[x=70,y=46,z=-798,distance=..4,tag=!RockSmash] run givetm rocksmash @s
-execute as @s[x=70,y=46,z=-798,distance=..4,tag=!RockSmash] run tellraw @s {"text":"You found the HM Rock Smash!","italic":true,"color":"gray"}
+execute as @s[x=70,y=46,z=-798,distance=..4,tag=!RockSmash] run tellraw @s {"text":"You received the HM Rock Smash!","italic":true,"color":"gray"}
 execute as @s[x=70,y=46,z=-798,distance=..4,tag=!RockSmash] run playsound minecraft:get_tm ambient @s ~ ~ ~ 1 1 1
 execute as @s[x=70,y=46,z=-798,distance=..4,tag=!RockSmash] run tag @s add RockSmash
 
@@ -1168,7 +1168,7 @@ execute as @s[x=1290,y=76,z=-1329,distance=..4,tag=!ItemLoot215] run tag @s add 
 
 execute as @s[x=1597,y=72,z=-910,distance=..4,tag=ItemLoot219] run tellraw @s {"text":"You've already claimed this loot!","italic":true,"color":"gray"}
 execute as @s[x=1597,y=72,z=-910,distance=..4,tag=!ItemLoot219] run give @s cobblemon:great_rod[custom_name='["",{"text":"Good Rod","italic":false}]',lore=['["",{"text":"A new, good-quality fishing rod.","italic":false}]','["",{"text":"Use it by any body of water to","italic":false}]','["",{"text":"fish for wild aquatic Pokémon.","italic":false}]'],enchantment_glint_override=false,enchantments={levels:{lure:2},show_in_tooltip:false},unbreakable={}]
-execute as @s[x=1597,y=72,z=-910,distance=..4,tag=!ItemLoot219] run tellraw @s {"text":"You found a Good Rod!","italic":true,"color":"gray"}
+execute as @s[x=1597,y=72,z=-910,distance=..4,tag=!ItemLoot219] run tellraw @s {"text":"You received a Good Rod!","italic":true,"color":"gray"}
 execute as @s[x=1597,y=72,z=-910,distance=..4,tag=!ItemLoot219] run playsound minecraft:get_item ambient @s ~ ~ ~ 1 1 1
 execute as @s[x=1597,y=72,z=-910,distance=..4,tag=!ItemLoot219] run tag @s add ItemLoot219
 
@@ -2649,7 +2649,7 @@ execute as @s[x=3936,y=65,z=-2204,distance=..4,tag=!ItemLoot483] run tag @s add 
 
 execute as @s[x=2056,y=66,z=-2907,distance=..4,tag=ItemLoot484] run tellraw @s {"text":"You've already claimed this loot!","italic":true,"color":"gray"}
 execute as @s[x=2056,y=66,z=-2907,distance=..4,tag=!ItemLoot484] run give @s cobblemon:ultra_rod[custom_name='["",{"text":"Super Rod","italic":false}]',lore=['["",{"text":"An awesome, high-tech fishing rod.","italic":false}]','["",{"text":"Use it by any body of water to","italic":false}]','["",{"text":"fish for wild aquatic Pokémon.","italic":false}]'],enchantment_glint_override=false,enchantments={levels:{lure:3},show_in_tooltip:false},unbreakable={}]
-execute as @s[x=2056,y=66,z=-2907,distance=..4,tag=!ItemLoot484] run tellraw @s {"text":"You found a Super Rod!","italic":true,"color":"gray"}
+execute as @s[x=2056,y=66,z=-2907,distance=..4,tag=!ItemLoot484] run tellraw @s {"text":"You received a Super Rod!","italic":true,"color":"gray"}
 execute as @s[x=2056,y=66,z=-2907,distance=..4,tag=!ItemLoot484] run playsound minecraft:get_item ambient @s ~ ~ ~ 1 1 1
 execute as @s[x=2056,y=66,z=-2907,distance=..4,tag=!ItemLoot484] run tag @s add ItemLoot484
 

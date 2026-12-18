@@ -33,7 +33,7 @@
       "id": "page2",
       "speaker": "npc",
       "lines": [
-        "Here, you may join the huge community of Trainers worldwide."
+        "Here, if you are connected to the Cobblemon Home mod, you can access and transfer out your Pokémon!"
       ],
       "input": {
         "type": "option",
@@ -51,25 +51,7 @@
       "id": "page3",
       "speaker": "npc",
       "lines": [
-        "You may view the records of Trainers like yourself from around the world."
-      ],
-      "input": {
-        "type": "option",
-        "vertical": false,
-        "options": [
-          {
-            "text": "Next",
-            "value": "next",
-            "action": "q.dialogue.set_page('page4');"
-          }
-        ]
-      }
-    },
-    {
-      "id": "page4",
-      "speaker": "npc",
-      "lines": [
-        "You may also trade Pokémon with the world's Trainers."
+        "The terminal is currently only enabled for those trainers with a National Dex, however."
       ],
       "input": {
         "type": "option",

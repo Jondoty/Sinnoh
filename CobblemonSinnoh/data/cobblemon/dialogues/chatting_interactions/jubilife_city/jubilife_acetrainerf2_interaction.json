@@ -33,7 +33,7 @@
       "id": "page2",
       "speaker": "npc",
       "lines": [
-        "It lets you trade with the whole world!"
+        "It lets you import your Pokémon from around the whole world!"
       ],
       "input": {
         "type": "option",
@@ -51,7 +51,7 @@
       "id": "page3",
       "speaker": "npc",
       "lines": [
-        "Trading Pokémon means connecting with friends, both old and new."
+        "As long as you are connected to Cobblemon Home, that is."
       ],
       "input": {
         "type": "option",

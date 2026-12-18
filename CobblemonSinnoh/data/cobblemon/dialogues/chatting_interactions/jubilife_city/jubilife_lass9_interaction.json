@@ -1,4 +1,8 @@
 {
+    "initializationAction": [
+        "v.slot1 = q.player.party.get_pokemon(0);",
+        "v.slot2 = q.player.party.get_pokemon(1);"
+    ],
   "speakers": {
     "npc": {
       "name": "     ",
@@ -15,16 +19,22 @@
       "id": "greeting",
       "speaker": "npc",
       "lines": [
-        "Your favorite is %Pokemon party%, isn't it?"
-      ],
+            { "type": "expression", "expression": "'Your favorite is ' + v.slot1.species().name();" },
+            "...isn't it?"
+          ],
       "input": {
         "type": "option",
         "vertical": false,
         "options": [
           {
-            "text": "Next",
-            "value": "next",
+            "text": "Yes",
+            "value": "yes",
             "action": "q.dialogue.set_page('page2');"
+          },
+          {
+            "text": "No",
+            "value": "no",
+            "action": "q.dialogue.set_page('page3');"
           }
         ]
       }
@@ -42,7 +52,7 @@
           {
             "text": "Next",
             "value": "next",
-            "action": "q.dialogue.set_page('page3');"
+            "action": "q.dialogue.set_page('page4');"
           }
         ]
       }
@@ -51,8 +61,8 @@
       "id": "page3",
       "speaker": "npc",
       "lines": [
-        "...Oh? Your favorite really is %pokemon 2%, isn't it?"
-      ],
+            { "type": "expression", "expression": "'...Oh? Your favorite really is ' + v.slot2.species().name();?" }
+          ],
       "input": {
         "type": "option",
         "vertical": false,
