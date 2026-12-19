@@ -1797,11 +1797,11 @@ execute as @s[x=3465,y=95,z=-1652,dx=6,dy=3] run tp @s 3468 59 -1653
 
 
 #Main building to entrance
-execute as @s[x=3520,y=-36,z=-2041,dx=4,dy=3] run playsound door ambient @s ~ ~ ~ 1 1 1
-execute as @s[x=3520,y=-36,z=-2041,dx=4,dy=3] run tp @s 3498 178 -1887
+execute as @s[x=3520,y=4,z=-2041,dx=4,dy=3] run playsound door ambient @s ~ ~ ~ 1 1 1
+execute as @s[x=3520,y=4,z=-2041,dx=4,dy=3] run tp @s 3498 178 -1887
 
 execute as @s[x=3495,y=178,z=-1888,dx=6,dy=3] run playsound door ambient @s ~ ~ ~ 1 1 1
-execute as @s[x=3495,y=178,z=-1888,dx=6,dy=3] run tp @s 3522 -36 -2042
+execute as @s[x=3495,y=178,z=-1888,dx=6,dy=3] run tp @s 3522 4 -2042
 
 
 #------------
@@ -2039,6 +2039,14 @@ execute as @s[x=2910,y=48,z=-3141,dx=3,dy=3] run tp @s 2911 73 -3140
 
 execute as @s[x=2909,y=73,z=-3141,dx=5,dy=3] run playsound door ambient @s ~ ~ ~ 1 1 1
 execute as @s[x=2909,y=73,z=-3141,dx=5,dy=3] run tp @s 2912 48 -3142
+
+#Regigigas Cave
+execute as @s[x=2979,y=41,z=-3427,dx=4,dy=3] run playsound door ambient @s ~ ~ ~ 1 1 1
+execute as @s[x=2979,y=41,z=-3427,dx=4,dy=3] run tp @s 2981 57 -3426
+
+execute as @s[x=2977,y=57,z=-3427,dx=8,dy=3] run playsound door ambient @s ~ ~ ~ 1 1 1
+execute as @s[x=2977,y=57,z=-3427,dx=8,dy=3] run tp @s 2981 41 -3428
+
 
 
 #------------
@@ -2280,22 +2288,22 @@ execute as @s[x=-375,y=3,z=-2896,dx=1,dy=3] run tp @s -374 45 -2898
 #Pokemon League
 
 #Verifies badges
-execute as @s[x=3520,y=-36,z=-2089,dx=4,dy=3,tag=Roark,tag=Gardenia,tag=Maylene,tag=Wake,tag=Fantina,tag=Byron,tag=Candice,tag=Volkner] run tag @s add AllGyms
-execute as @s[x=3520,y=-36,z=-2089,dx=4,dy=3,tag=!AllGyms] run tellraw @s {"text":"To access the Elite Four, you still need more gym badges!","italic":true,"color":"gray"}
-execute as @s[x=3520,y=-36,z=-2089,dx=4,dy=3,tag=!Roark] run tellraw @s ["",{"text":"The ","italic":true,"color":"gray"},{"text":"Coal Badge","bold":true,"italic":true,"color":"gray"}]
-execute as @s[x=3520,y=-36,z=-2089,dx=4,dy=3,tag=!Gardenia] run tellraw @s ["",{"text":"The ","italic":true,"color":"gray"},{"text":"Forest Badge","bold":true,"italic":true,"color":"gray"}]
-execute as @s[x=3520,y=-36,z=-2089,dx=4,dy=3,tag=!Maylene] run tellraw @s ["",{"text":"The ","italic":true,"color":"gray"},{"text":"Cobble Badge","bold":true,"italic":true,"color":"gray"}]
-execute as @s[x=3520,y=-36,z=-2089,dx=4,dy=3,tag=!Wake] run tellraw @s ["",{"text":"The ","italic":true,"color":"gray"},{"text":"Fen Badge","bold":true,"italic":true,"color":"gray"}]
-execute as @s[x=3520,y=-36,z=-2089,dx=4,dy=3,tag=!Fantina] run tellraw @s ["",{"text":"The ","italic":true,"color":"gray"},{"text":"Relic Badge","bold":true,"italic":true,"color":"gray"}]
-execute as @s[x=3520,y=-36,z=-2089,dx=4,dy=3,tag=!Byron] run tellraw @s ["",{"text":"The ","italic":true,"color":"gray"},{"text":"Mine Badge","bold":true,"italic":true,"color":"gray"}]
-execute as @s[x=3520,y=-36,z=-2089,dx=4,dy=3,tag=!Candice] run tellraw @s ["",{"text":"The ","italic":true,"color":"gray"},{"text":"Icicle Badge","bold":true,"italic":true,"color":"gray"}]
-execute as @s[x=3520,y=-36,z=-2089,dx=4,dy=3,tag=!Volkner] run tellraw @s ["",{"text":"The ","italic":true,"color":"gray"},{"text":"Beacon Badge","bold":true,"italic":true,"color":"gray"}]
-execute as @s[x=3520,y=-36,z=-2089,dx=4,dy=3,tag=!AllGyms] at @s run tp @s ~ ~ ~5
+execute as @s[x=3520,y=4,z=-2061,dx=4,dy=3,tag=Roark,tag=Gardenia,tag=Maylene,tag=Wake,tag=Fantina,tag=Byron,tag=Candice,tag=Volkner] run tag @s add AllGyms
+execute as @s[x=3520,y=4,z=-2061,dx=4,dy=3,tag=!AllGyms] run tellraw @s {"text":"To access the Elite Four, you still need more gym badges!","italic":true,"color":"gray"}
+execute as @s[x=3520,y=4,z=-2061,dx=4,dy=3,tag=!Roark] run tellraw @s ["",{"text":"The ","italic":true,"color":"gray"},{"text":"Coal Badge","bold":true,"italic":true,"color":"gray"}]
+execute as @s[x=3520,y=4,z=-2061,dx=4,dy=3,tag=!Gardenia] run tellraw @s ["",{"text":"The ","italic":true,"color":"gray"},{"text":"Forest Badge","bold":true,"italic":true,"color":"gray"}]
+execute as @s[x=3520,y=4,z=-2061,dx=4,dy=3,tag=!Maylene] run tellraw @s ["",{"text":"The ","italic":true,"color":"gray"},{"text":"Cobble Badge","bold":true,"italic":true,"color":"gray"}]
+execute as @s[x=3520,y=4,z=-2061,dx=4,dy=3,tag=!Wake] run tellraw @s ["",{"text":"The ","italic":true,"color":"gray"},{"text":"Fen Badge","bold":true,"italic":true,"color":"gray"}]
+execute as @s[x=3520,y=4,z=-2061,dx=4,dy=3,tag=!Fantina] run tellraw @s ["",{"text":"The ","italic":true,"color":"gray"},{"text":"Relic Badge","bold":true,"italic":true,"color":"gray"}]
+execute as @s[x=3520,y=4,z=-2061,dx=4,dy=3,tag=!Byron] run tellraw @s ["",{"text":"The ","italic":true,"color":"gray"},{"text":"Mine Badge","bold":true,"italic":true,"color":"gray"}]
+execute as @s[x=3520,y=4,z=-2061,dx=4,dy=3,tag=!Candice] run tellraw @s ["",{"text":"The ","italic":true,"color":"gray"},{"text":"Icicle Badge","bold":true,"italic":true,"color":"gray"}]
+execute as @s[x=3520,y=4,z=-2061,dx=4,dy=3,tag=!Volkner] run tellraw @s ["",{"text":"The ","italic":true,"color":"gray"},{"text":"Beacon Badge","bold":true,"italic":true,"color":"gray"}]
+execute as @s[x=3520,y=4,z=-2061,dx=4,dy=3,tag=!AllGyms] at @s run tp @s ~ ~ ~5
 
 
 #Lobby to Elite Four
-execute as @s[x=3521,y=-36,z=-2097,dx=3,dy=3] run playsound door ambient @s ~ ~ ~ 1 1 1
-execute as @s[x=3521,y=-36,z=-2097,dx=3,dy=3] run tp @s 3522 -36 -2088
+execute as @s[x=3520,y=4,z=-2061,dx=3,dy=3] run playsound door ambient @s ~ ~ ~ 1 1 1
+execute as @s[x=3520,y=4,z=-2061,dx=3,dy=3] run tp @s 3522 -36 -2088
 
 execute as @s[x=3520,y=-36,z=-2089,dx=4,dy=3] run tag @s remove Aaron
 execute as @s[x=3520,y=-36,z=-2089,dx=4,dy=3] run tag @s remove Bertha
@@ -2303,7 +2311,7 @@ execute as @s[x=3520,y=-36,z=-2089,dx=4,dy=3] run tag @s remove Flint
 execute as @s[x=3520,y=-36,z=-2089,dx=4,dy=3] run tag @s remove Lucian
 execute as @s[x=3520,y=-36,z=-2089,dx=4,dy=3] run tag @s remove Cynthia
 execute as @s[x=3520,y=-36,z=-2089,dx=4,dy=3,tag=AllGyms] run playsound door ambient @s ~ ~ ~ 1 1 1
-execute as @s[x=3520,y=-36,z=-2089,dx=4,dy=3,tag=AllGyms] run tp @s 3522 -36 -2098
+execute as @s[x=3520,y=-36,z=-2089,dx=4,dy=3,tag=AllGyms] run tp @s 3522 4 -2060
 
 
 #--------------------
