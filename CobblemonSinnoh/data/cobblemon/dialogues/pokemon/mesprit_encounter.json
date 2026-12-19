@@ -1,0 +1,70 @@
+{
+    "initializationAction": [
+        "q.run_command('playsound minecraft:mesprit ambient ' + q.player.username + ' ~ ~ ~ 1 1 1');"
+    ],
+    "escapeAction": [],
+    "speakers": {
+        "pokemon": {
+            "name": "Mesprit",
+            "face": {
+                "type": "artificial",
+                "modelType": "pokemon",
+                "identifier": "cobblemon:mesprit",
+                "isLeftSide": false
+            }
+        },
+        "player": {
+         "face": "q.player.face(true);",
+         "name": {
+        "type": "expression",
+        "expression": "q.player.username"
+      }
+    }
+    },
+    "pages": [
+        {
+            "id": "greeting",
+            "speaker": "pokemon",
+            "lines": [
+                "Piih!"
+            ],
+            "input": {
+                "type": "option",
+                "vertical": false,
+                "options": [
+                    {
+                        "text": "Next",
+                        "value": "next",
+                        "action": [
+                            "q.run_command('particle cloud -964 31 -468 1 1 1 1 100');",
+                            "q.run_command('tp @n[x=-964,y=31,z=-468,distance=..5,nbt={Pokemon:{Species:\"cobblemon:mesprit\"}}] 10000000 -50000 -10000000');",
+                            "q.run_command('kill @e[x=-964,y=31,z=-468,distance=..5,type=minecraft:interaction]');",
+                            "q.run_command('tag ' + q.player.username + ' add MespritUnlock');",
+                            "q.dialogue.set_page('page2');"
+                        ]
+                    }
+                ]
+            }
+        },
+        {
+            "id": "page2",
+            "speaker": "player",
+            "lines": [
+                "Mesprit flew off somewhere..."
+            ],
+            "input": {
+                "type": "option",
+                "vertical": false,
+                "options": [
+                    {
+                        "text": "Close",
+                        "value": "close",
+                        "action": [
+                            "q.dialogue.close();"
+                            ]
+                    }
+                ]
+            }
+        }
+    ]
+}

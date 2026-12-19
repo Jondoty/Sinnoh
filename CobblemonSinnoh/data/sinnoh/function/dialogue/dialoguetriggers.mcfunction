@@ -151,7 +151,22 @@ execute as @e[x=1794,y=72,z=-984,dx=2,dy=1,dz=2,nbt={Item:{count:1,id:"minecraft
 execute as @e[x=1794,y=72,z=-984,dx=2,dy=1,dz=2,nbt={Item:{count:1,id:"minecraft:miner_pottery_sherd"}}] run kill @s[nbt={Item:{count:1,id:"minecraft:miner_pottery_sherd"}}]
 
 
+#Mesprit initial Encounter
+execute as @s[x=-964,y=31,z=-414,distance=..10,tag=!MespritUnlock,tag=GiratinaEncounter] unless entity @e[x=-964,y=31,z=-468,distance=..5,type=cobblemon:pokemon] run summon minecraft:interaction -964 31 -468 {width:2,height:2,response:1,Tags:[NPCs]}
+execute as @s[x=-964,y=31,z=-414,distance=..10,tag=!MespritUnlock,tag=GiratinaEncounter] unless entity @e[x=-964,y=31,z=-468,distance=..5,type=cobblemon:pokemon] run pokespawnat -964 31 -468 mesprit no_ai=true level=50
+execute positioned -964 31 -468 as @e[distance=..5,type=cobblemon:pokemon,nbt={Pokemon:{Species:"cobblemon:mesprit"}},nbt={PersistenceRequired:0b}] run data merge entity @s {Pokemon:{PokemonData:["uncatchable"]}}
+execute positioned -964 31 -468 as @e[distance=..5,type=cobblemon:pokemon,nbt={Pokemon:{Species:"cobblemon:mesprit"}},nbt={PersistenceRequired:0b}] run data modify entity @s Unbattleable set value 1b
+execute positioned -964 31 -468 as @e[distance=..5,type=cobblemon:pokemon,nbt={Pokemon:{Species:"cobblemon:mesprit"}},nbt={PersistenceRequired:0b}] run data modify entity @s Invulnerable set value 1b
+execute positioned -964 31 -468 as @e[distance=..5,type=cobblemon:pokemon,nbt={Pokemon:{Species:"cobblemon:mesprit"}},nbt={PersistenceRequired:0b}] run data modify entity @s PersistenceRequired set value 1
 
+
+#Cresselia initial Encounter
+execute as @s[x=-1131,y=78,z=-3634,distance=..10,tag=!CresseliaUnlock] unless entity @e[x=-1050,y=78,z=-3653,distance=..5,type=cobblemon:pokemon] run summon minecraft:interaction -1050 78.5 -3653 {width:3,height:3,response:1,Tags:[NPCs]}
+execute as @s[x=-1131,y=78,z=-3634,distance=..10,tag=!CresseliaUnlock] unless entity @e[x=-1050,y=78,z=-3653,distance=..5,type=cobblemon:pokemon] run pokespawnat -1050 78.5 -3653 cresselia no_ai=true level=50
+execute positioned -1050 78 -3653 as @e[distance=..5,type=cobblemon:pokemon,nbt={Pokemon:{Species:"cobblemon:cresselia"}},nbt={PersistenceRequired:0b}] run data merge entity @s {Pokemon:{PokemonData:["uncatchable"]}}
+execute positioned -1050 78 -3653 as @e[distance=..5,type=cobblemon:pokemon,nbt={Pokemon:{Species:"cobblemon:cresselia"}},nbt={PersistenceRequired:0b}] run data modify entity @s Unbattleable set value 1b
+execute positioned -1050 78 -3653 as @e[distance=..5,type=cobblemon:pokemon,nbt={Pokemon:{Species:"cobblemon:cresselia"}},nbt={PersistenceRequired:0b}] run data modify entity @s Invulnerable set value 1b
+execute positioned -1050 78 -3653 as @e[distance=..5,type=cobblemon:pokemon,nbt={Pokemon:{Species:"cobblemon:cresselia"}},nbt={PersistenceRequired:0b}] run data modify entity @s PersistenceRequired set value 1
 
 
 

@@ -34,6 +34,23 @@ scoreboard players set @s MusicCooldown 0
 #Removes player's current advancements
 advancement revoke @s everything
 
+
+#Various Tags
+tag @s remove MespritUnlock
+tag @s remove CresseliaUnlock
+tag @s remove GiratinaEncounter
+tag @s remove ShayminEncounter
+tag @s remove DarkraiEncounter
+tag @s remove UxieEncounter
+tag @s remove AzelfEncounter
+tag @s remove RegigigasEncounter
+tag @s remove ArceusEncounter
+tag @s remove HeatranEncounter
+tag @s remove MespritEncounter
+tag @s remove CresseliaEncounter
+
+
+
 #Resets fly spots
 tag @s remove FlySandgem
 tag @s remove FlyJubilife

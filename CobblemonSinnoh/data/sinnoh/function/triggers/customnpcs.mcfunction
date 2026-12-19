@@ -48,6 +48,8 @@ execute as @s[x=3144,y=-24,z=853,distance=..15,tag=GiratinaEncounter] run opendi
 execute as @s[x=1093,y=-49,z=-4107,distance=..15] run opendialogue regigigas_encounter @s
 execute as @s[x=1840,y=309,z=942,distance=..15] run opendialogue arceus_encounter @s
 execute as @s[x=2888,y=-2,z=-3741,distance=..15] run opendialogue heatran_encounter @s
+execute as @s[x=-964,y=31,z=-468,distance=..15] run opendialogue mesprit_encounter @s
+execute as @s[x=-1050,y=78,z=-3653,distance=..15] run opendialogue cresselia_encounter @s
 
 
 

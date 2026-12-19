@@ -63,6 +63,14 @@ execute as @s[tag=UxieEncounter] unless entity @s[scores={Temp=1..}] run tellraw
 execute as @s[tag=UxieEncounter] unless entity @s[scores={Temp=1..}] run tag @s remove UxieEncounter
 
 
+#cresselia
+scoreboard players set @s Temp 0
+execute store result score @s Temp run teststore @s all cresselia
+execute as @s[tag=CresseliaEncounter] unless entity @s[scores={Temp=1..}] run tellraw @s {"text":"You can now rebattle Cresselia!","italic":true,"color":"gray"}
+execute as @s[tag=CresseliaEncounter] unless entity @s[scores={Temp=1..}] run tag @s remove CresseliaEncounter
+
+
+
 
 
 
