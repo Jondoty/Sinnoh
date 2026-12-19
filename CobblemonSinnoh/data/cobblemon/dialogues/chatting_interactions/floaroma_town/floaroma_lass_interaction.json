@@ -60,7 +60,10 @@
           {
             "text": "Next",
             "value": "next",
-            "action": "q.dialogue.set_page('page4');"
+            "action": [
+              "q.run_command('execute as ' + q.player.username + ' run function sinnoh:triggers/itemlootgive');",
+              "q.dialogue.set_page('page4');"
+            ]
           }
         ]
       }
@@ -69,7 +72,7 @@
       "id": "page4",
       "speaker": "npc",
       "lines": [
-        "Please plant that Berry in soft, earthy soil. If you come by again tomorrow, I'll have a different Berry for you."
+        "If you come by again tomorrow, I'll have a different Berry for you."
       ],
       "input": {
         "type": "option",

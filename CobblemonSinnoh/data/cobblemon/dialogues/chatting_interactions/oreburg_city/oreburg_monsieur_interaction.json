@@ -87,7 +87,79 @@
       "id": "page5",
       "speaker": "npc",
       "lines": [
-        "They're also weak to Grass-type moves. Gee, they sure have weaknesses! But don't think it will be easy. You don't get to be a Gym Leader without covering for weaknesses. Going after a Rock-type Pokémon with a Fire-type Pokémon won't be easy, either. That's all the advice I can give. Thanks for listening!"
+        "They're also weak to Grass-type moves."
+      ],
+      "input": {
+        "type": "option",
+        "vertical": false,
+        "options": [
+          {
+            "text": "Next",
+            "value": "next",
+            "action": "q.dialogue.set_page('page6');"
+          }
+        ]
+      }
+    },
+    {
+      "id": "page6",
+      "speaker": "npc",
+      "lines": [
+        "Gee, they sure have weaknesses! But don't think it will be easy."
+      ],
+      "input": {
+        "type": "option",
+        "vertical": false,
+        "options": [
+          {
+            "text": "Next",
+            "value": "next",
+            "action": "q.dialogue.set_page('page7');"
+          }
+        ]
+      }
+    },
+    {
+      "id": "page7",
+      "speaker": "npc",
+      "lines": [
+        "You don't get to be a Gym Leader without covering for weaknesses."
+      ],
+      "input": {
+        "type": "option",
+        "vertical": false,
+        "options": [
+          {
+            "text": "Next",
+            "value": "next",
+            "action": "q.dialogue.set_page('page8');"
+          }
+        ]
+      }
+    },
+    {
+      "id": "page8",
+      "speaker": "npc",
+      "lines": [
+        "Going after a Rock-type Pokémon with a Fire-type Pokémon won't be easy, either."
+      ],
+      "input": {
+        "type": "option",
+        "vertical": false,
+        "options": [
+          {
+            "text": "Next",
+            "value": "next",
+            "action": "q.dialogue.set_page('page9');"
+          }
+        ]
+      }
+    },
+    {
+      "id": "page9",
+      "speaker": "npc",
+      "lines": [
+        "That's all the advice I can give. Thanks for listening!"
       ],
       "input": {
         "type": "option",

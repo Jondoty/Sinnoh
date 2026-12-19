@@ -58,42 +58,6 @@
         "vertical": false,
         "options": [
           {
-            "text": "Next",
-            "value": "next",
-            "action": "q.dialogue.set_page('page4');"
-          }
-        ]
-      }
-    },
-    {
-      "id": "page4",
-      "speaker": "npc",
-      "lines": [
-        "Oh, a Shaymin? If you have that Pokémon, then you also should have some Gracidea flowers. I've got a whole bunch, so you can have some."
-      ],
-      "input": {
-        "type": "option",
-        "vertical": false,
-        "options": [
-          {
-            "text": "Next",
-            "value": "next",
-            "action": "q.dialogue.set_page('page5');"
-          }
-        ]
-      }
-    },
-    {
-      "id": "page5",
-      "speaker": "npc",
-      "lines": [
-        "Gracidea flowers have been around a long time in this region. They're given as bouquets to express feelings of gratitude. Isn't that charming? With these Gracidea flowers you don't need to say thanks with words. You can, instead, demonstrate your gratitude with a bouquet. How nice!"
-      ],
-      "input": {
-        "type": "option",
-        "vertical": false,
-        "options": [
-          {
             "text": "Close",
             "value": "close",
             "action": [

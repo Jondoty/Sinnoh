@@ -20,7 +20,7 @@ execute as @s[x=381,y=40,z=-467,distance=..4,tag=!ItemLoot63] run tag @s add Ite
 
 execute as @s[x=-375,y=90,z=-1313,distance=..4,tag=ItemLoot78] run tellraw @s {"text":"You've already claimed this loot!","italic":true,"color":"gray"}
 execute as @s[x=-375,y=90,z=-1313,distance=..4,tag=!ItemLoot78] run give @s mega_showdown:gracidea_flower
-execute as @s[x=-375,y=90,z=-1313,distance=..4,tag=!ItemLoot78] run tellraw @s {"text":"You found the Gracidea!","italic":true,"color":"gray"}
+execute as @s[x=-375,y=90,z=-1313,distance=..4,tag=!ItemLoot78] run tellraw @s {"text":"You received a Gracidea flower!","italic":true,"color":"gray"}
 execute as @s[x=-375,y=90,z=-1313,distance=..4,tag=!ItemLoot78] run playsound minecraft:get_item ambient @s ~ ~ ~ 1 1 1
 execute as @s[x=-375,y=90,z=-1313,distance=..4,tag=!ItemLoot78] run tag @s add ItemLoot78
 

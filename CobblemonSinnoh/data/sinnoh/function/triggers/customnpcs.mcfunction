@@ -54,6 +54,44 @@ execute as @s[x=2888,y=-2,z=-3741,distance=..15] run opendialogue heatran_encoun
 
 
 
+#Misc world NPCs
+#Oreburgh, man wants to see a Geodude
+execute as @s[x=310,y=48,z=-818,distance=..5] run scoreboard players set @s Temp 0
+execute as @s[x=310,y=48,z=-818,distance=..5] store result score @s Temp run teststore @s party geodude
+execute as @s[x=310,y=48,z=-818,distance=..5,scores={Temp=0}] run opendialogue oreburg_rancher2_interaction @s
+execute as @s[x=310,y=48,z=-818,distance=..5,scores={Temp=1..}] run opendialogue oreburg_rancher2_geodude @s
+
+#Oreburgh Fossil Reanimator
+execute as @s[x=394,y=48,z=-825,distance=..5,nbt={Inventory:[{id:"cobblemon:armor_fossil"}]}] run tag @s add FossilHave
+execute as @s[x=394,y=48,z=-825,distance=..5,nbt={Inventory:[{id:"cobblemon:skull_fossil"}]}] run tag @s add FossilHave
+execute as @s[x=394,y=48,z=-825,distance=..5,nbt={Inventory:[{id:"cobblemon:helix_fossil"}]}] run tag @s add FossilHave
+execute as @s[x=394,y=48,z=-825,distance=..5,nbt={Inventory:[{id:"cobblemon:dome_fossil"}]}] run tag @s add FossilHave
+execute as @s[x=394,y=48,z=-825,distance=..5,nbt={Inventory:[{id:"cobblemon:old_amber_fossil"}]}] run tag @s add FossilHave
+execute as @s[x=394,y=48,z=-825,distance=..5,nbt={Inventory:[{id:"cobblemon:root_fossil"}]}] run tag @s add FossilHave
+execute as @s[x=394,y=48,z=-825,distance=..5,nbt={Inventory:[{id:"cobblemon:claw_fossil"}]}] run tag @s add FossilHave
+
+execute as @s[x=394,y=48,z=-825,distance=..5,tag=!FossilHave] run opendialogue fossilman_nofossils @s
+execute as @s[x=394,y=48,z=-825,distance=..5,tag=FossilHave] run opendialogue fossilman_reanimate @s
+execute as @s[x=394,y=48,z=-825,distance=..5,tag=FossilHave] run tag @s remove FossilHave
+
+#Floaroma Gracidea if player has Shaymin
+execute as @s[x=-375,y=90,z=-1313,distance=..5] run scoreboard players set @s Temp 0
+execute as @s[x=-375,y=90,z=-1313,distance=..5] store result score @s Temp run teststore @s party shaymin
+execute as @s[x=-375,y=90,z=-1313,distance=..5,scores={Temp=0}] run opendialogue floaroma_beauty3_interaction @s
+execute as @s[x=-375,y=90,z=-1313,distance=..5,scores={Temp=1..}] run opendialogue floaroma_beauty3_gracidea @s
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

@@ -15,7 +15,43 @@
       "id": "greeting",
       "speaker": "npc",
       "lines": [
-        "Howdy, Trainer! Huh? Uh-oh! You don't have a single Gym Badge? You'd better do something about that! I'll take you to the Pokémon Gym."
+        "Howdy, Trainer!"
+      ],
+      "input": {
+        "type": "option",
+        "vertical": false,
+        "options": [
+          {
+            "text": "Next",
+            "value": "next",
+            "action": "q.dialogue.set_page('page2');"
+          }
+        ]
+      }
+    },
+    {
+      "id": "page2",
+      "speaker": "npc",
+      "lines": [
+        "Huh? Uh-oh! You don't have a single Gym Badge?"
+      ],
+      "input": {
+        "type": "option",
+        "vertical": false,
+        "options": [
+          {
+            "text": "Next",
+            "value": "next",
+            "action": "q.dialogue.set_page('page3');"
+          }
+        ]
+      }
+    },
+    {
+      "id": "page3",
+      "speaker": "npc",
+      "lines": [
+        "You'd better do something about that! I'll take you to the Pokémon Gym."
       ],
       "input": {
         "type": "option",
@@ -25,6 +61,8 @@
             "text": "Close",
             "value": "close",
             "action": [
+              "q.run_command('execute as ' + q.player.username + ' run effect give @s minecraft:blindness 2 1 true');",
+              "q.run_command('execute as ' + q.player.username + ' run tp @s 240.52 72.94 -728.85 -142.49 -11.40');",
               "q.dialogue.close();"
             ]
           }
