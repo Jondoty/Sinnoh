@@ -1,0 +1,507 @@
+
+#Dialogue 1 - Rowan's opening intro
+#https://youtu.be/2FiDclUxLyc?t=130
+
+
+<Professor Rowan> Hello there! It's so very nice to meet you! Welcome to the world of Pokémon!
+<Professor Rowan> My name is Rowan. However, everyone just calls me the Pokémon Professor. 
+<Professor Rowan> This world is widely inhabited by creatures known as Pokémon.
+
+#Spawns a Buneary
+
+<Professor Rowan> We humans live alongside Pokémon as friends. 
+<Professor Rowan> At times we play together, and at other times we work together. 
+<Professor Rowan> Some people use their Pokémon to battle and develop closer bonds with them. 
+<Professor Rowan> What do I do? I conduct research so that we may learn more about Pokémon.
+<Professor Rowan> Now, why don't you tell me a little bit about yourself?
+<Professor Rowan> Your name is ' + q.player.username + '?
+<Professor Rowan> OK... So, you're ' + q.player.username + '? A fine name that is! 
+<Professor Rowan> Now, this boy here... I believe he's your friend.
+<Professor Rowan> What might his name be?
+<Professor Rowan> Barry, is it? That's your friend's name?
+<Professor Rowan> All right, ' + q.player.username + ', the time has come. 
+<Professor Rowan> Your very own tale of grand adventure is about to unfold. 
+<Professor Rowan> On your journey, you will meet countless Pokémon and people. 
+<Professor Rowan> I'm sure that along the way you will discover many things, perhaps even something about yourself. 
+<Professor Rowan> Now, go on, leap into the world of Pokémon!
+#tp to spawn
+
+#Staring at TV:
+<Jubilife TV> That concludes our special program, “Let's Ask Prof. Rowan!” 
+<Jubilife TV> Brought to you by Jubilife TV on Nationwide Net!
+<Jubilife TV> See you next week, same time, same channel!
+
+#----------------------------------------------------------
+#Dialogue 2 - Barry's introduction, as soon as the player moves
+#https://youtu.be/2FiDclUxLyc?t=349 
+
+#Spawns Barry
+
+<Barry> There you are!
+<Barry> Hey, ' + q.player.username + '! Did you just see the TV? 
+<Barry> Sure you did! Prof. Rowan's that really important guy who studies Pokémon, right? 
+<Barry> That means he must have lots and lots of Pokémon. 
+<Barry> So, if we ask him, I bet he'd give us some Pokémon!
+<Barry> Oh, hey! Is this a new PC?!
+<Barry> Uh... Where was I?
+<Barry> Oh, right, right! We're going to go see Prof. Rowan and get some Pokémon. 
+<Barry> I'll be waiting outside. OK, ' + q.player.username + '? 
+<Barry> If you're late, I'm fining you $10 million!
+
+#tp Barry out
+
+#----------------------------------------------------------
+#Dialogue 3 - Mom's first dialogue
+#https://youtu.be/2FiDclUxLyc?t=414
+
+<Mom> ' + q.player.username + '! Barry already left. 
+<Mom> I don't know what it was about, but he sure was in a hurry!
+<Mom> You know how impatient barry is. 
+<Mom> He took off before I could even ask what it was about.
+<Mom> Oh, yes! ' + q.player.username + '! 
+<Mom> Don't go into the tall grass. Wild Pokémon might attack you. 
+<Mom> It would be OK if you had your own Pokémon, but you don't, so... 
+<Mom> Well, take care, sweetie!
+
+
+#----------------------------------------------------------
+#Dialogue 4 - Barry's House
+#https://youtu.be/2FiDclUxLyc?t=512 
+
+#Barry spawns outside the door
+
+<Player> Thud!
+
+<Barry> What was that about?! 
+<Barry> Oh, hey, ' + q.player.username + '! 
+<Barry> Hey! I'm going to see Prof. Rowan! You should come, too! 
+<Barry> And quickly!
+
+
+
+#----------------------------------------------------------
+#Dialogue 5 - Barry Route 201
+#https://youtu.be/2FiDclUxLyc?t=609
+
+<Barry> Too slow!
+<Barry> All right! Let's get moving to Prof. Rowan's lab.
+<Barry> ... ... What? Don't go into the grass, right? 
+<Barry> No worries! No problem! It doesn't matter that we don't have any Pokémon. 
+<Barry> Trust me on this one. I've got an idea! 
+<Barry> Now listen. You know how wild Pokémon jump out when you go into tall grass?
+<Barry> So, what you do is, you scoot over to the next patch of grass before any wild Pokémon can appear!
+<Barry> If we just keep dashing, we can get to Sandgem Town without running into wild Pokémon! 
+<Barry> OK, stick with me!
+<Barry> OK, here goes! On your marks...
+
+<Professor Rowan> Hold it!
+
+#tps Rowan in
+
+<Professor Rowan> You two don't seem to have any Pokémon between you? 
+<Professor Rowan> Then, what is the meaning of going into the tall grass?!
+
+<Barry> ... ...
+
+<Professor Rowan> ... ... ... ...
+
+<Barry> Hey, ' + q.player.username + '. This old guy... 
+<Barry> It's Prof. Rowan, isn't it? What's he doing here...?
+
+<Professor Rowan> ... ... They tried to go into the tall grass because they wanted Pokémon... 
+<Professor Rowan> Hmm... What to do...? Their world would surely change if they were to meet Pokémon... 
+<Professor Rowan> Is it right for me to put them on that path...? 
+<Professor Rowan> ... ...
+<Professor Rowan> You two. You truly love Pokémon, do you? [yes and no options]
+
+#No
+<Barry> Whoa, hold up! You're not making any sense here!
+<Professor Rowan> Er-hem! I didn't quite catch that, so I will ask you again. 
+[go back to page] You two. You truly love Pokémon, do you?
+
+#Yes
+<Barry> Me, too! I love Pokémon, too!
+<Professor Rowan> I will ask you once again. 
+<Professor Rowan> You two. You truly love Pokémon, do you?
+<Barry> What?! You can ask a hundred times! 
+<Barry> The answer will never change! We'll both answer a hundred times, we love Pokémon!
+<Barry> Right, ' + q.player.username + '? [yes and no options]
+
+#No
+<Barry> ... That joke's getting old! [goes to next page]
+
+#Yes
+<Professor Rowan> ...A pair of reckless kids who foolishly try to enter tall grass without Pokémon of their own...? 
+<Professor Rowan> It worries me what people like that would do with Pokémon.
+<Barry> ...Uh... Well, I, uh... ... ... 
+<Barry> Well, then forget about me, but give a Pokémon to my friend here! 
+<Barry> I mean, it was me who tried to go into the tall grass and all...
+<Professor Rowan> ! 
+<Professor Rowan> How big of you... Very well, then! 
+<Professor Rowan> I will entrust you two with Pokémon! I apologize for putting you through that exercise. 
+<Professor Rowan> However! You must promise me that you will never recklessly endanger yourselves again. 
+<Professor Rowan> Now, then... Hm? Now, where...?
+
+#tps in Dawn
+<Dawn> Professor Rowan. You left your briefcase at the lake!
+<Dawn> Oh? Is something wrong here?
+<Professor Rowan> Ah! There it is! Dawn, nice work. 
+<Professor Rowan> What I was about to do was to entrust these two with their own Pokémon.
+<Dawn> Pardon?! Those Pokémon are hard to replace. 
+<Dawn> Are you sure about giving them away?
+<Professor Rowan> Hm! 
+<Professor Rowan> We exist side by side with Pokémon. 
+<Professor Rowan> There comes a time when people should meet Pokémon. 
+<Professor Rowan> There is a world that should be explored together. 
+<Professor Rowan> For them, today is that time. The place, right here.
+<Professor Rowan> Go on! Open the briefcase and choose a Pokémon!
+<Barry> Really?! Prof. Rowan! I can't believe it! 
+<Barry> I'm so happy now that I can't keep a straight face!
+<Barry> Hey, ' + q.player.username + '. You can choose first. 
+<Barry> Hey, I'm practically a grown-up. I have to show some class here.
+
+#tp to starter dome
+
+
+
+#----------------------------------------------------------
+#Dialogue 6 - R201 Post-starter pick 
+#https://youtu.be/2FiDclUxLyc?t=829
+
+#Dependent on the player's StarterPick score, 1-3 in order
+<Barry> Then, I choose you! I'm picking this Chimchar!
+<Barry> Then, I choose you! I'm picking this Piplup!
+<Barry> Then, I choose you! I'm picking this Turtwig!
+
+<Professor Rowan> Very well! Both of you have chosen a good Pokémon, it seems. 
+<Professor Rowan> Now, listen well! The Pokémon you have been entrusted with are unfamiliar with the world. 
+<Professor Rowan> In that regard, they're much like you. 
+<Professor Rowan> As fellow newcomers to the world, I hope you'll do well together.
+<Professor Rowan> If you have any trouble, come see me at my lab in Sandgem Town. 
+<Professor Rowan> And now, we'll be on our way.
+
+#tps Rowan out
+
+<Dawn> Professor! Wait for me, please!
+<Dawn> I'm sorry... Please let me pass.
+
+#tps Dawn out
+
+<Barry> How do you like that? Prof. Rowan's really nice. 
+<Barry> On TV, he seems so stern and scary.
+<Barry> Heheh, ' + q.player.username + '! We've both got Pokémon now. 
+<Barry> There's only one thing to do, right? Are you up for this? [yes or no]
+
+#No
+<Barry> What's with that attitude? Don't be that way!
+
+#yes
+<Barry> I've always wanted to say this... The time has finally come! 
+<Barry> ' + q.player.username + '! I challenge you to a battle!
+
+#----------------------------------------------------------
+#Dialogue 7 - R201 Barry post-battle 
+
+#if player wins
+<Barry> Whew! Let's go home. I'm beat after that battle. 
+<Barry> My Pokémon needs rest, too. See ya, ' + q.player.username + '!
+#Continues to tp barry out
+
+#if player loses
+<Barry> Aha... Ahaha... I won? 
+<Barry> I won! 
+<Barry> But that battle, it could've gone either way. 
+<Barry> It was that close! I can tell you one thing: battling is awesomely fun! 
+<Barry> OK, let's go home. I'm beat after that battle. 
+<Barry> My Pokémon needs rest, too. See ya, ' + q.player.username + '!
+
+#tps Barry out
+
+#tps player to their house
+
+<Mom> What's the matter, dear? 
+<Mom> ... Wow. That's what happened to you? 
+<Mom> You and Barry are lucky to have met Prof. Rowan. Imagine if you didn't... 
+<Mom> I wouldn't like to think what the wild Pokémon might have done to you two. 
+<Mom> ' + q.player.username + ', go see Prof. Rowan, and thank him properly for your Pokémon. 
+<Mom> His lab is in Sandgem Town, isn't it? 
+<Mom> Now that you have your own Pokémon, the tall grass won't be so threatening.
+<Mom> Oh, I know! ' + q.player.username + ', put these on.
+#playsound minecraft:get_keyitem ambient @s ~ ~ ~ 1 1 1
+#function sinnoh:spawn/runningshoes
+<Player> ' + q.player.username + ' received a pair of Running Shoes!
+<Mom> Going to Sandgem Town is like an adventure in itself, right? 
+<Mom> With those Running Shoes, you can get to faraway places much faster. 
+<Mom> OK... Let me read the instructions... 
+<Mom> “Right Click the shoes and dash about faster than ever before! “Put on the Running Shoes and blaze new trails of adventure!” 
+<Mom> Well, isn't that just nifty!
+
+#----------------------------------------------------------
+#Dialogue 8 - Barry, again, on Route 201
+#https://youtu.be/2FiDclUxLyc?t=1095
+
+<Barry> Too slow! ' + q.player.username + ', I'm sick of waiting! 
+<Barry> I'm going to go see Prof. Rowan, so I can thank him properly. 
+<Barry> So, I had this great idea. Listen up, OK? You know that lake where we always play at? 
+<Barry> You know how they say a legendary Pokémon lives there? 
+<Barry> You guessed it! Let's catch that Pokémon. 
+<Barry> That'll make Prof. Rowan happy. I'm sure of that!
+
+#Barry starts following the player
+#Barry following: Me and you together, we've got nothing to fear!
+
+#Barry if player enters grass
+#Heheh, ' + q.player.username + '. The lake's not that way!
+
+#----------------------------------------------------------
+#Dialogue 9 - Once you enter the lake area
+#https://youtu.be/2FiDclUxLyc?t=1143
+
+<Barry> All right! We're at the lake! 
+<Barry> Get ready, because we're capturing that legendary Pokémon. 
+<Barry> Trust me on this one. It's here. It even says so on the sign!
+
+<Barry> What's going on...?
+
+#Shot of Cyrus at the lake
+
+<???> ...The flowing time... 
+<???> ...The expanding space... 
+<???> I will make it all mine one day... 
+<Cyrus> Cyrus is my name. Remember it... 
+<Cyrus> Until then, sleep while you can, legendary Pokémon of the lake bed...
+
+#Tp back next to Barry
+<Cyrus> Allow me to pass. Step aside.
+
+#Cyrus teleports out
+
+<Barry> What was that about? Weird guy...
+<Barry> OK, ' + q.player.username + '! Let's catch that legendary Pokémon!
+
+<Mesprit> Kyauuun!
+
+<Barry> ! 
+<Barry> Did you hear that, ' + q.player.username + '?! 
+<Barry> That was the legendary Pokémon crying! 
+<Barry> That had to be it! OK! This is our chance! Let's catch it!
+<Barry> ...Wait! What...?! We don't have anything on us! 
+<Barry> You know, Poké Balls! P-O-K-accent-E Balls! 
+<Barry> If we don't have those, we can't catch Pokémon or take them around with us! 
+<Barry> ...Do you think Prof. Rowan'd give us some if we asked him? 
+<Barry> You know, you remember what he said, don't you? He said to visit him at his lab if we needed anything. 
+<Barry> OK, ' + q.player.username + '! I'll race you! 
+<Barry> First one to the professor's lab in Sandgem Town rules!
+
+#tp Barry out
+
+
+#----------------------------------------------------------
+#Dialogue 10 - Approaching Rowan's Lab
+#https://youtu.be/2FiDclUxLyc?t=1428
+
+#Spawns Dawn separately 
+
+<Dawn> Oh! There you are! Please, come with me! The professor is waiting!
+<Dawn> This is it! Our Pokémon Research Lab! Let's go...
+
+#Spawns Barry
+<Player> Thud!!
+
+<Barry> What the... 
+<Barry> Oh, it's you, ' + q.player.username + '! 
+<Barry> That old guy... He's not scary so much as he is totally out there! 
+<Barry> Aww, it doesn't matter, ' + q.player.username + '. 
+<Barry> I'm out of here. See you later!
+
+#tps Barry out
+
+<Dawn> Wow, what was that? 
+<Dawn> Your friend sure seems to be really impatient. 
+<Dawn> Well, anyway... Let's go inside.
+
+#tps Dawn out
+#tps player insid
+#tps a Dawn inside
+
+<Professor Rowan> Well, well, look who's here. 
+<Professor Rowan> ' + q.player.username + ', was it? Let's have a look at your Pokémon.
+<Professor Rowan> ... Hmm... I see... 
+<Professor Rowan> This Pokémon seems to be rather happy.
+<Professor Rowan> Hm! Entrusting you with that Chimchar was no mistake, it seems!
+<Professor Rowan> Hm! Entrusting you with that Piplup was no mistake, it seems!
+<Professor Rowan> Hm! Entrusting you with that Turtwig was no mistake, it seems!
+<Professor Rowan> When I first saw you two about to step into the tall grass without Pokémon, I was shocked. 
+<Professor Rowan> I was astounded by these foolhardy children. 
+<Professor Rowan> But now, you've astounded me in an entirely different way. 
+<Professor Rowan> Already, there is a bond growing between you and that Pokémon. 
+<Professor Rowan> I feel privileged to have met you. I'm sure Chimchar feels the same way about you. 
+<Professor Rowan> I feel privileged to have met you. I'm sure Piplup feels the same way about you. 
+<Professor Rowan> I feel privileged to have met you. I'm sure Turtwig feels the same way about you. 
+<Professor Rowan> That's why I'll ask you to cherish that partner of yours.
+<Dawn> I'm so glad that you're kind toward Pokémon! 
+<Dawn> If you weren't, I'd have to... Oh, I just can't say it...
+<Professor Rowan> Er-hem! Let's move on to the main topic. 
+<Professor Rowan> There is something I want you to do for me.
+<Professor Rowan> Allow me to properly introduce myself first. 
+<Professor Rowan> My name, as you know, is Rowan. I study Pokémon. 
+<Professor Rowan> First of all, I want to know exactly what kinds of Pokémon live in the Sinnoh region. 
+<Professor Rowan> To do so, it is necessary to collect data using the Pokédex. 
+<Professor Rowan> This is what I wish to ask of you. I want to entrust you with this Pokédex. 
+<Professor Rowan> Will you use it to record data on all the Pokémon in Sinnoh for me? [yes or no]
+
+#no
+<Professor Rowan> ... 
+<Professor Rowan> ... ... ... 
+<Professor Rowan> I can stand here without speaking for hours. 
+<Professor Rowan> I'm a very patient man. Let me ask you again, ' + q.player.username + '. 
+<Professor Rowan> I want to entrust you with this Pokédex. 
+#go back to page Will you use it to record data on all the Pokémon in Sinnoh for me?
+
+#yes
+<Professor Rowan> Hm! Good answer!
+#playsound minecraft:get_keyitem ambient @s ~ ~ ~ 1 1 1
+#give @s cobblemon:pokedex_black
+<Player> ' + q.player.username + ' obtained the Pokédex!
+
+<Professor Rowan> That Pokédex is a very high-tech device. 
+<Professor Rowan> It will automatically record data on every kind of Pokémon you encounter. 
+<Professor Rowan> ' + q.player.username + ', I ask that you go everywhere and meet every kind of Pokémon in this region!
+<Dawn> I've got one, too!
+<Professor Rowan> When you walked up Route 201 with your Pokémon, what did you feel?
+<Professor Rowan> I've lived for 60 long years.
+<Professor Rowan> Even now, I get a thrill when I'm with a Pokémon.
+<Professor Rowan> Now, you should know that there are countless Pokémon in this world.
+<Professor Rowan> That means there are just as many thrills waiting for you out there!
+<Professor Rowan> Now go! ' + q.player.username + ', your grand adventure begins right now!
+
+
+#----------------------------------------------------------
+#Dialogue 11 - Outside Rowan's Lab
+#https://youtu.be/2FiDclUxLyc?t=1647
+
+<Professor Rowan> ' + q.player.username + '!
+#tp Rowan and Dawn in
+<Professor Rowan> I have something good here. You should take this as well.
+#givetm return @s
+#playsound minecraft:get_tm ambient @s ~ ~ ~ 1 1 1
+<Professor Rowan> That is a Technical Machine.
+<Professor Rowan> That one contains the move Return. 
+<Professor Rowan> Using a Technical Machine, or TM for short, teaches a move instantly to a Pokémon. 
+<Professor Rowan> Bear in mind, however, that a TM is single-use only, unless configured otherwise! 
+<Professor Rowan> The move Return gains power the more friendly your Pokémon is with you. 
+<Professor Rowan> It's up to you, of course, if you want to use that TM or not. 
+<Professor Rowan> I'll send you off with the wish that your journey will be fun.
+
+#Tp Rowan Out
+<Dawn> Oh, wow. I didn't know the professor had TMs. 
+<Dawn> Was he a Trainer when he was young...?
+<Dawn> Oh, yeah, right! 
+<Dawn> ' + q.player.username + '... You should let your family know you're helping Prof. Rowan put together his Pokédex. 
+<Dawn> Sometimes, you have to go far away, so you should let someone know. 
+<Dawn> Oh, but first, go heal up your Pokémon at the Pokémon Center. 
+<Dawn> You'll be safe then. OK, be seeing you!
+
+#tp Dawn out
+
+
+#----------------------------------------------------------
+#Dialogue 12 - Mom after getting the dex
+#https://youtu.be/2FiDclUxLyc?t=2088 
+
+<Mom> Welcome home, ' + q.player.username + '. 
+<Mom> Are you and your Pokémon healthy? Take a quick rest, dear.
+#/pokeheal
+#playsound minecraft:get_heal
+<Mom> What is it, ' + q.player.username + '? 
+<Mom> ... Wow. Professor Rowan asked you to do something that big. 
+<Mom> OK, dear, go for it! Your mom's got your back! \
+<Mom> Gee, a journey full of adventure... I envy you, kiddo. 
+<Mom> Plus, you're not alone. You have your Pokémon with you. 
+<Mom> I wish I could go instead!
+<Mom> I'm just joking, dear! 
+<Mom> Yup, ' + q.player.username + '! I'll be all right by myself, so you go and enjoy your adventure! 
+<Mom> When you're exposed to new things, and experience new sensations... 
+<Mom> It makes your mother happy, too. ...But come back sometimes. 
+<Mom> I would like to see the kinds of Pokémon you've caught, dear.
+
+#Barry's mom tps in
+
+<Barry's Mom> Excuse me. Is my little Barry here?
+<Mom> Oh? No, he's not...
+<Barry's Mom> Oh... Then, he must have left already... 
+<Barry's Mom> What to do... That boy shouted about going on an adventure, then he bolted. 
+<Barry's Mom> He's so headstrong and reckless... I at least wanted him to take this...
+<Mom> Not to worry, ' + q.player.username + ' will deliver that to him.
+<Mom> Won't you, ' + q.player.username + '?
+<Barry's Mom> Oh, really? You'd do that for me? 
+<Barry's Mom> ' + q.player.username + ', please take this to Barry for me.
+#/give function sinnoh:spawn/parcel
+#playsound minecraft:get_keyitem
+<Barry's Mom> Let me think... Knowing my boy, he would probably head straight to Jubilife City... 
+<Barry's Mom> OK, please take that to my Barry.
+
+#Barry's mom tps out
+
+<Mom> Bye-bye, ' + q.player.username + '! Enjoy your adventure!
+
+#----------------------------------------------------------
+#Dialogue 13 - Dawn in Jubilife
+#https://youtu.be/2FiDclUxLyc?t=3077 
+
+
+#----------------------------------------------------------
+#Dialogue - 
+
+
+#----------------------------------------------------------
+#Dialogue - 
+
+
+#----------------------------------------------------------
+#Dialogue - 
+
+
+#----------------------------------------------------------
+#Dialogue - 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+#
