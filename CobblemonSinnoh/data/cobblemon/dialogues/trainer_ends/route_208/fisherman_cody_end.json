@@ -22,7 +22,7 @@
             "id": "page2",
             "speaker": "npc",
             "lines": [
-                "placeholder"
+                "You need a Good Rod if you want to catch good Pokémon."
             ],
             "input": {
                 "type": "option",

@@ -22,7 +22,7 @@
             "id": "page2",
             "speaker": "npc",
             "lines": [
-                "placeholder"
+                "It's so cold here, but here you are, so full of energy. I guess you kids are made tougher than people my age."
             ],
             "input": {
                 "type": "option",

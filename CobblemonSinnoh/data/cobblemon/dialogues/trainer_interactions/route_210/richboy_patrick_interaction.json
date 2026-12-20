@@ -25,7 +25,7 @@
             "id": "greeting",
             "speaker": "npc",
             "lines": [
-                "placeholder"
+                "Don’t be shocked when you see my Pokémon!"
             ],
             "input": {
                 "type": "option",

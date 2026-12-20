@@ -22,7 +22,7 @@
             "id": "page2",
             "speaker": "npc",
             "lines": [
-                "placeholder"
+                "How much you believe in your Pokémon... That's a critical factor in how a battle will turn out."
             ],
             "input": {
                 "type": "option",

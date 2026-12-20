@@ -25,7 +25,7 @@
             "id": "greeting",
             "speaker": "npc",
             "lines": [
-                "placeholder"
+                "Muhihi... I'll haul you up and out!"
             ],
             "input": {
                 "type": "option",

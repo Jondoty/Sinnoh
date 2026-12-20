@@ -25,7 +25,7 @@
             "id": "greeting",
             "speaker": "npc",
             "lines": [
-                "placeholder"
+                "Bika bikabika! Pigachu!"
             ],
             "input": {
                 "type": "option",

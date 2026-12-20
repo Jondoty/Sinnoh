@@ -25,7 +25,7 @@
             "id": "greeting",
             "speaker": "npc",
             "lines": [
-                "placeholder"
+                "I work to protect beautiful, natural environments. My Pokémon are my constant companions while I work."
             ],
             "input": {
                 "type": "option",

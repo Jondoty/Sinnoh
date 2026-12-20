@@ -22,7 +22,7 @@
             "id": "page2",
             "speaker": "npc",
             "lines": [
-                "placeholder"
+                "If I was skiing, I wouldn't lose. I should go ski with my Pokémon..."
             ],
             "input": {
                 "type": "option",

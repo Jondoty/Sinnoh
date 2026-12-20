@@ -25,7 +25,7 @@
             "id": "greeting",
             "speaker": "npc",
             "lines": [
-                "placeholder"
+                "I'm a Veteran, yes, but don't you dare treat me like a senior citizen!"
             ],
             "input": {
                 "type": "option",

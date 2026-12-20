@@ -25,7 +25,7 @@
             "id": "greeting",
             "speaker": "npc",
             "lines": [
-                "placeholder"
+                "My Pokémon and I are always prepared!"
             ],
             "input": {
                 "type": "option",

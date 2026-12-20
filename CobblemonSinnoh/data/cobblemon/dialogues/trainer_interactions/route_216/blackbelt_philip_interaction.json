@@ -25,7 +25,7 @@
             "id": "greeting",
             "speaker": "npc",
             "lines": [
-                "placeholder"
+                "I can withstand this cold. That means I can take any kind of attack!"
             ],
             "input": {
                 "type": "option",

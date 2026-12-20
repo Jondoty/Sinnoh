@@ -22,7 +22,7 @@
             "id": "page2",
             "speaker": "npc",
             "lines": [
-                "placeholder"
+                "...Oh, serious woe. I wasn't prepared emotionally for this."
             ],
             "input": {
                 "type": "option",

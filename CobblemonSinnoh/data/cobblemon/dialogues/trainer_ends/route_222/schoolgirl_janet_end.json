@@ -22,7 +22,7 @@
             "id": "page2",
             "speaker": "npc",
             "lines": [
-                "placeholder"
+                "Pika... I'll need a lot more practice to become a real Pikachu..."
             ],
             "input": {
                 "type": "option",

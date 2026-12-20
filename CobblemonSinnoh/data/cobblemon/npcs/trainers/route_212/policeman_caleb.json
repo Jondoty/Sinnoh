@@ -47,8 +47,7 @@
         "type": "simple",
         "pokemon": [
             "Hoothoot level=23",
-            "Machop level=27",
-            "Night only"
+            "Machop level=27"
         ]
     },
     "config": [

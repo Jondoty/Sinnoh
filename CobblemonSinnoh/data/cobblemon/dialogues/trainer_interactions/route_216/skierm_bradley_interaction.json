@@ -25,7 +25,7 @@
             "id": "greeting",
             "speaker": "npc",
             "lines": [
-                "placeholder"
+                "I'm skiing right now, but OK. As we Skiers say, “Spur thing!”"
             ],
             "input": {
                 "type": "option",

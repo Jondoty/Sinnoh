@@ -25,7 +25,7 @@
             "id": "greeting",
             "speaker": "npc",
             "lines": [
-                "placeholder"
+                "How do you expect to battle in this heavy snow?"
             ],
             "input": {
                 "type": "option",

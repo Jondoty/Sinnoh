@@ -22,7 +22,7 @@
             "id": "page2",
             "speaker": "npc",
             "lines": [
-                "placeholder"
+                "Oh, gosh, this is bad! I think I'm losing feeling all over my body!"
             ],
             "input": {
                 "type": "option",

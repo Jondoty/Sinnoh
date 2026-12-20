@@ -22,7 +22,7 @@
             "id": "page2",
             "speaker": "npc",
             "lines": [
-                "placeholder"
+                "Here's good advice from the Echo Man! If you're at a loss as to where you should be going, check the Town Map!"
             ],
             "input": {
                 "type": "option",

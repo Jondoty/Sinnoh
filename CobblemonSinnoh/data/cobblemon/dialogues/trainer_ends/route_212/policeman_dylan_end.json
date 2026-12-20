@@ -22,7 +22,7 @@
             "id": "page2",
             "speaker": "npc",
             "lines": [
-                "placeholder"
+                "Oops, I'd better get back to my beat before the boss radios me..."
             ],
             "input": {
                 "type": "option",

@@ -22,7 +22,7 @@
             "id": "page2",
             "speaker": "npc",
             "lines": [
-                "placeholder"
+                "Dragon Pokémon are usually much more powerful than this!"
             ],
             "input": {
                 "type": "option",

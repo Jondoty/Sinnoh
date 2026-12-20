@@ -25,7 +25,7 @@
             "id": "greeting",
             "speaker": "npc",
             "lines": [
-                "placeholder"
+                "Worthy opponents... The search for them drives me to travel far."
             ],
             "input": {
                 "type": "option",

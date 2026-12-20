@@ -25,7 +25,7 @@
             "id": "greeting",
             "speaker": "npc",
             "lines": [
-                "placeholder"
+                "I was just wondering whether my Pokémon would have a chance to battle tonight."
             ],
             "input": {
                 "type": "option",

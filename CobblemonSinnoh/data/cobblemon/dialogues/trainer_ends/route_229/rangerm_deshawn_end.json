@@ -22,7 +22,7 @@
             "id": "page2",
             "speaker": "npc",
             "lines": [
-                "placeholder"
+                "Everyone can do their part to keep nature clean. It doesn't take much."
             ],
             "input": {
                 "type": "option",

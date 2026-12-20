@@ -22,7 +22,7 @@
             "id": "page2",
             "speaker": "npc",
             "lines": [
-                "placeholder"
+                "I guess I need to train my Pokémon some more."
             ],
             "input": {
                 "type": "option",

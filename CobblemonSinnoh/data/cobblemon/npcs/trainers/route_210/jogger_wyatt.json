@@ -46,8 +46,7 @@
     "party": {
         "type": "simple",
         "pokemon": [
-            "Pikachu level=24",
-            "Morning only"
+            "Pikachu level=24"
         ]
     },
     "config": [

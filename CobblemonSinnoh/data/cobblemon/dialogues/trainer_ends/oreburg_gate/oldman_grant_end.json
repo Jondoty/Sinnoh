@@ -22,7 +22,7 @@
             "id": "page2",
             "speaker": "npc",
             "lines": [
-                "placeholder"
+                "I'll always remain young at heart. Never let them say you're too old!"
             ],
             "input": {
                 "type": "option",

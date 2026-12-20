@@ -25,7 +25,7 @@
             "id": "greeting",
             "speaker": "npc",
             "lines": [
-                "placeholder"
+                "What's fun about winter? Number one: skiing! Number two: Pokémon!"
             ],
             "input": {
                 "type": "option",

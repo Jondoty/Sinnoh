@@ -42106,9 +42106,9 @@ It's a Wii! It's controlled by a Wii Remote!
 
 ' + q.player.username + ' checked the PC. Pokémon Basics... People live alongside Pokémon in this world. The people that battle Pokémon are called Pokémon Trainers.
 
-' + q.player.username + ': There you are!
+Barry: There you are!
 
-Hey, \v0103ぁ\x0001\x0000! Did you just see the TV? Sure you did! Prof. Rowan's that really important guy who studies Pokémon, right? That means he must have lots and lots of Pokémon. So, if we ask him, I bet he'd give us some Pokémon!
+Hey, ' + q.player.username + '! Did you just see the TV? Sure you did! Prof. Rowan's that really important guy who studies Pokémon, right? That means he must have lots and lots of Pokémon. So, if we ask him, I bet he'd give us some Pokémon!
 
 Oh, hey! Is this a new PC?!
 

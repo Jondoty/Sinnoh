@@ -22,7 +22,7 @@
             "id": "page2",
             "speaker": "npc",
             "lines": [
-                "placeholder"
+                "I quite enjoyed that battle! Let us meet again. Slalom!"
             ],
             "input": {
                 "type": "option",
