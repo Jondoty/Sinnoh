@@ -31,5 +31,21 @@ scoreboard players add @a[tag=!AllGyms,tag=Maylene] Badges 1
 tag @a[tag=!AllGyms,scores={Badges=8..}] add AllGyms
 
 
+#Blocks trainers with daytime dialogues or removes them
+#Night Time
+execute if entity @e[x=1389,y=62,z=-1662,dy=3,type=armor_stand,scores={DayTime=0..12000}] positioned 1161 72 -725 unless entity @e[dy=3,type=interaction] run function sinnoh:spawn/npcboxes
+execute if entity @e[x=1389,y=62,z=-1662,dy=3,type=armor_stand,scores={DayTime=0..12000}] positioned 1144 72 -628 unless entity @e[dy=3,type=interaction] run function sinnoh:spawn/npcboxes
+execute if entity @e[x=1389,y=62,z=-1662,dy=3,type=armor_stand,scores={DayTime=0..12000}] positioned 1173 72 -547 unless entity @e[dy=3,type=interaction] run function sinnoh:spawn/npcboxes
+execute if entity @e[x=1389,y=62,z=-1662,dy=3,type=armor_stand,scores={DayTime=0..12000}] positioned 1239 72 -508 unless entity @e[dy=3,type=interaction] run function sinnoh:spawn/npcboxes
+execute if entity @e[x=1389,y=62,z=-1662,dy=3,type=armor_stand,scores={DayTime=0..12000}] positioned 1254 66 -274 unless entity @e[dy=3,type=interaction] run function sinnoh:spawn/npcboxes
+execute if entity @e[x=1389,y=62,z=-1662,dy=3,type=armor_stand,scores={DayTime=0..12000}] positioned 3128 72 -618 unless entity @e[dy=3,type=interaction] run function sinnoh:spawn/npcboxes
+
+#Daytime
+execute unless entity @e[x=1389,y=62,z=-1662,dy=3,type=armor_stand,scores={DayTime=0..12000}] positioned 1161 72 -725 run kill @e[dy=3,type=interaction]
+execute unless entity @e[x=1389,y=62,z=-1662,dy=3,type=armor_stand,scores={DayTime=0..12000}] positioned 1144 72 -628 run kill @e[dy=3,type=interaction]
+execute unless entity @e[x=1389,y=62,z=-1662,dy=3,type=armor_stand,scores={DayTime=0..12000}] positioned 1173 72 -547 run kill @e[dy=3,type=interaction]
+execute unless entity @e[x=1389,y=62,z=-1662,dy=3,type=armor_stand,scores={DayTime=0..12000}] positioned 1239 72 -508 run kill @e[dy=3,type=interaction]
+execute unless entity @e[x=1389,y=62,z=-1662,dy=3,type=armor_stand,scores={DayTime=0..12000}] positioned 1254 66 -274 run kill @e[dy=3,type=interaction]
+execute unless entity @e[x=1389,y=62,z=-1662,dy=3,type=armor_stand,scores={DayTime=0..12000}] positioned 3128 72 -618 run kill @e[dy=3,type=interaction]
 
 #

@@ -28,8 +28,13 @@ execute as @s[x=-122,y=37,z=-2439,distance=..10,tag=!RotomEncounter] unless enti
 execute as @s[x=-122,y=37,z=-2439,distance=..10,tag=!RotomEncounter] unless entity @e[x=1389,y=62,z=-1662,dy=3,type=armor_stand,scores={DayTime=0..13000}] run tag @s add RotomEncounter
 
 
-
-
+#Time-of-Day Trainers if blocked by a hitbox
+execute as @s[x=1161,y=72,z=-725,distance=..7] run opendialogue route212_policeman_interaction @s
+execute as @s[x=1144,y=72,z=-628,distance=..7] run opendialogue route212_policeman2_interaction @s
+execute as @s[x=1173,y=72,z=-547,distance=..7] run opendialogue route212_policeman3_interaction @s
+execute as @s[x=1239,y=72,z=-508,distance=..7] run opendialogue route212_policeman4_interaction @s
+execute as @s[x=1254,y=66,z=-274,distance=..7] run opendialogue route212_policeman5_interaction @s
+execute as @s[x=3128,y=72,z=-618,distance=..7] run opendialogue route222_policeman_interaction @s
 
 
 
