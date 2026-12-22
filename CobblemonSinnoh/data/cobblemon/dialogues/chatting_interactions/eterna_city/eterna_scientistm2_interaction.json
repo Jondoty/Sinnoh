@@ -1,7 +1,7 @@
 {
   "speakers": {
     "npc": {
-      "name": "     ",
+      "name": "Dawn's Dad",
       "face": {
         "type": "artificial",
         "modelType": "npc",
@@ -17,7 +17,7 @@
       "lines": [
         {
           "type": "expression",
-          "expression": "'+ q.player.username + ', long time, no see!';"
+          "expression": "'' + q.player.username + ', long time, no see!';"
         }
       ],
       "input": {
@@ -54,7 +54,7 @@
       "id": "page3",
       "speaker": "npc",
       "lines": [
-        "The professor asked that I upgrade your Pokédex, you see. So I'd chosen this spot on a hunch that you'd pass through."
+        "Oh, my! You've met lots of Pokémon! Wonderful! Yes, bravo!"
       ],
       "input": {
         "type": "option",
@@ -72,10 +72,7 @@
       "id": "page4",
       "speaker": "npc",
       "lines": [
-        {
-          "type": "expression",
-          "expression": "'+ q.player.username + ', may I have your Pokédex for a moment?';"
-        }
+        "Professor Rowan should be delighted! Here is something for you!"
       ],
       "input": {
         "type": "option",
@@ -84,7 +81,10 @@
           {
             "text": "Next",
             "value": "next",
-            "action": "q.dialogue.set_page('page5');"
+            "action": [
+              "q.run_command('execute as ' + q.player.username + ' run function sinnoh:triggers/itemlootgive');",
+              "q.dialogue.set_page('page5');"
+            ]
           }
         ]
       }
@@ -93,7 +93,47 @@
       "id": "page5",
       "speaker": "npc",
       "lines": [
-        "Let's see... Was I supposed to put in the software here...? Ka-chunk. Ka-chunk! All done! I've upgraded your Pokédex! I should explain how it's been upgraded, shouldn't I? It can now display images of male and female Pokémon. OK, I'll leave you to carry on with your project for the professor... ...May I also ask you to keep an eye on Team Galactic? The professor is concerned about what happened in Jubilife City... It's probably nothing to worry over! I'll be on my way now."
+        "A Pokémon holding an Exp. Share will get some of the Exp. Points from battle."
+      ],
+      "input": {
+        "type": "option",
+        "vertical": false,
+        "options": [
+          {
+            "text": "Next",
+            "value": "next",
+            "action": [
+              "q.dialogue.set_page('page6');"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "page6",
+      "speaker": "npc",
+      "lines": [
+        "It will get Exp. Points even if it didn't actually battle."
+      ],
+      "input": {
+        "type": "option",
+        "vertical": false,
+        "options": [
+          {
+            "text": "Next",
+            "value": "next",
+            "action": [
+              "q.dialogue.set_page('page7');"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "page7",
+      "speaker": "npc",
+      "lines": [
+        "Therefore, it should be held by a Pokémon you want to raise quickly."
       ],
       "input": {
         "type": "option",

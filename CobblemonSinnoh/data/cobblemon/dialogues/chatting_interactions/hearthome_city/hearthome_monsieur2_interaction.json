@@ -1,7 +1,7 @@
 {
   "speakers": {
     "npc": {
-      "name": "     ",
+      "name": "Gym Guy",
       "face": {
         "type": "artificial",
         "modelType": "npc",
@@ -15,7 +15,7 @@
       "id": "greeting",
       "speaker": "npc",
       "lines": [
-        "Hey, there! How's it going, Champ-to-be? This Gym is some kind of wicked!"
+        "Hey, there! How’s it going, Champ-to-be?"
       ],
       "input": {
         "type": "option",
@@ -33,7 +33,7 @@
       "id": "page2",
       "speaker": "npc",
       "lines": [
-        "What's wicked about it? I'll tell you! First, it's pitch-black! Oh, no worries, though! I have a flashlight right here for you."
+        "The Gym Leader here is a user of Ghost-type Pokémon."
       ],
       "input": {
         "type": "option",
@@ -51,7 +51,7 @@
       "id": "page3",
       "speaker": "npc",
       "lines": [
-        "Also, there are the usual Gym Trainers. They have flashlights, too. If you cast a light on one, or they catch you in the light, the battle's on!"
+        "Beware, Normal-type moves have no effect at all on Ghost-type Pokémon!"
       ],
       "input": {
         "type": "option",
@@ -69,25 +69,7 @@
       "id": "page4",
       "speaker": "npc",
       "lines": [
-        "OK, now this is really important! It's about the tiles on the floor. First, find the one blue tile in the room, and memorize the mark on it."
-      ],
-      "input": {
-        "type": "option",
-        "vertical": false,
-        "options": [
-          {
-            "text": "Next",
-            "value": "next",
-            "action": "q.dialogue.set_page('page5');"
-          }
-        ]
-      }
-    },
-    {
-      "id": "page5",
-      "speaker": "npc",
-      "lines": [
-        "Next, head for the red door with the same mark on it. Advance through the correct red doors to reach the Gym Leader. If you choose a wrong red door, you get sent back here, though. That's how this place is. Go get 'em, Champ-to-be!"
+        "It’s as if they weren’t there! But you’ll have to see for yourself."
       ],
       "input": {
         "type": "option",

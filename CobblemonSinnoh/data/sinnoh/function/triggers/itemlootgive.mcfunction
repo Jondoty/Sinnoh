@@ -791,6 +791,12 @@ execute as @s[x=518,y=102,z=-2109,distance=..4,tag=!ItemLoot143] run tellraw @s 
 execute as @s[x=518,y=102,z=-2109,distance=..4,tag=!ItemLoot143] run playsound minecraft:get_tm ambient @s ~ ~ ~ 1 1 1
 execute as @s[x=518,y=102,z=-2109,distance=..4,tag=!ItemLoot143] run tag @s add ItemLoot143
 
+execute as @s[x=413,y=88,z=-1990,distance=..4,tag=ItemLoot144] run tellraw @s {"text":"You've already claimed this loot!","italic":true,"color":"gray"}
+execute as @s[x=413,y=88,z=-1990,distance=..4,tag=!ItemLoot144] run function sinnoh:spawn/bicycle
+execute as @s[x=413,y=88,z=-1990,distance=..4,tag=!ItemLoot144] run tellraw @s {"text":"You received a Bicycle!","italic":true,"color":"gray"}
+execute as @s[x=413,y=88,z=-1990,distance=..4,tag=!ItemLoot144] run playsound minecraft:get_keyitem ambient @s ~ ~ ~ 1 1 1
+execute as @s[x=413,y=88,z=-1990,distance=..4,tag=!ItemLoot144] run tag @s add ItemLoot144
+
 execute as @s[x=630,y=102,z=-2107,distance=..4,tag=ItemLoot146] run tellraw @s {"text":"You've already claimed this loot!","italic":true,"color":"gray"}
 execute as @s[x=630,y=102,z=-2107,distance=..4,tag=!ItemLoot146] run give @s cobblemon:moon_stone
 execute as @s[x=630,y=102,z=-2107,distance=..4,tag=!ItemLoot146] run tellraw @s {"text":"You found a Moon Stone!","italic":true,"color":"gray"}
@@ -815,11 +821,17 @@ execute as @s[x=402,y=102,z=-1971,distance=..4,tag=!ItemLoot149] run tellraw @s 
 execute as @s[x=402,y=102,z=-1971,distance=..4,tag=!ItemLoot149] run playsound minecraft:get_item ambient @s ~ ~ ~ 1 1 1
 execute as @s[x=402,y=102,z=-1971,distance=..4,tag=!ItemLoot149] run tag @s add ItemLoot149
 
-execute as @s[x=440,y=78,z=-1931,distance=..4,tag=ItemLoot151] run tellraw @s {"text":"You've already claimed this loot!","italic":true,"color":"gray"}
-execute as @s[x=440,y=78,z=-1931,distance=..4,tag=!ItemLoot151] run givetm recycle @s
-execute as @s[x=440,y=78,z=-1931,distance=..4,tag=!ItemLoot151] run tellraw @s {"text":"You found the TM Recycle!","italic":true,"color":"gray"}
-execute as @s[x=440,y=78,z=-1931,distance=..4,tag=!ItemLoot151] run playsound minecraft:get_tm ambient @s ~ ~ ~ 1 1 1
-execute as @s[x=440,y=78,z=-1931,distance=..4,tag=!ItemLoot151] run tag @s add ItemLoot151
+execute as @s[x=420,y=88,z=-2044,distance=..4,tag=ItemLoot150] run tellraw @s {"text":"You've already claimed this loot!","italic":true,"color":"gray"}
+execute as @s[x=420,y=88,z=-2044,distance=..4,tag=!ItemLoot150] run function sinnoh:spawn/explorerkit
+execute as @s[x=420,y=88,z=-2044,distance=..4,tag=!ItemLoot150] run tellraw @s {"text":"You received an Explorer Kit!","italic":true,"color":"gray"}
+execute as @s[x=420,y=88,z=-2044,distance=..4,tag=!ItemLoot150] run playsound minecraft:get_keyitem ambient @s ~ ~ ~ 1 1 1
+execute as @s[x=420,y=88,z=-2044,distance=..4,tag=!ItemLoot150] run tag @s add ItemLoot150
+
+execute as @s[x=471,y=78,z=-1930,distance=..4,tag=ItemLoot151] run tellraw @s {"text":"You've already claimed this loot!","italic":true,"color":"gray"}
+execute as @s[x=471,y=78,z=-1930,distance=..4,tag=!ItemLoot151] run givetm recycle @s
+execute as @s[x=471,y=78,z=-1930,distance=..4,tag=!ItemLoot151] run tellraw @s {"text":"You received the TM Recycle!","italic":true,"color":"gray"}
+execute as @s[x=471,y=78,z=-1930,distance=..4,tag=!ItemLoot151] run playsound minecraft:get_tm ambient @s ~ ~ ~ 1 1 1
+execute as @s[x=471,y=78,z=-1930,distance=..4,tag=!ItemLoot151] run tag @s add ItemLoot151
 
 execute as @s[x=383,y=65,z=-2099,distance=..4,tag=ItemLoot152] run tellraw @s {"text":"You've already claimed this loot!","italic":true,"color":"gray"}
 execute as @s[x=383,y=65,z=-2099,distance=..4,tag=!ItemLoot152] run give @s cobblemon:x_speed
@@ -886,6 +898,12 @@ execute as @s[x=1022,y=101,z=-2027,distance=..4,tag=!ItemLoot162] run give @s co
 execute as @s[x=1022,y=101,z=-2027,distance=..4,tag=!ItemLoot162] run tellraw @s {"text":"You found a Carbos!","italic":true,"color":"gray"}
 execute as @s[x=1022,y=101,z=-2027,distance=..4,tag=!ItemLoot162] run playsound minecraft:get_item ambient @s ~ ~ ~ 1 1 1
 execute as @s[x=1022,y=101,z=-2027,distance=..4,tag=!ItemLoot162] run tag @s add ItemLoot162
+
+execute as @s[x=383,y=104,z=-1803,distance=..4,tag=ItemLoot163] run tellraw @s {"text":"You've already claimed this loot!","italic":true,"color":"gray"}
+execute as @s[x=383,y=104,z=-1803,distance=..4,tag=!ItemLoot163] run give @s cobblemon:exp_share
+execute as @s[x=383,y=104,z=-1803,distance=..4,tag=!ItemLoot163] run tellraw @s {"text":"You received an Exp. Share!","italic":true,"color":"gray"}
+execute as @s[x=383,y=104,z=-1803,distance=..4,tag=!ItemLoot163] run playsound minecraft:get_item ambient @s ~ ~ ~ 1 1 1
+execute as @s[x=383,y=104,z=-1803,distance=..4,tag=!ItemLoot163] run tag @s add ItemLoot163
 
 execute as @s[x=433,y=79,z=-1223,distance=..4,tag=ItemLoot167] run tellraw @s {"text":"You've already claimed this loot!","italic":true,"color":"gray"}
 execute as @s[x=433,y=79,z=-1223,distance=..4,tag=!ItemLoot167] run give @s cobblemon:pp_up
@@ -1105,48 +1123,58 @@ execute as @s[x=988,y=72,z=-884,distance=..4,tag=!ItemLoot204] run tag @s add It
 
 execute as @s[x=1042,y=72,z=-872,distance=..4,tag=ItemLoot205] run tellraw @s {"text":"You've already claimed this loot!","italic":true,"color":"gray"}
 execute as @s[x=1042,y=72,z=-872,distance=..4,tag=!ItemLoot205] run give @s minecraft:miner_pottery_sherd
-execute as @s[x=1042,y=72,z=-872,distance=..4,tag=!ItemLoot205] run tellraw @s {"text":"You found an Odd Keystone!","italic":true,"color":"gray"}
+execute as @s[x=1042,y=72,z=-872,distance=..4,tag=!ItemLoot205] run tellraw @s {"text":"You received an Odd Keystone!","italic":true,"color":"gray"}
 execute as @s[x=1042,y=72,z=-872,distance=..4,tag=!ItemLoot205] run playsound minecraft:get_item ambient @s ~ ~ ~ 1 1 1
 execute as @s[x=1042,y=72,z=-872,distance=..4,tag=!ItemLoot205] run tag @s add ItemLoot205
 
-execute as @s[x=1058,y=63,z=-983,distance=..4,tag=ItemLoot207] run tellraw @s {"text":"You've already claimed this loot!","italic":true,"color":"gray"}
-execute as @s[x=1058,y=63,z=-983,distance=..4,tag=!ItemLoot207] run give @s cobblemon:cheri_berry
-execute as @s[x=1058,y=63,z=-983,distance=..4,tag=!ItemLoot207] run give @s cobblemon:chesto_berry
-execute as @s[x=1058,y=63,z=-983,distance=..4,tag=!ItemLoot207] run give @s cobblemon:pecha_berry
-execute as @s[x=1058,y=63,z=-983,distance=..4,tag=!ItemLoot207] run give @s cobblemon:rawst_berry
-execute as @s[x=1058,y=63,z=-983,distance=..4,tag=!ItemLoot207] run give @s cobblemon:aspear_berry
-execute as @s[x=1058,y=63,z=-983,distance=..4,tag=!ItemLoot207] run give @s cobblemon:leppa_berry
-execute as @s[x=1058,y=63,z=-983,distance=..4,tag=!ItemLoot207] run give @s cobblemon:oran_berry
-execute as @s[x=1058,y=63,z=-983,distance=..4,tag=!ItemLoot207] run give @s cobblemon:persim_berry
-execute as @s[x=1058,y=63,z=-983,distance=..4,tag=!ItemLoot207] run give @s cobblemon:lum_berry
-execute as @s[x=1058,y=63,z=-983,distance=..4,tag=!ItemLoot207] run give @s cobblemon:sitrus_berry
-execute as @s[x=1058,y=63,z=-983,distance=..4,tag=!ItemLoot207] run give @s cobblemon:figy_berry
-execute as @s[x=1058,y=63,z=-983,distance=..4,tag=!ItemLoot207] run give @s cobblemon:wiki_berry
-execute as @s[x=1058,y=63,z=-983,distance=..4,tag=!ItemLoot207] run give @s cobblemon:mago_berry
-execute as @s[x=1058,y=63,z=-983,distance=..4,tag=!ItemLoot207] run give @s cobblemon:aguav_berry
-execute as @s[x=1058,y=63,z=-983,distance=..4,tag=!ItemLoot207] run give @s cobblemon:iapapa_berry
-execute as @s[x=1058,y=63,z=-983,distance=..4,tag=!ItemLoot207] run give @s cobblemon:razz_berry
-execute as @s[x=1058,y=63,z=-983,distance=..4,tag=!ItemLoot207] run give @s cobblemon:bluk_berry
-execute as @s[x=1058,y=63,z=-983,distance=..4,tag=!ItemLoot207] run give @s cobblemon:nanab_berry
-execute as @s[x=1058,y=63,z=-983,distance=..4,tag=!ItemLoot207] run give @s cobblemon:wepear_berry
-execute as @s[x=1058,y=63,z=-983,distance=..4,tag=!ItemLoot207] run give @s cobblemon:pinap_berry
-execute as @s[x=1058,y=63,z=-983,distance=..4,tag=!ItemLoot207] run give @s cobblemon:pomeg_berry
-execute as @s[x=1058,y=63,z=-983,distance=..4,tag=!ItemLoot207] run give @s cobblemon:kelpsy_berry
-execute as @s[x=1058,y=63,z=-983,distance=..4,tag=!ItemLoot207] run give @s cobblemon:qualot_berry
-execute as @s[x=1058,y=63,z=-983,distance=..4,tag=!ItemLoot207] run give @s cobblemon:hondew_berry
-execute as @s[x=1058,y=63,z=-983,distance=..4,tag=!ItemLoot207] run give @s cobblemon:grepa_berry
-execute as @s[x=1058,y=63,z=-983,distance=..4,tag=!ItemLoot207] run give @s cobblemon:tamato_berry
-execute as @s[x=1058,y=63,z=-983,distance=..4,tag=!ItemLoot207] run give @s cobblemon:cornn_berry
-execute as @s[x=1058,y=63,z=-983,distance=..4,tag=!ItemLoot207] run give @s cobblemon:magost_berry
-execute as @s[x=1058,y=63,z=-983,distance=..4,tag=!ItemLoot207] run give @s cobblemon:rabuta_berry
-execute as @s[x=1058,y=63,z=-983,distance=..4,tag=!ItemLoot207] run give @s cobblemon:nomel_berry
-execute as @s[x=1058,y=63,z=-983,distance=..4,tag=!ItemLoot207] run tellraw @s {"text":"You found a bundle of Berries!","italic":true,"color":"gray"}
+execute as @s[x=1058,y=63,z=-983,distance=..4,tag=ItemLoot207] run tellraw @s {"text":"You've already claimed this loot today!","italic":true,"color":"gray"}
+
+execute as @s[x=1058,y=63,z=-983,distance=..4,tag=!ItemLoot207] run scoreboard players set @e[x=1385,y=61,z=-1662,dx=2,dy=4] rng 0
+execute as @s[x=1058,y=63,z=-983,distance=..4,tag=!ItemLoot207] run scoreboard players add @e[x=1385,y=61,z=-1662,dx=2,dy=4,sort=random,limit=1] rng 1
+execute as @s[x=1058,y=63,z=-983,distance=..4,tag=!ItemLoot207] run scoreboard players add @e[x=1385,y=61,z=-1662,dx=2,dy=4,sort=random,limit=1] rng 2
+execute as @s[x=1058,y=63,z=-983,distance=..4,tag=!ItemLoot207] run scoreboard players add @e[x=1385,y=61,z=-1662,dx=2,dy=4,sort=random,limit=1] rng 4
+execute as @s[x=1058,y=63,z=-983,distance=..4,tag=!ItemLoot207] run scoreboard players add @e[x=1385,y=61,z=-1662,dx=2,dy=4,sort=random,limit=1] rng 8
+execute as @s[x=1058,y=63,z=-983,distance=..4,tag=!ItemLoot207] run scoreboard players add @e[x=1385,y=61,z=-1662,dx=2,dy=4,sort=random,limit=1] rng 16
+execute as @s[x=1058,y=63,z=-983,distance=..4,tag=!ItemLoot207] run scoreboard players operation @s rng = @e[x=1385,y=61,z=-1662,dy=3,type=armor_stand] rng
+
+
+execute as @s[x=1058,y=63,z=-983,distance=..4,tag=!ItemLoot207,scores={rng=30..}] run give @s cobblemon:cheri_berry
+execute as @s[x=1058,y=63,z=-983,distance=..4,tag=!ItemLoot207,scores={rng=28..29}] run give @s cobblemon:chesto_berry
+execute as @s[x=1058,y=63,z=-983,distance=..4,tag=!ItemLoot207,scores={rng=27}] run give @s cobblemon:pecha_berry
+execute as @s[x=1058,y=63,z=-983,distance=..4,tag=!ItemLoot207,scores={rng=26}] run give @s cobblemon:rawst_berry
+execute as @s[x=1058,y=63,z=-983,distance=..4,tag=!ItemLoot207,scores={rng=25}] run give @s cobblemon:aspear_berry
+execute as @s[x=1058,y=63,z=-983,distance=..4,tag=!ItemLoot207,scores={rng=24}] run give @s cobblemon:leppa_berry
+execute as @s[x=1058,y=63,z=-983,distance=..4,tag=!ItemLoot207,scores={rng=23}] run give @s cobblemon:oran_berry
+execute as @s[x=1058,y=63,z=-983,distance=..4,tag=!ItemLoot207,scores={rng=22}] run give @s cobblemon:persim_berry
+execute as @s[x=1058,y=63,z=-983,distance=..4,tag=!ItemLoot207,scores={rng=21}] run give @s cobblemon:lum_berry
+execute as @s[x=1058,y=63,z=-983,distance=..4,tag=!ItemLoot207,scores={rng=20}] run give @s cobblemon:sitrus_berry
+execute as @s[x=1058,y=63,z=-983,distance=..4,tag=!ItemLoot207,scores={rng=19}] run give @s cobblemon:figy_berry
+execute as @s[x=1058,y=63,z=-983,distance=..4,tag=!ItemLoot207,scores={rng=18}] run give @s cobblemon:wiki_berry
+execute as @s[x=1058,y=63,z=-983,distance=..4,tag=!ItemLoot207,scores={rng=17}] run give @s cobblemon:mago_berry
+execute as @s[x=1058,y=63,z=-983,distance=..4,tag=!ItemLoot207,scores={rng=16}] run give @s cobblemon:aguav_berry
+execute as @s[x=1058,y=63,z=-983,distance=..4,tag=!ItemLoot207,scores={rng=15}] run give @s cobblemon:iapapa_berry
+execute as @s[x=1058,y=63,z=-983,distance=..4,tag=!ItemLoot207,scores={rng=14}] run give @s cobblemon:razz_berry
+execute as @s[x=1058,y=63,z=-983,distance=..4,tag=!ItemLoot207,scores={rng=13}] run give @s cobblemon:bluk_berry
+execute as @s[x=1058,y=63,z=-983,distance=..4,tag=!ItemLoot207,scores={rng=12}] run give @s cobblemon:nanab_berry
+execute as @s[x=1058,y=63,z=-983,distance=..4,tag=!ItemLoot207,scores={rng=11}] run give @s cobblemon:wepear_berry
+execute as @s[x=1058,y=63,z=-983,distance=..4,tag=!ItemLoot207,scores={rng=10}] run give @s cobblemon:pinap_berry
+execute as @s[x=1058,y=63,z=-983,distance=..4,tag=!ItemLoot207,scores={rng=9}] run give @s cobblemon:pomeg_berry
+execute as @s[x=1058,y=63,z=-983,distance=..4,tag=!ItemLoot207,scores={rng=8}] run give @s cobblemon:kelpsy_berry
+execute as @s[x=1058,y=63,z=-983,distance=..4,tag=!ItemLoot207,scores={rng=7}] run give @s cobblemon:qualot_berry
+execute as @s[x=1058,y=63,z=-983,distance=..4,tag=!ItemLoot207,scores={rng=6}] run give @s cobblemon:hondew_berry
+execute as @s[x=1058,y=63,z=-983,distance=..4,tag=!ItemLoot207,scores={rng=5}] run give @s cobblemon:grepa_berry
+execute as @s[x=1058,y=63,z=-983,distance=..4,tag=!ItemLoot207,scores={rng=4}] run give @s cobblemon:tamato_berry
+execute as @s[x=1058,y=63,z=-983,distance=..4,tag=!ItemLoot207,scores={rng=3}] run give @s cobblemon:cornn_berry
+execute as @s[x=1058,y=63,z=-983,distance=..4,tag=!ItemLoot207,scores={rng=2}] run give @s cobblemon:magost_berry
+execute as @s[x=1058,y=63,z=-983,distance=..4,tag=!ItemLoot207,scores={rng=1}] run give @s cobblemon:rabuta_berry
+execute as @s[x=1058,y=63,z=-983,distance=..4,tag=!ItemLoot207,scores={rng=0}] run give @s cobblemon:nomel_berry
+execute as @s[x=1058,y=63,z=-983,distance=..4,tag=!ItemLoot207] run tellraw @s {"text":"You received a Berry!","italic":true,"color":"gray"}
 execute as @s[x=1058,y=63,z=-983,distance=..4,tag=!ItemLoot207] run playsound minecraft:get_item ambient @s ~ ~ ~ 1 1 1
 execute as @s[x=1058,y=63,z=-983,distance=..4,tag=!ItemLoot207] run tag @s add ItemLoot207
 
 execute as @s[x=1369,y=48,z=-1020,distance=..4,tag=ItemLoot208] run tellraw @s {"text":"You've already claimed this loot!","italic":true,"color":"gray"}
 execute as @s[x=1369,y=48,z=-1020,distance=..4,tag=!ItemLoot208] run give @s cobblemon:shell_bell
-execute as @s[x=1369,y=48,z=-1020,distance=..4,tag=!ItemLoot208] run tellraw @s {"text":"You found a Shell Bell!","italic":true,"color":"gray"}
+execute as @s[x=1369,y=48,z=-1020,distance=..4,tag=!ItemLoot208] run tellraw @s {"text":"You received a Shell Bell!","italic":true,"color":"gray"}
 execute as @s[x=1369,y=48,z=-1020,distance=..4,tag=!ItemLoot208] run playsound minecraft:get_item ambient @s ~ ~ ~ 1 1 1
 execute as @s[x=1369,y=48,z=-1020,distance=..4,tag=!ItemLoot208] run tag @s add ItemLoot208
 

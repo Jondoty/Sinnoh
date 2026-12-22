@@ -15,6 +15,24 @@
       "id": "greeting",
       "speaker": "npc",
       "lines": [
+        "You look like you could make use of this!"
+      ],
+      "input": {
+        "type": "option",
+        "vertical": false,
+        "options": [
+          {
+            "text": "Next",
+            "value": "next",
+            "action": "q.dialogue.set_page('page3');"
+          }
+        ]
+      }
+    },
+    {
+      "id": "greeting",
+      "speaker": "npc",
+      "lines": [
         "Thanks for rescuing me! This is something to show my thanks!"
       ],
       "input": {
@@ -30,7 +48,7 @@
       }
     },
     {
-      "id": "page2",
+      "id": "page3",
       "speaker": "npc",
       "lines": [
         "It's the latest model Bicycle! You must take it. I insist!"
@@ -43,6 +61,7 @@
             "text": "Close",
             "value": "close",
             "action": [
+              "q.run_command('execute as ' + q.player.username + ' run function sinnoh:triggers/itemlootgive');",
               "q.dialogue.close();"
             ]
           }

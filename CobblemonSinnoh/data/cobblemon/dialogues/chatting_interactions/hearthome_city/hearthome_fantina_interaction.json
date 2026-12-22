@@ -51,7 +51,7 @@
       "id": "page3",
       "speaker": "npc",
       "lines": [
-        "She is, how do you say, très fantastique! Fantina being myself, of course! x"
+        "She is, how do you say, très fantastique! Fantina being myself, of course!"
       ],
       "input": {
         "type": "option",
@@ -67,24 +67,6 @@
     },
     {
       "id": "page4",
-      "speaker": "npc",
-      "lines": [
-        "She is, how do you say, très fantastique! Fantina being myself, of course!"
-      ],
-      "input": {
-        "type": "option",
-        "vertical": false,
-        "options": [
-          {
-            "text": "Next",
-            "value": "next",
-            "action": "q.dialogue.set_page('page5');"
-          }
-        ]
-      }
-    },
-    {
-      "id": "page5",
       "speaker": "npc",
       "lines": [
         "Mmm, let me see... You also seem to be très strong. Enfin, so it shall be. I wait for you at the Gym!"

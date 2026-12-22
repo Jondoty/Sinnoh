@@ -1,7 +1,7 @@
 {
   "speakers": {
     "npc": {
-      "name": "     ",
+      "name": "Gym Guy",
       "face": {
         "type": "artificial",
         "modelType": "npc",
@@ -84,10 +84,46 @@
       }
     },
     {
+      "id": "page4",
+      "speaker": "npc",
+      "lines": [
+        "They're also at a huge disadvantage against the Flying type, too."
+      ],
+      "input": {
+        "type": "option",
+        "vertical": false,
+        "options": [
+          {
+            "text": "Next",
+            "value": "next",
+            "action": "q.dialogue.set_page('page5');"
+          }
+        ]
+      }
+    },
+    {
+      "id": "page4",
+      "speaker": "npc",
+      "lines": [
+        "They're also at a huge disadvantage against the Flying type, too."
+      ],
+      "input": {
+        "type": "option",
+        "vertical": false,
+        "options": [
+          {
+            "text": "Next",
+            "value": "next",
+            "action": "q.dialogue.set_page('page5');"
+          }
+        ]
+      }
+    },
+    {
       "id": "page5",
       "speaker": "npc",
       "lines": [
-        "Oh, wait a second. I should tell you about the Gym itself first. You can't challenge the Gym Leader until you beat all the Gym's Trainers. It's a bit challenging, but just think of it as good training and go for it!"
+        "Now go for it!"
       ],
       "input": {
         "type": "option",

@@ -76,9 +76,14 @@
         "vertical": false,
         "options": [
           {
-            "text": "Next",
-            "value": "next",
+            "text": "Yes",
+            "value": "yes",
             "action": "q.dialogue.set_page('page5');"
+          },
+          {
+            "text": "No",
+            "value": "no",
+            "action": "q.dialogue.set_page('nope');"
           }
         ]
       }
@@ -87,7 +92,248 @@
       "id": "page5",
       "speaker": "npc",
       "lines": [
-        "Yes) The first inscription went like this, sort of. “...creation of DIA... ...giver of time... “In laughter, there is tears... And, likewise... “The same time flows... ...the blessing of DIA...” Yikes... I've forgotten big chunks of it. Want to hear about the other inscription?"
+        "The first inscription went like this, sort of."
+      ],
+      "input": {
+        "type": "option",
+        "vertical": false,
+        "options": [
+          {
+            "text": "Next",
+            "value": "next",
+            "action": "q.dialogue.set_page('page6');"
+          }
+        ]
+      }
+    },
+    {
+      "id": "page6",
+      "speaker": "npc",
+      "lines": [
+        "“...creation of DIA... ...giver of time..."
+      ],
+      "input": {
+        "type": "option",
+        "vertical": false,
+        "options": [
+          {
+            "text": "Next",
+            "value": "next",
+            "action": "q.dialogue.set_page('page7');"
+          }
+        ]
+      }
+    },
+    {
+      "id": "page7",
+      "speaker": "npc",
+      "lines": [
+        "“In laughter, there is tears... And, likewise... "
+      ],
+      "input": {
+        "type": "option",
+        "vertical": false,
+        "options": [
+          {
+            "text": "Next",
+            "value": "next",
+            "action": "q.dialogue.set_page('page8');"
+          }
+        ]
+      }
+    },
+    {
+      "id": "page8",
+      "speaker": "npc",
+      "lines": [
+        "“The same time flows... ...the blessing of DIA...”"
+      ],
+      "input": {
+        "type": "option",
+        "vertical": false,
+        "options": [
+          {
+            "text": "Next",
+            "value": "next",
+            "action": "q.dialogue.set_page('page9');"
+          }
+        ]
+      }
+    },
+    {
+      "id": "page9",
+      "speaker": "npc",
+      "lines": [
+        "Yikes... I've forgotten big chunks of it. Want to hear about the other inscription?"
+      ],
+      "input": {
+        "type": "option",
+        "vertical": false,
+        "options": [
+          {
+            "text": "Yes",
+            "value": "yes",
+            "action": "q.dialogue.set_page('page10');"
+          },
+          {
+            "text": "No",
+            "value": "no",
+            "action": "q.dialogue.set_page('nope');"
+          }
+        ]
+      }
+    },
+    {
+      "id": "page10",
+      "speaker": "npc",
+      "lines": [
+        "The second inscription went sort of like this."
+      ],
+      "input": {
+        "type": "option",
+        "vertical": false,
+        "options": [
+          {
+            "text": "Next",
+            "value": "next",
+            "action": "q.dialogue.set_page('page11');"
+          }
+        ]
+      }
+    },
+    {
+      "id": "page11",
+      "speaker": "npc",
+      "lines": [
+        "“...birth of PAL... ...creator of parallel dimensions..."
+      ],
+      "input": {
+        "type": "option",
+        "vertical": false,
+        "options": [
+          {
+            "text": "Next",
+            "value": "next",
+            "action": "q.dialogue.set_page('page12');"
+          }
+        ]
+      }
+    },
+    {
+      "id": "page12",
+      "speaker": "npc",
+      "lines": [
+        "“Alive, yet not alive... ...rifts in space..."
+      ],
+      "input": {
+        "type": "option",
+        "vertical": false,
+        "options": [
+          {
+            "text": "Next",
+            "value": "next",
+            "action": "q.dialogue.set_page('page13');"
+          }
+        ]
+      }
+    },
+    {
+      "id": "page13",
+      "speaker": "npc",
+      "lines": [
+        "“To arrive in the same univer... ...the blessing of PAL...”"
+      ],
+      "input": {
+        "type": "option",
+        "vertical": false,
+        "options": [
+          {
+            "text": "Next",
+            "value": "next",
+            "action": "q.dialogue.set_page('page14');"
+          }
+        ]
+      }
+    },
+    {
+      "id": "page14",
+      "speaker": "npc",
+      "lines": [
+        "I've heard some people talk about there once being a third inscription."
+      ],
+      "input": {
+        "type": "option",
+        "vertical": false,
+        "options": [
+          {
+            "text": "Next",
+            "value": "next",
+            "action": "q.dialogue.set_page('page15');"
+          }
+        ]
+      }
+    },
+    {
+      "id": "page15",
+      "speaker": "npc",
+      "lines": [
+        "I'm kind of skeptical, though. I mean, think about it."
+      ],
+      "input": {
+        "type": "option",
+        "vertical": false,
+        "options": [
+          {
+            "text": "Next",
+            "value": "next",
+            "action": "q.dialogue.set_page('page16');"
+          }
+        ]
+      }
+    },
+    {
+      "id": "page16",
+      "speaker": "npc",
+      "lines": [
+        "A third Pokémon alongside those that control time and space?"
+      ],
+      "input": {
+        "type": "option",
+        "vertical": false,
+        "options": [
+          {
+            "text": "Next",
+            "value": "next",
+            "action": "q.dialogue.set_page('page17');"
+          }
+        ]
+      }
+    },
+    {
+      "id": "page17",
+      "speaker": "npc",
+      "lines": [
+        "There couldn't possibly be a Pokémon that mighty."
+      ],
+      "input": {
+        "type": "option",
+        "vertical": false,
+        "options": [
+          {
+            "text": "Close",
+            "value": "close",
+            "action": [
+              "q.dialogue.close();"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "nope",
+      "speaker": "npc",
+      "lines": [
+        "Well, if you're not interested, don't feel obligated or anything."
       ],
       "input": {
         "type": "option",
