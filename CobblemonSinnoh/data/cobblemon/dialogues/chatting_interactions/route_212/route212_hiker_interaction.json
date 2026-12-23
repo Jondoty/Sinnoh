@@ -15,7 +15,7 @@
       "id": "greeting",
       "speaker": "npc",
       "lines": [
-        "If you'd share your Shards with me, I can teach some moves. Would you like me to teach a move?"
+        "If you find 10 shards of the same color, please let me know."
       ],
       "input": {
         "type": "option",
@@ -33,25 +33,7 @@
       "id": "page2",
       "speaker": "npc",
       "lines": [
-        "No) See you, then!"
-      ],
-      "input": {
-        "type": "option",
-        "vertical": false,
-        "options": [
-          {
-            "text": "Next",
-            "value": "next",
-            "action": "q.dialogue.set_page('page3');"
-          }
-        ]
-      }
-    },
-    {
-      "id": "page3",
-      "speaker": "npc",
-      "lines": [
-        "Yes) Which Pokémon should I teach?"
+        "I would gladly trade you a Technical Machine for them."
       ],
       "input": {
         "type": "option",

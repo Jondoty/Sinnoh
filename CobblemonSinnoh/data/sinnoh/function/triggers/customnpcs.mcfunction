@@ -37,8 +37,28 @@ execute as @s[x=1254,y=66,z=-274,distance=..7] run opendialogue route212_policem
 execute as @s[x=3128,y=72,z=-618,distance=..7] run opendialogue route222_policeman_interaction @s
 
 
+#Route 212 Shard Trader
+execute as @s[x=1502,y=47,z=-231,distance=..7] run scoreboard players set @s Temp 0
+execute as @s[x=1502,y=47,z=-231,distance=..7] store result score @s Temp run clear @s minecraft:heartbreak_pottery_sherd 0
+execute as @s[x=1502,y=47,z=-231,distance=..7] run tag @s[scores={Temp=10..}] add YellowShardsHave
 
+execute as @s[x=1502,y=47,z=-231,distance=..7] run scoreboard players set @s Temp 0
+execute as @s[x=1502,y=47,z=-231,distance=..7] store result score @s Temp run clear @s minecraft:guster_pottery_sherd 0
+execute as @s[x=1502,y=47,z=-231,distance=..7] run tag @s[scores={Temp=10..}] add RedShardsHave
 
+execute as @s[x=1502,y=47,z=-231,distance=..7] run scoreboard players set @s Temp 0
+execute as @s[x=1502,y=47,z=-231,distance=..7] store result score @s Temp run clear @s minecraft:heart_pottery_sherd 0
+execute as @s[x=1502,y=47,z=-231,distance=..7] run tag @s[scores={Temp=10..}] add BlueShardsHave
+
+execute as @s[x=1502,y=47,z=-231,distance=..7] run scoreboard players set @s Temp 0
+execute as @s[x=1502,y=47,z=-231,distance=..7] store result score @s Temp run clear @s minecraft:howl_pottery_sherd 0
+execute as @s[x=1502,y=47,z=-231,distance=..7] run tag @s[scores={Temp=10..}] add GreenShardsHave
+
+execute as @s[x=1502,y=47,z=-231,distance=..7] run opendialogue route212_hiker_interaction @s
+execute as @s[x=1502,y=47,z=-231,distance=..7,tag=YellowShardsHave] run opendialogue route212_hiker_shardtrade @s
+execute as @s[x=1502,y=47,z=-231,distance=..7,tag=RedShardsHave] run opendialogue route212_hiker_shardtrade @s
+execute as @s[x=1502,y=47,z=-231,distance=..7,tag=BlueShardsHave] run opendialogue route212_hiker_shardtrade @s
+execute as @s[x=1502,y=47,z=-231,distance=..7,tag=GreenShardsHave] run opendialogue route212_hiker_shardtrade @s
 
 
 
