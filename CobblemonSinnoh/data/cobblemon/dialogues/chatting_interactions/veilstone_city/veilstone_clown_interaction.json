@@ -8,6 +8,13 @@
         "identifier": "cobblemon:clown",
         "isLeftSide": true
       }
+    },
+        "player": {
+         "face": "q.player.face(true);",
+         "name": {
+        "type": "expression",
+        "expression": "q.player.username"
+      }
     }
   },
   "pages": [
@@ -58,9 +65,14 @@
         "vertical": false,
         "options": [
           {
-            "text": "Next",
-            "value": "next",
+            "text": "Left",
+            "value": "left",
             "action": "q.dialogue.set_page('page4');"
+          },
+          {
+            "text": "Right",
+            "value": "right",
+            "action": "q.dialogue.set_page('page5');"
           }
         ]
       }
@@ -69,16 +81,18 @@
       "id": "page4",
       "speaker": "npc",
       "lines": [
-        "Left) Boo! Poor show! I challenge you to challenge it again!"
+        "Boo! Poor show! I challenge you to challenge it again!"
       ],
       "input": {
         "type": "option",
         "vertical": false,
         "options": [
           {
-            "text": "Next",
-            "value": "next",
-            "action": "q.dialogue.set_page('page5');"
+            "text": "Close",
+            "value": "close",
+            "action": [
+              "q.dialogue.close();"
+            ]
           }
         ]
       }
@@ -87,7 +101,7 @@
       "id": "page5",
       "speaker": "npc",
       "lines": [
-        "Right) Bravo! A winner is you! For our winner, I have here... A Coin Case!"
+        "Bravo! A winner is you! For our winner, I have here... A Coin Case!"
       ],
       "input": {
         "type": "option",
@@ -96,13 +110,35 @@
           {
             "text": "Next",
             "value": "next",
-            "action": "q.dialogue.set_page('page6');"
+            "action": [
+              "q.run_command('execute as ' + q.player.username + ' run playsound minecraft:get_keyitem ambient @s[tag=!CoinCase] ~ ~ ~ 1 1 1');",
+              "q.run_command('execute as ' + q.player.username + ' run tag @s add CoinCase');",
+              "q.dialogue.set_page('page6');"
+            ]
           }
         ]
       }
     },
     {
       "id": "page6",
+      "speaker": "player",
+      "lines": [
+        "You can now buy coins from the Game Corner!"
+      ],
+      "input": {
+        "type": "option",
+        "vertical": false,
+        "options": [
+          {
+            "text": "Next",
+            "value": "next",
+            "action": "q.dialogue.set_page('page7');"
+          }
+        ]
+      }
+    },
+    {
+      "id": "page7",
       "speaker": "npc",
       "lines": [
         "Me, I am but a tearful clown. Though I smile, I cry inside."

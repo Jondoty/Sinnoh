@@ -15,25 +15,7 @@
       "id": "greeting",
       "speaker": "npc",
       "lines": [
-        "Someone gave me a Seal Case. Now, I'm off to a Pokémon Center."
-      ],
-      "input": {
-        "type": "option",
-        "vertical": false,
-        "options": [
-          {
-            "text": "Next",
-            "value": "next",
-            "action": "q.dialogue.set_page('page2');"
-          }
-        ]
-      }
-    },
-    {
-      "id": "page2",
-      "speaker": "npc",
-      "lines": [
-        "You see, you need to use a PC to put Seals on your Poké Balls."
+        "Someone gave me a Seal Case. Now, I'm off to Sunnyshore to buy some!"
       ],
       "input": {
         "type": "option",

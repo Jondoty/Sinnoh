@@ -1,7 +1,7 @@
 {
   "speakers": {
     "npc": {
-      "name": "     ",
+      "name": "Mr. Backlot",
       "face": {
         "type": "artificial",
         "modelType": "npc",

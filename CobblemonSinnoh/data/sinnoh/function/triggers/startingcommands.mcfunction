@@ -86,6 +86,7 @@ tag @s remove Flint
 tag @s remove Cynthia
 
 #Resets loots
+tag @s remove CoinCase
 tag @s remove ItemLoot1
 tag @s remove ItemLoot2
 tag @s remove ItemLoot3

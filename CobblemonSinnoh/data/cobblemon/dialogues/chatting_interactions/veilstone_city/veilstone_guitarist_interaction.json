@@ -22,9 +22,14 @@
         "vertical": false,
         "options": [
           {
-            "text": "Next",
-            "value": "next",
+            "text": "Oui",
+            "value": "oui",
             "action": "q.dialogue.set_page('page2');"
+          },
+          {
+            "text": "Non",
+            "value": "non",
+            "action": "q.dialogue.set_page('page3');"
           }
         ]
       }
@@ -33,16 +38,18 @@
       "id": "page2",
       "speaker": "npc",
       "lines": [
-        "Yes) Moi aussi! C'est génial!"
+        "Moi aussi! C'est génial!"
       ],
       "input": {
         "type": "option",
         "vertical": false,
         "options": [
           {
-            "text": "Next",
-            "value": "next",
-            "action": "q.dialogue.set_page('page3');"
+            "text": "Close",
+            "value": "close",
+            "action": [
+              "q.dialogue.close();"
+            ]
           }
         ]
       }
@@ -51,7 +58,7 @@
       "id": "page3",
       "speaker": "npc",
       "lines": [
-        "No) J'ai du mal à te croire... Il n'y a qu'à vous regarder!"
+        "J'ai du mal à te croire... Il n'y a qu'à vous regarder!"
       ],
       "input": {
         "type": "option",

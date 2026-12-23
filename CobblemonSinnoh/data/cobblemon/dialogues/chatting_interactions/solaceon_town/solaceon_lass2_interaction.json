@@ -1,4 +1,8 @@
 {
+  "initializationAction": [
+    "v.slot1 = q.player.party.get_pokemon(0);",
+    "v.nature = v.slot1.nature();"
+  ],
   "speakers": {
     "npc": {
       "name": "     ",
@@ -15,7 +19,602 @@
       "id": "greeting",
       "speaker": "npc",
       "lines": [
-        "Your Pokémon has a  \\v0107ぁ\\x0000\\x0000 nature?"
+        "Hmm... let me take a look at your first Pokémon."
+      ],
+      "input": {
+        "type": "option",
+        "vertical": false,
+        "options": [
+          {
+            "text": "Next",
+            "value": "next_hardy",
+            "isVisible": "v.nature == 'cobblemon:hardy';",
+            "action": "q.dialogue.set_page('nature_hardy');"
+          },
+          {
+            "text": "Next",
+            "value": "next_lonely",
+            "isVisible": "v.nature == 'cobblemon:lonely';",
+            "action": "q.dialogue.set_page('nature_lonely');"
+          },
+          {
+            "text": "Next",
+            "value": "next_brave",
+            "isVisible": "v.nature == 'cobblemon:brave';",
+            "action": "q.dialogue.set_page('nature_brave');"
+          },
+          {
+            "text": "Next",
+            "value": "next_adamant",
+            "isVisible": "v.nature == 'cobblemon:adamant';",
+            "action": "q.dialogue.set_page('nature_adamant');"
+          },
+          {
+            "text": "Next",
+            "value": "next_naughty",
+            "isVisible": "v.nature == 'cobblemon:naughty';",
+            "action": "q.dialogue.set_page('nature_naughty');"
+          },
+          {
+            "text": "Next",
+            "value": "next_bold",
+            "isVisible": "v.nature == 'cobblemon:bold';",
+            "action": "q.dialogue.set_page('nature_bold');"
+          },
+          {
+            "text": "Next",
+            "value": "next_docile",
+            "isVisible": "v.nature == 'cobblemon:docile';",
+            "action": "q.dialogue.set_page('nature_docile');"
+          },
+          {
+            "text": "Next",
+            "value": "next_relaxed",
+            "isVisible": "v.nature == 'cobblemon:relaxed';",
+            "action": "q.dialogue.set_page('nature_relaxed');"
+          },
+          {
+            "text": "Next",
+            "value": "next_impish",
+            "isVisible": "v.nature == 'cobblemon:impish';",
+            "action": "q.dialogue.set_page('nature_impish');"
+          },
+          {
+            "text": "Next",
+            "value": "next_lax",
+            "isVisible": "v.nature == 'cobblemon:lax';",
+            "action": "q.dialogue.set_page('nature_lax');"
+          },
+          {
+            "text": "Next",
+            "value": "next_timid",
+            "isVisible": "v.nature == 'cobblemon:timid';",
+            "action": "q.dialogue.set_page('nature_timid');"
+          },
+          {
+            "text": "Next",
+            "value": "next_hasty",
+            "isVisible": "v.nature == 'cobblemon:hasty';",
+            "action": "q.dialogue.set_page('nature_hasty');"
+          },
+          {
+            "text": "Next",
+            "value": "next_serious",
+            "isVisible": "v.nature == 'cobblemon:serious';",
+            "action": "q.dialogue.set_page('nature_serious');"
+          },
+          {
+            "text": "Next",
+            "value": "next_jolly",
+            "isVisible": "v.nature == 'cobblemon:jolly';",
+            "action": "q.dialogue.set_page('nature_jolly');"
+          },
+          {
+            "text": "Next",
+            "value": "next_naive",
+            "isVisible": "v.nature == 'cobblemon:naive';",
+            "action": "q.dialogue.set_page('nature_naive');"
+          },
+          {
+            "text": "Next",
+            "value": "next_modest",
+            "isVisible": "v.nature == 'cobblemon:modest';",
+            "action": "q.dialogue.set_page('nature_modest');"
+          },
+          {
+            "text": "Next",
+            "value": "next_mild",
+            "isVisible": "v.nature == 'cobblemon:mild';",
+            "action": "q.dialogue.set_page('nature_mild');"
+          },
+          {
+            "text": "Next",
+            "value": "next_quiet",
+            "isVisible": "v.nature == 'cobblemon:quiet';",
+            "action": "q.dialogue.set_page('nature_quiet');"
+          },
+          {
+            "text": "Next",
+            "value": "next_bashful",
+            "isVisible": "v.nature == 'cobblemon:bashful';",
+            "action": "q.dialogue.set_page('nature_bashful');"
+          },
+          {
+            "text": "Next",
+            "value": "next_rash",
+            "isVisible": "v.nature == 'cobblemon:rash';",
+            "action": "q.dialogue.set_page('nature_rash');"
+          },
+          {
+            "text": "Next",
+            "value": "next_calm",
+            "isVisible": "v.nature == 'cobblemon:calm';",
+            "action": "q.dialogue.set_page('nature_calm');"
+          },
+          {
+            "text": "Next",
+            "value": "next_gentle",
+            "isVisible": "v.nature == 'cobblemon:gentle';",
+            "action": "q.dialogue.set_page('nature_gentle');"
+          },
+          {
+            "text": "Next",
+            "value": "next_sassy",
+            "isVisible": "v.nature == 'cobblemon:sassy';",
+            "action": "q.dialogue.set_page('nature_sassy');"
+          },
+          {
+            "text": "Next",
+            "value": "next_careful",
+            "isVisible": "v.nature == 'cobblemon:careful';",
+            "action": "q.dialogue.set_page('nature_careful');"
+          },
+          {
+            "text": "Next",
+            "value": "next_quirky",
+            "isVisible": "v.nature == 'cobblemon:quirky';",
+            "action": "q.dialogue.set_page('nature_quirky');"
+          }
+        ]
+      }
+    },
+    {
+      "id": "nature_hardy",
+      "speaker": "npc",
+      "lines": [
+        "Your Pokémon has a hardy nature?"
+      ],
+      "input": {
+        "type": "option",
+        "vertical": false,
+        "options": [
+          {
+            "text": "Next",
+            "value": "next",
+            "action": "q.dialogue.set_page('page2');"
+          }
+        ]
+      }
+    },
+    {
+      "id": "nature_lonely",
+      "speaker": "npc",
+      "lines": [
+        "Your Pokémon has a lonely nature?"
+      ],
+      "input": {
+        "type": "option",
+        "vertical": false,
+        "options": [
+          {
+            "text": "Next",
+            "value": "next",
+            "action": "q.dialogue.set_page('page2');"
+          }
+        ]
+      }
+    },
+    {
+      "id": "nature_brave",
+      "speaker": "npc",
+      "lines": [
+        "Your Pokémon has a brave nature?"
+      ],
+      "input": {
+        "type": "option",
+        "vertical": false,
+        "options": [
+          {
+            "text": "Next",
+            "value": "next",
+            "action": "q.dialogue.set_page('page2');"
+          }
+        ]
+      }
+    },
+    {
+      "id": "nature_adamant",
+      "speaker": "npc",
+      "lines": [
+        "Your Pokémon has an adamant nature?"
+      ],
+      "input": {
+        "type": "option",
+        "vertical": false,
+        "options": [
+          {
+            "text": "Next",
+            "value": "next",
+            "action": "q.dialogue.set_page('page2');"
+          }
+        ]
+      }
+    },
+    {
+      "id": "nature_naughty",
+      "speaker": "npc",
+      "lines": [
+        "Your Pokémon has a naughty nature?"
+      ],
+      "input": {
+        "type": "option",
+        "vertical": false,
+        "options": [
+          {
+            "text": "Next",
+            "value": "next",
+            "action": "q.dialogue.set_page('page2');"
+          }
+        ]
+      }
+    },
+    {
+      "id": "nature_bold",
+      "speaker": "npc",
+      "lines": [
+        "Your Pokémon has a bold nature?"
+      ],
+      "input": {
+        "type": "option",
+        "vertical": false,
+        "options": [
+          {
+            "text": "Next",
+            "value": "next",
+            "action": "q.dialogue.set_page('page2');"
+          }
+        ]
+      }
+    },
+    {
+      "id": "nature_docile",
+      "speaker": "npc",
+      "lines": [
+        "Your Pokémon has a docile nature?"
+      ],
+      "input": {
+        "type": "option",
+        "vertical": false,
+        "options": [
+          {
+            "text": "Next",
+            "value": "next",
+            "action": "q.dialogue.set_page('page2');"
+          }
+        ]
+      }
+    },
+    {
+      "id": "nature_relaxed",
+      "speaker": "npc",
+      "lines": [
+        "Your Pokémon has a relaxed nature?"
+      ],
+      "input": {
+        "type": "option",
+        "vertical": false,
+        "options": [
+          {
+            "text": "Next",
+            "value": "next",
+            "action": "q.dialogue.set_page('page2');"
+          }
+        ]
+      }
+    },
+    {
+      "id": "nature_impish",
+      "speaker": "npc",
+      "lines": [
+        "Your Pokémon has an impish nature?"
+      ],
+      "input": {
+        "type": "option",
+        "vertical": false,
+        "options": [
+          {
+            "text": "Next",
+            "value": "next",
+            "action": "q.dialogue.set_page('page2');"
+          }
+        ]
+      }
+    },
+    {
+      "id": "nature_lax",
+      "speaker": "npc",
+      "lines": [
+        "Your Pokémon has a lax nature?"
+      ],
+      "input": {
+        "type": "option",
+        "vertical": false,
+        "options": [
+          {
+            "text": "Next",
+            "value": "next",
+            "action": "q.dialogue.set_page('page2');"
+          }
+        ]
+      }
+    },
+    {
+      "id": "nature_timid",
+      "speaker": "npc",
+      "lines": [
+        "Your Pokémon has a timid nature?"
+      ],
+      "input": {
+        "type": "option",
+        "vertical": false,
+        "options": [
+          {
+            "text": "Next",
+            "value": "next",
+            "action": "q.dialogue.set_page('page2');"
+          }
+        ]
+      }
+    },
+    {
+      "id": "nature_hasty",
+      "speaker": "npc",
+      "lines": [
+        "Your Pokémon has a hasty nature?"
+      ],
+      "input": {
+        "type": "option",
+        "vertical": false,
+        "options": [
+          {
+            "text": "Next",
+            "value": "next",
+            "action": "q.dialogue.set_page('page2');"
+          }
+        ]
+      }
+    },
+    {
+      "id": "nature_serious",
+      "speaker": "npc",
+      "lines": [
+        "Your Pokémon has a serious nature?"
+      ],
+      "input": {
+        "type": "option",
+        "vertical": false,
+        "options": [
+          {
+            "text": "Next",
+            "value": "next",
+            "action": "q.dialogue.set_page('page2');"
+          }
+        ]
+      }
+    },
+    {
+      "id": "nature_jolly",
+      "speaker": "npc",
+      "lines": [
+        "Your Pokémon has a jolly nature?"
+      ],
+      "input": {
+        "type": "option",
+        "vertical": false,
+        "options": [
+          {
+            "text": "Next",
+            "value": "next",
+            "action": "q.dialogue.set_page('page2');"
+          }
+        ]
+      }
+    },
+    {
+      "id": "nature_naive",
+      "speaker": "npc",
+      "lines": [
+        "Your Pokémon has a naive nature?"
+      ],
+      "input": {
+        "type": "option",
+        "vertical": false,
+        "options": [
+          {
+            "text": "Next",
+            "value": "next",
+            "action": "q.dialogue.set_page('page2');"
+          }
+        ]
+      }
+    },
+    {
+      "id": "nature_modest",
+      "speaker": "npc",
+      "lines": [
+        "Your Pokémon has a modest nature?"
+      ],
+      "input": {
+        "type": "option",
+        "vertical": false,
+        "options": [
+          {
+            "text": "Next",
+            "value": "next",
+            "action": "q.dialogue.set_page('page2');"
+          }
+        ]
+      }
+    },
+    {
+      "id": "nature_mild",
+      "speaker": "npc",
+      "lines": [
+        "Your Pokémon has a mild nature?"
+      ],
+      "input": {
+        "type": "option",
+        "vertical": false,
+        "options": [
+          {
+            "text": "Next",
+            "value": "next",
+            "action": "q.dialogue.set_page('page2');"
+          }
+        ]
+      }
+    },
+    {
+      "id": "nature_quiet",
+      "speaker": "npc",
+      "lines": [
+        "Your Pokémon has a quiet nature?"
+      ],
+      "input": {
+        "type": "option",
+        "vertical": false,
+        "options": [
+          {
+            "text": "Next",
+            "value": "next",
+            "action": "q.dialogue.set_page('page2');"
+          }
+        ]
+      }
+    },
+    {
+      "id": "nature_bashful",
+      "speaker": "npc",
+      "lines": [
+        "Your Pokémon has a bashful nature?"
+      ],
+      "input": {
+        "type": "option",
+        "vertical": false,
+        "options": [
+          {
+            "text": "Next",
+            "value": "next",
+            "action": "q.dialogue.set_page('page2');"
+          }
+        ]
+      }
+    },
+    {
+      "id": "nature_rash",
+      "speaker": "npc",
+      "lines": [
+        "Your Pokémon has a rash nature?"
+      ],
+      "input": {
+        "type": "option",
+        "vertical": false,
+        "options": [
+          {
+            "text": "Next",
+            "value": "next",
+            "action": "q.dialogue.set_page('page2');"
+          }
+        ]
+      }
+    },
+    {
+      "id": "nature_calm",
+      "speaker": "npc",
+      "lines": [
+        "Your Pokémon has a calm nature?"
+      ],
+      "input": {
+        "type": "option",
+        "vertical": false,
+        "options": [
+          {
+            "text": "Next",
+            "value": "next",
+            "action": "q.dialogue.set_page('page2');"
+          }
+        ]
+      }
+    },
+    {
+      "id": "nature_gentle",
+      "speaker": "npc",
+      "lines": [
+        "Your Pokémon has a gentle nature?"
+      ],
+      "input": {
+        "type": "option",
+        "vertical": false,
+        "options": [
+          {
+            "text": "Next",
+            "value": "next",
+            "action": "q.dialogue.set_page('page2');"
+          }
+        ]
+      }
+    },
+    {
+      "id": "nature_sassy",
+      "speaker": "npc",
+      "lines": [
+        "Your Pokémon has a sassy nature?"
+      ],
+      "input": {
+        "type": "option",
+        "vertical": false,
+        "options": [
+          {
+            "text": "Next",
+            "value": "next",
+            "action": "q.dialogue.set_page('page2');"
+          }
+        ]
+      }
+    },
+    {
+      "id": "nature_careful",
+      "speaker": "npc",
+      "lines": [
+        "Your Pokémon has a careful nature?"
+      ],
+      "input": {
+        "type": "option",
+        "vertical": false,
+        "options": [
+          {
+            "text": "Next",
+            "value": "next",
+            "action": "q.dialogue.set_page('page2');"
+          }
+        ]
+      }
+    },
+    {
+      "id": "nature_quirky",
+      "speaker": "npc",
+      "lines": [
+        "Your Pokémon has a quirky nature?"
       ],
       "input": {
         "type": "option",

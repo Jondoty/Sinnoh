@@ -60,7 +60,11 @@
           {
             "text": "Next",
             "value": "next",
-            "action": "q.dialogue.set_page('page4');"
+            "action": [
+              "q.run_command('execute as ' + q.player.username + ' run playsound minecraft:get_heal ambient @s ~ ~ ~ 1 1 1');",
+              "q.run_command('execute as ' + q.player.username + ' run pokeheal @s');",
+              "q.dialogue.set_page('page4');"
+            ]
           }
         ]
       }

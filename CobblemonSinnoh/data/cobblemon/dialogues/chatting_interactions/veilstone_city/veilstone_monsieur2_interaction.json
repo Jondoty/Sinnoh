@@ -76,24 +76,6 @@
         "vertical": false,
         "options": [
           {
-            "text": "Next",
-            "value": "next",
-            "action": "q.dialogue.set_page('page5');"
-          }
-        ]
-      }
-    },
-    {
-      "id": "page5",
-      "speaker": "npc",
-      "lines": [
-        "If you want to battle her, smack the punching bags along the rails. You have to hit those bags hard!"
-      ],
-      "input": {
-        "type": "option",
-        "vertical": false,
-        "options": [
-          {
             "text": "Close",
             "value": "close",
             "action": [

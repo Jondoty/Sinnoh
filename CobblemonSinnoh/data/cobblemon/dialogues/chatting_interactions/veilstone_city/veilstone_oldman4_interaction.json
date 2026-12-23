@@ -58,8 +58,13 @@
         "vertical": false,
         "options": [
           {
-            "text": "Next",
-            "value": "next",
+            "text": "Yes",
+            "value": "yes",
+            "action": "q.dialogue.set_page('page5');"
+          },
+          {
+            "text": "No",
+            "value": "no",
             "action": "q.dialogue.set_page('page4');"
           }
         ]
@@ -69,16 +74,18 @@
       "id": "page4",
       "speaker": "npc",
       "lines": [
-        "No) Is that so... I'll look after it for a while. Please come see me if you change your mind."
+        "Is that so... I'll look after it for a while. Please come see me if you change your mind."
       ],
       "input": {
         "type": "option",
         "vertical": false,
         "options": [
           {
-            "text": "Next",
-            "value": "next",
-            "action": "q.dialogue.set_page('page5');"
+            "text": "Close",
+            "value": "close",
+            "action": [
+              "q.dialogue.close();"
+            ]
           }
         ]
       }
@@ -87,7 +94,7 @@
       "id": "page5",
       "speaker": "npc",
       "lines": [
-        "Yes) Excellent! Thanks! That'll make the Porygon happy, too."
+        "Excellent! Thanks! That'll make the Porygon happy, too."
       ],
       "input": {
         "type": "option",
@@ -96,7 +103,10 @@
           {
             "text": "Next",
             "value": "next",
-            "action": "q.dialogue.set_page('page6');"
+            "action": [
+              "q.run_command('execute as ' + q.player.username + ' run function sinnoh:triggers/itemlootgive');",
+              "q.dialogue.set_page('page6');"
+            ]
           }
         ]
       }
@@ -105,7 +115,47 @@
       "id": "page6",
       "speaker": "npc",
       "lines": [
-        "I suspect it ran away from those Team Galactic goons. Team Galactic's building bugs me so much, I can't sleep well. It's so bizarre, like a robot that's about to start moving."
+        "I suspect it ran away from those Team Galactic goons."
+      ],
+      "input": {
+        "type": "option",
+        "vertical": false,
+        "options": [
+          {
+            "text": "Next",
+            "value": "next",
+            "action": [
+              "q.dialogue.set_page('page7');"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "page7",
+      "speaker": "npc",
+      "lines": [
+        "Team Galactic's building bugs me so much, I can't sleep well."
+      ],
+      "input": {
+        "type": "option",
+        "vertical": false,
+        "options": [
+          {
+            "text": "Next",
+            "value": "next",
+            "action": [
+              "q.dialogue.set_page('page8');"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "page8",
+      "speaker": "npc",
+      "lines": [
+        "It's so bizarre, like a robot that's about to start moving."
       ],
       "input": {
         "type": "option",

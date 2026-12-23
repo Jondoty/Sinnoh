@@ -42,7 +42,7 @@
           {
             "text": "Next",
             "value": "next",
-            "action": "q.dialogue.set_page('page3');"
+            "action": "q.dialogue.set_page('page4');"
           }
         ]
       }
@@ -69,7 +69,25 @@
       "id": "page4",
       "speaker": "npc",
       "lines": [
-        "I've always relied on the old Coin Toss to make any decision. It gives me courage because I'm not accountable for my decisions."
+        "I've always relied on the old Coin Toss to make any decision."
+      ],
+      "input": {
+        "type": "option",
+        "vertical": false,
+        "options": [
+          {
+            "text": "Next",
+            "value": "next",
+            "action": "q.dialogue.set_page('page5');"
+          }
+        ]
+      }
+    },
+    {
+      "id": "page5",
+      "speaker": "npc",
+      "lines": [
+        "It gives me courage because I'm not accountable for my decisions."
       ],
       "input": {
         "type": "option",

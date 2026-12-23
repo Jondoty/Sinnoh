@@ -69,7 +69,7 @@
       "id": "page4",
       "speaker": "npc",
       "lines": [
-        "Do you know the item \\v0108ぁ\\x0000\\x0000? I found some. Would you like them?"
+        "I found some of these Berries, would you like them?"
       ],
       "input": {
         "type": "option",
@@ -78,7 +78,10 @@
           {
             "text": "Next",
             "value": "next",
-            "action": "q.dialogue.set_page('page5');"
+            "action": [
+              "q.run_command('execute as ' + q.player.username + ' run function sinnoh:triggers/itemlootgive');",
+              "q.dialogue.set_page('page5');"
+            ]
           }
         ]
       }
