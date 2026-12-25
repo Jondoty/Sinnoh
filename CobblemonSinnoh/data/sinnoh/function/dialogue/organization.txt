@@ -449,21 +449,718 @@
 #Dialogue 13 - Dawn in Jubilife
 #https://youtu.be/2FiDclUxLyc?t=3077 
 
+<Dawn> Hi, ' + q.player.username + '! Are you catching Pokémon?
+
+*if player has two or less Pokemon in party*
+<Dawn> ...Um... I think you'd feel a lot safer if you were to catch some more. 
+<Dawn> You know, like when you need to travel to faraway places.
+
+*if player has three or more Pokemon*
+<Dawn> Wow! You've already got several Pokémon with you! 
+<Dawn> At that pace, your Pokédex should be full in no time at all!
+
+#both continue to
+<Dawn> Oh, I know! Don't you think it's better to know more about Pokémon? 
+<Dawn> Sure it is! I know just the place. Come on! Don't be shy. Follow me!
+
+#Teleport Dawn out
+#Teleport to middle of city
+
+#Spawns Dawn and a Looker
+
+<Dawn> That man... What is he doing?
+<Dawn> Um...
+
+<Mysterious Man> ...How did you know? 
+<Mysterious Man> How did you unmask me as a member of the International Police?!
+
+<Dawn> Huh? What? I beg your pardon? I was just making conversation...
+
+<Shady Man> ...Heh. You claim you were only making conversation, do you? 
+<Shady Man> But, I know better not to believe that. 
+<Shady Man> No, no, no. You recognized right away that I was someone extraordinary. 
+<Shady Man> That is why you spoke to me, is it not? Your power of observation is fearsome! 
+<Shady Man> Quite admirable, you are!
+<Shady Man> Now that my cover has been blown, let me introduce myself. 
+<Shady Man> I am a globe-trotting elite of the International Police. 
+<Shady Man> My name... Ah, no, I shall inform you only of my code name. 
+<Looker> My code name, it is Looker. It is what they all call me. 
+<Looker> Incidentally, is the saying, “Don't be a thief!” familiar to you? [Yes or No]
+
+#Yes
+<Looker> Yes, that is correct. Taking what belongs to others is wrong.
+
+#No
+<Looker> No? You claim to not know it? How could that be? 
+<Looker> Perhaps your mama has said it, but you have forgotten it, like usual? 
+<Looker> Now listen, my friends. It is wrong to take what belongs to others.
+
+#Both continue to 
+
+<Looker> Unfortunately, there are apparently those who do not heed those words. 
+<Looker> In Sinnoh, in fact, there are criminals stealing the Pokémon of others. 
+<Looker> I have, therefore, been on the lookout for characters arousing my suspicion. 
+<Looker> I have a request. If you were to see me again, I ask that you not talk to me, for I am on duty. 
+<Looker> ...Actually, yes, yes, you may speak to me. You must. 
+<Looker> Not because I am lonely, no, no! You must inform me of bad guys! 
+<Looker> You must inform me of any happenings!
+
+#Looker tps out
+
+<Dawn> ...Working for the International Police must be hard.
+
+#tp player to camera view in front of the school
+
+<Dawn> ' + q.player.username + ', here it is. It's the Trainers' School. The name says it all!
+<Dawn> I saw your friend Barry go in earlier. 
+<Dawn> He could still be in there studying. 
+<Dawn> OK, bye now!
+
+#tp Dawn out
+
+
+
+#----------------------------------------------------------
+#Dialogue 14 - Barry in Trainer's School giving town map 
+
+<Barry>  Hey, ' + q.player.username + '! 
+<Barry> Did you come to study, too? I went ahead and memorized everything that was up on the blackboard. 
+<Barry> After all, it's the Trainer's job to avoid having their precious Pokémon hurt in battle, right? 
+<Barry> So, ' + q.player.username + ', what brings you? Huh? You've got something for me?
+
+<Player> ' + q.player.username + ' delivered the Parcel.
+
+<Barry> So, what is this...? Score! 
+<Barry> It's a Town Map! 
+<Barry> Huh?! Why are there two in here? 
+<Barry> I like it a lot, but I don't need two. 
+<Barry> Here, ' + q.player.username + ', you take one!
+#fuction sinnoh:spawn/townmap
+<Barry> Hmm... Well, according to the Town Map, I guess Oreburgh City is where I should be going next. 
+<Barry> There's a Gym, so it'd be perfect for raising the Pokémon I just caught. 
+<Barry> Well, I'm on the road to becoming the greatest Trainer of all time! See you around!
+
+#tp barry out
+
+
+#----------------------------------------------------------
+#Dialogue 15 - Jubilife pre-poketech
+#1:03:37
+
+<???> Oh, oh, oh? You call yourself a Pokémon Trainer? 
+<???> And yet you have no Pokétch? 
+<???> That is, Pokémon Watch, or Pokétch for short! Oh my, you are a rare case indeed!
+<Pokétch President> You see, I invented, and now manufacture, Pokétches. 
+<Pokétch President> Not only that, I'm now conducting the Pokétch promotional campaign! 
+<Pokétch President> All you have to do is find three clowns in Jubilife City. 
+<Pokétch President> If you can find them... I will gift you with a Pokétch!
+
+#Explanation, if talked to before coupons
+<Pokétch President> The three clowns will each ask you a skill-testing question. 
+<Pokétch President> The questions will all have to do with Pokémon. 
+<Pokétch President> After all, a Pokétch is a tool for Pokémon Trainers. 
+<Pokétch President> Collect a Coupon from each clown, then come see me, OK?
+
+#Once coupons are present
+<Pokétch President> OK, let me count your Coupons! 
+<Pokétch President> I'll use the Pokétch here... 
+<Pokétch President> One, two, three! Bravo! I say, bravo! 
+<Pokétch President> In return for these Coupons, I present you this Pokémon Watch, or Pokétch for short!
+
+#function sinnoh:spawn/poketch
+<Player> ' + q.player.username + ' received a Pokétch!
+
+<Pokétch President> You can add apps to your Pokétch to make it even more versatile! 
+<Pokétch President> Right click to use your apps, throw the Pokétche to switch apps, and find the apps that are right for you!
+
+
+#----------------------------------------------------------
+#Dialogue 16 - Route 203 Barry Battle
+#https://youtu.be/2FiDclUxLyc?t=4951
+
+
+
+#----------------------------------------------------------
+#Dialogue 17 - Oreburgh Mines Roark 
+2:05:00
+
+<Roark> OK, stand back and watch this. 
+<Roark> Using the hidden move Rock Smash, a boulder blocking your way...
+#runs rocksmash trigger of rock next to Roark
+<Roark> Fallen boulders need to be smashed so they're out of the way. 
+<Roark> If you could get the Badge from the Gym in town, you'd be able to do this too. 
+<Roark> Of course, you'd have to beat the Gym Leader first. That'd be me!
+
+#tps off
+
+
+#----------------------------------------------------------
+#Dialogue 18 - Oreburgh Barry after the first badge
+2:17:56
+
+<Player> Thud!!
+
+<Barry> Whoops! ' + q.player.username + '! 
+<Barry> You got the Gym Badge, huh? 
+<Barry> Eterna City is the next place with a Gym that gives away Badges, right?
+<Barry> So, yeah, I went to Route 207, but you can't go there without a Bicycle. 
+<Barry> I made my team battle and toughened them up, so it wasn't a waste.
+<Barry> So, I'm going back to Jubilife City. 
+<Barry> Next stop, the Eterna Gym Badge! 
+<Barry> Ten seconds before I dash! 
+<Barry> Nine... Bah! Who's got time to count?!
+
+#tp Barry out
+
+#----------------------------------------------------------
+#Dialogue 19 - Jubliife Looker after the first badge
+2:23:39
+
+<Looker> Ah, yes. I see that you have obtained it, a Pal Pad for yourself. 
+<Looker> I myself, a member of the International Police, the fighters of crime around the world, have one also. 
+<Looker> For it is what one must have to trade Pokémon with Trainers around the world. 
+<Looker> Take that Pal Pad to the Global Terminal for trading on an international level!
+<Looker> Anyway, there appears to be no one shady in this Jubilife City. 
+<Looker> I shall therefore take my investigation elsewhere. 
+<Looker> But, my friend, I suggest you remain vigilant for shady grown-ups!
+
+#tp Looker out
+
+#----------------------------------------------------------
+#Dialogue 20 - Jubilife Team Galactic first encounter
+2:25:40
+
+<Mystery Man> Now, now, now, now, now! 
+<Mystery Man> Professor Rowan, you must comply. 
+<Mystery Man> Hand over all your research findings. For free, naturally. Failure to comply will result in a painful time for your assistant.
+
+<Professor Rowan> Ah, ' + q.player.username + '. 
+<Professor Rowan> Well? How is the Pokédex progressing? 
+<Professor Rowan> Hm! That's Oreburgh's Gym Badge, I see. 
+<Professor Rowan> But hadn't I given you your first Pokémon only recently...? 
+<Professor Rowan> Perhaps being a Trainer is like second nature to you.
+
+<Mystery Man> Oh, professor of Pokémon, must you be so difficult? 
+<Mystery Man> We are speaking to you on business. 
+<Mystery Man> Because this is work for us. What we're saying is--we demand you comply with our demands.
+
+<Professor Rowan> Quiet, you lot! Why must you be such a nuisance? 
+<Professor Rowan> Let me list some lessons you still need to learn. 
+<Professor Rowan> #1: Don't loiter about for no good reason. 
+<Professor Rowan> #2: Don't interrupt others while they are attempting to converse. 
+<Professor Rowan> #3: If you don't get your way, don't raise your voice to be intimidating. 
+<Professor Rowan> #4: Don't think you've grown strong just because you're in a group. 
+<Professor Rowan> #5: What is with those outlandish outfits you have on?
+<Professor Rowan> My goodness... You call yourselves adults? 
+<Professor Rowan> You kids, don't grow up to be like these sorry specimens.
+
+<Mystery Man> Eeeeeh! You had to make this personal! 
+<Mystery Man> You have forced our hand into making a show of force! 
+<Mystery Man> We will make you regret insulting Team Galactic!
+
+<Professor Rowan> You kids, give these thugs a lesson in civility, please.
+
+<Dawn> ' + q.player.username + '! Let's battle together!
+
+
+#----------------------------------------------------------
+#Dialogue 21 - Jublifie after both grunts are defeated 
+#2:28:48
+
+<Grunt 1> You leave us no option. We will retreat for now. 
+<Grunt 1> We shall do so because Team Galactic is benevolent to all.
+
+#grunts tp out
+
+<Professor Rowan> That lot... They called themselves Team Galactic. 
+<Professor Rowan> When Pokémon evolve, they seem to release some type of energy... 
+<Professor Rowan> However, I believe that it's a mystic power far beyond our control. 
+<Professor Rowan> But Team Galactic seems to be studying that power's potential. 
+<Professor Rowan> They want to know if it can be used as energy for something...
+
+<Dawn> ' + q.player.username + ', did you know? 
+<Dawn> The professor studies the evolution of Pokémon, too. 
+<Dawn> According to his research, 90% of all Pokémon are somehow tied to evolution! 
+<Dawn> Well, maybe that's the reason those people tried to take the professor's research data by force. 
+<Dawn> That's really unforgivable!
+
+<Professor Rowan> It's all over, so you can  relax now. 
+<Professor Rowan> Still, thanks to you two, nothing came of that situation. 
+<Professor Rowan> I appreciate that. 
+<Professor Rowan> Incidentally, ' + q.player.username + '. Kudos to you for your battling skill. 
+<Professor Rowan> It got me thinking. Why don't you collect all the Gym Badges of Sinnoh? 
+<Professor Rowan> Doing so, you will be sure to encounter lots of Pokémon. 
+<Professor Rowan> That, of course, means your Pokédex pages will continuously fill up. 
+<Professor Rowan> In other words, it will be of great help to my research. 
+<Professor Rowan> That said, I've given you your first Pokémon and Pokédex as yours to keep. 
+<Professor Rowan> You're free to do with them as you wish. Take care now.
+
+#Rowan and Dawn tp out
+
+#skips fashion case give dialogue afterwards
+
+
+#----------------------------------------------------------
+#Dialogue 22 - Valley Windworks Exterior Grunt battle
+3:16:05 
+
+
+
+#----------------------------------------------------------
+#Dialogue 23 - Floaroma Meadow Grunts pre-battle
+3:18:16
+
+<Grunt 1> Enough arguing! Hand over that sweet Honey!
+<Grunt 2> Do as we say! Team Galactic will have that Honey! 
+<Grunt 2> We must have it to attract Pokémon in great numbers!
+<Grunt 1> Hey! This kid is a witness! What'll we do?
+<Grunt 2> We don't need the brat running off to get help... 
+<Grunt 2> The solution's simple! We ensure the brat stays quiet!
+
+
+
+#----------------------------------------------------------
+#Dialogue 24 - Floaroma Meadow post-two grunt battles 
+3:21:23
+
+<Grunt 1> This brat's tough! Like, really, really tough! 
+<Grunt 1> Tougher than I can put into words, and I know a lot of words! 
+<Grunt 1> We're done for here... Let's get back to the Valley Windworks.
+
+#tp grunts out
+
+<Honey Man> Oh, what's this thing? They seem to have forgotten it... 
+It's a Works Key... It must be for the Valley Windworks! 
+<Honey Man> It's of no use to me. You may as well have it.
+#playsound get_keyitem
+
+<Honey Man> Thank you! You surely saved me. 
+<Honey Man> Those goons were trying to rob me of my sweet, sweet Honey. 
+<Honey Man> They sure were weird, though. 
+<Honey Man> You saw how they were dressed. 
+<Honey Man> What they were saying didn't make a whole lot of sense, either. 
+<Honey Man> Oh! I need to thank you! This sweet, sweet Honey! 
+<Honey Man> Go on, take a whole lot!
+#function sinnoh:spawn/honey
+<Honey Man> Slather that Honey on a sweet-smelling tree. It might attract Pokémon.
+
+
+#----------------------------------------------------------
+#Dialogue 25 - Surprised grunt valley windworks 
+3:24:09
+
+<Grunt> What?! No way! You have the key? 
+<Grunt> Locking the door was meaningless! 
+<Grunt> I am the loser in this after all! 
+<Grunt> This is no time for self-pity! I've got to alert the Commander!
+
+#tp grunt out
+
+#----------------------------------------------------------
+#Dialogue 26 - Valley Windworks Team Galactic Mars post-battle
+
+<Mars> Oops! I messed that one up! 
+<Mars> That's all right, though. I quite enjoyed our battle.
+
+<Charon> My, my. Lose to a child, will you? 
+<Charon> But, no matter. We've collected plenty of electricity. 
+<Charon> With the power we obtained, we can do something quite spectacular. 
+<Charon> It seems quite obvious to me, Charon, the genius even the boss recognizes. 
+<Charon> Now, Mars, we should be going.
+
+<Mars> Will you shut it! The boss is the only person in the world who's allowed to order me around! 
+<Mars> You can keep quiet around me! You only joined us recently. 
+<Mars> Don't think you're important!
+<Mars> I guess it's time to say good-bye and leave for the time being!
+
+#tp Mars and Charon out
+
+<Windworks Scientist> Team Galactic... 
+<Windworks Scientist> They were saying they had to gather Pokémon and energy no matter what. 
+<Windworks Scientist> It was for creating a new universe, or so they claimed. 
+<Windworks Scientist> Nothing they said made any sort of sense to me. 
+<Windworks Scientist> I can't tell you how grateful I am for you saving me. 
+<Windworks Scientist> I can finally see my little daughter again!
+
+#tp little girl in
+
+<Little Girl> Papa! Yuck! Papa, you're stinky! 
+<Little Girl> Go shower now, stinky!
+
+<Windworks Scientist> Oh, sorry! Ahaha! They had me working nonstop!
+
+<Little Girl> Thank you, Trainer! 
+<Little Girl> You made those bad people go away! 
+<Little Girl> I think the balloon Pokémon will come visiting again!
+
+<Windworks Scientist> Oh, yes, a balloon Pokémon appears in front of the windworks. 
+<Windworks Scientist> It's always a certain day of the week, but I'm not sure which day. 
+<Windworks Scientist> Could its appearance have something to do with this windworks using wind-generated energy?
+
+#----------------------------------------------------------
+#Dialogue 27 - Looker after galactic clears 
+3:34:51
+
+<Looker> Ah, yes. It is you, yes. 
+<Looker> I have heard that the Team Galactic appeared at this power plant. 
+<Looker> I have, therefore, come running. So, the Team Galactic. 
+<Looker> Where are they? 
+<Looker> ... You have run them off, you say? 
+<Looker> You are a Trainer, but...? 
+<Looker> Very well! I shall go investigate inside!
+
+<Looker> Magnificent! Yes, it is! What you have said, it is all true! 
+<Looker> Superb! Though you are young, you are a Trainer through and through! 
+<Looker> Very well! I shall pursue the culprits! 
+<Looker> I have received tips that the Team Galactic hideout is in Eterna City. 
+<Looker> To there, I must be off!
+
+#Looker tps out
+
+#----------------------------------------------------------
+#Dialogue 28 - Eterna forest Cheryl
+3:51:09
+
+<Cheryl> Hello, my name's Cheryl. And you are...? 
+<Cheryl> OK, so your name is ' + q.player.username + '. 
+<Cheryl> I'm sincerely glad to meet you. 
+<Cheryl> ' + q.player.username + ', may I ask a big favor of you? 
+<Cheryl> I want to get through this forest, but I'm afraid of doing it alone. 
+<Cheryl> I've heard that there is a sinister group of people called Team Galactic about. 
+<Cheryl> I think there'd be safety in numbers. Please, may I go through with you? [Yes or No]
+
+#Yes 
+<Player> ' + q.player.username + ' decided to go with Cheryl!
+<Cheryl> I'll keep your Pokémon in perfect health.
+#Applies follower behavior to NPC
+
+#No
+<Cheryl> Oh? Are you going back? I'll wait here for you, then.
+
+#Eterna Forest following NPC says:
+There is an Old Chateau ahead. No one lives there now. They say it's haunted.
+
+
+#----------------------------------------------------------
+#Dialogue 29 - Eterna Forest Cheryl at the end
+4:07:25
+
+<Cheryl> Oh! There's the exit! I'm so relieved... 
+<Cheryl> We finally got here. I would've never been able to get through this by myself. 
+<Cheryl> Thank you so much, ' + q.player.username + '!
+<Cheryl> This is my token of appreciation. Please accept it!
+#give @s cobblemon:soothe_bell
+<Cheryl> I'm sure we'll meet again somewhere! Bye for now!
+
+
+
+#----------------------------------------------------------
+#Dialogue 30 - Roark upon first visiting the Underground
+4:20:26
+
+<Roark> Hey! ' + q.player.username + '! 
+<Roark> Is this maybe your first time here? 
+<Roark> Welcome to Sinnoh's Underground! 
+<Roark> Huh? Where is this, you ask? 
+<Roark> This is a giant underground network of passages underneath Sinnoh. 
+<Roark> Huh? What am I doing down in this expanse of a place? 
+<Roark> That's kind of hard to answer. 
+<Roark> I mean, you can do pretty much anything you want down here. 
+<Roark> For instance, you can dig up Treasure, Spheres, and get exclusive Pokemon in caverns. 
+<Roark> You can play with your friends down here, too. 
+<Roark> You should talk to the Underground Man in Eterna City. 
+<Roark> I have to get going now. I'll see you around!
+
+#tp Roark out
+
+
+#----------------------------------------------------------
+#Dialogue Dialogue 31 - Eterna City Barry and Cyrus
+4:43:12
+
+<Player> Thud!!
+
+<Barry> Hey, ' + q.player.username + '! You came to see the Pokémon statue, right? 
+<Barry> I'll take you there!
+
+#tps to the statue
+#spawns Cyrus
+
+<Barry> What the...
+
+<Cyrus> ...So, this is Eterna's Pokémon statue... 
+<Cyrus> Shaping our world are time and space in an intertwining spiral. 
+<Cyrus> Revered in Sinnoh are the Pokémon of time and space... 
+<Cyrus> Sinnoh's myth... Its truth needs investigation...
+<Cyrus> ...Pardon me. Stand aside.
+
+<Barry> Oh, hey! When we smacked together, a brilliant flash of inspiration came to me! 
+<Barry> An easy way to become a great Trainer! 
+<Barry> Yeah, that! All right. 
+<Barry> Listen close... Make certain all your attacks hit! 
+<Barry> Avoid enemy attacks for sure! 
+<Barry> You do that, you'd never lose! You'd be the invincible Trainer! 
+<Barry> Anyway, go check out the Pokémon statue. See you around!
+
+#tp Barry out
+
+
+
+
+#----------------------------------------------------------
+#Dialogue 32 - First meeting Cynthia outside of Galactic building 
+4:46:50
+#Need Dialogue31
+
+<???> Oh, that device you have... 
+<???> It is a Pokédex? 
+<???> Wow, it brings back some memories. 
+<???> Pardon me, but what's your name? 
+<???> ... OK, hello, ' + q.player.username + '. 
+<???> I'll be sure to remember that name! 
+<Cynthia> My name is Cynthia. I'm a Trainer just like you. 
+<Cynthia> I've been studying Pokémon mythology lately, just out of curiosity.
+<Cynthia> Here in Eterna City, there is a statue of an ancient Pokémon. 
+<Cynthia> Have you seen it already? 
+<Cynthia> According to myth, it was an extremely powerful Pokémon. 
+<Cynthia> Who knows? You may encounter something like it while you're traveling with your Pokédex. 
+<Cynthia> Oh, I know! Try using this. It should be helpful.
+#givetm cut @s
+#tag @s add Cut
+#playsound give_tm
+<Cynthia> Remember, the hidden move Cut can be used in the field. 
+<Cynthia> It will let you go places that were previously inaccessible to you. 
+<Cynthia> That's important for filling up your Pokédex, right? 
+<Cynthia> Then luck be with you, young Trainer! 
+<Cynthia> Oh, there's one last thing! 
+<Cynthia> Please give my regards to Prof. Rowan.
+
+#tp Cynthia out
+
+#----------------------------------------------------------
+#Dialogue 33 - Galactic Eterna Building
+4:48:51 
+
+#Looker as a Galacticm skin
+<Looker> Hello! It is me! Me! Hahaha! 
+<Looker> I have startled you, yes? I am, after all, an officer of the International Police. 
+<Looker> It is only natural that I be a master of disguise.
+
+#changes to regular Looker skin
+
+<Looker> ...Incidentally, you are a first-rate Trainer. 
+<Looker> Of that, I am very aware. I therefore think you will be OK, but I must warn you to be careful anyway. 
+<Looker> Now, I have been conducting my investigation into Team Galactic. 
+<Looker> But I have no clue as to who they are or what it is they wish to do. 
+<Looker> The minions, they appear ignorant of the intentions of their boss. 
+
+#skips
+#Also, a word of advice. This building, it has two stairs. One of them, a trap it must be. But the crooks of Team Galactic, they do not appear, how shall I say, smart. There should be an easy way to tell the stairs apart!
+
+
+
+#----------------------------------------------------------
+#Dialogue 34 - Eterna Galactic Jupiter ending dialogue 
+5:08:54
+
+#Opens with
+#Eh? Did you want something? How silly of me to even ask. You want to free the Pokémon. Fine! I, Jupiter, will deal with you.
+
+<Jupiter> Well, aren't you tough...? 
+<Jupiter> It's OK, though. Our official Pokémon- statue investigation is finished. 
+<Jupiter> Mars has collected energy from the Valley Windworks. 
+<Jupiter> We're pretty much finished here. 
+<Jupiter> I'll let you in on one little thing. 
+<Jupiter> Our boss is researching the myths of ancient Pokémon. 
+<Jupiter> With the power of mythical Pokémon, he will become the ruler of Sinnoh... 
+<Jupiter> I suggest you keep out of Team Galactic's affairs from now on. 
+<Jupiter> This is your last warning!
+
+#Jupiter tps out
+
+<Cycle Shop Owner> I got my Clefairy back, and it's all thanks to you! 
+<Cycle Shop Owner> But that Team Galactic... 
+<Cycle Shop Owner> They said, “Clefairy came from space. Hand it over!” 
+<Cycle Shop Owner> Their logic baffles me still. It's like they are from space! 
+<Cycle Shop Owner> Anyway, they're gone now. Thank you very much! 
+<Cycle Shop Owner> I can't thank you enough right now, but cruise by my Cycle Shop, OK?
+
+#tps out the oldman and the two Pokemon
+
+
+#----------------------------------------------------------
+#Dialogue 35 - Cynthia after the Galactic building clears 
+5:10:26
+
+<Cynthia> Oh, there you are! I was looking for you. 
+<Cynthia> I've got something nice. I wanted you to have this Pokémon Egg.
+<Cynthia> Will you accept it?
+<Cynthia> That's wonderful! The Pokémon inside the Egg is happy, too. 
+<Cynthia> I'm sure of it!
+#pokegive togepi level=5
+<Cynthia> I would be happy to know that it will help fill another page of your Pokédex. 
+<Cynthia> See you again!
+
+
+
+#----------------------------------------------------------
+#Dialogue 36 - Finding Mira in Wayward Cave
+5:58:00
+
+<Mira> I'm Mira...
+<Mira> I was catching Pokémon, and then I got lost... 
+<Mira> I'm so scared... Please! Please take me to the exit! [Yes or No]
+
+#No
+<Mira> Oh! ' + q.player.username + '... 
+<Mira> I waited... A long time...
+
+#Yes
+<Player> ' + q.player.username + ' decided to go with Mira!
+<Mira> I'll keep your Pokémon healthy all the time!
+#Apply follower behavior to Mira
+
+
+#----------------------------------------------------------
+#Dialogue 37 - Mira finding the exit
+6:21:36
+
+<Mira> Oh! There's the exit! 
+<Mira> I want to get tougher so I won't be such a scaredy-cat. 
+<Mira> ' + q.player.username + ', bye-bye! Thank you!
+
 
 #----------------------------------------------------------
 #Dialogue - 
 
 
-#----------------------------------------------------------
-#Dialogue - 
-
 
 #----------------------------------------------------------
 #Dialogue - 
 
 
+
 #----------------------------------------------------------
 #Dialogue - 
+
+
+
+#----------------------------------------------------------
+#Dialogue - 
+
+
+
+#----------------------------------------------------------
+#Dialogue - 
+
+
+
+#----------------------------------------------------------
+#Dialogue - 
+
+
+
+#----------------------------------------------------------
+#Dialogue - 
+
+
+
+#----------------------------------------------------------
+#Dialogue - 
+
+
+
+#----------------------------------------------------------
+#Dialogue - 
+
+
+
+#----------------------------------------------------------
+#Dialogue - 
+
+
+
+#----------------------------------------------------------
+#Dialogue - 
+
+
+
+#----------------------------------------------------------
+#Dialogue - 
+
+
+
+#----------------------------------------------------------
+#Dialogue - 
+
+
+
+#----------------------------------------------------------
+#Dialogue - 
+
+
+
+#----------------------------------------------------------
+#Dialogue - 
+
+
+
+#----------------------------------------------------------
+#Dialogue - 
+
+
+
+#----------------------------------------------------------
+#Dialogue - 
+
+
+
+#----------------------------------------------------------
+#Dialogue - 
+
+
+
+#----------------------------------------------------------
+#Dialogue - 
+
+
+
+#----------------------------------------------------------
+#Dialogue - 
+
+
+
+#----------------------------------------------------------
+#Dialogue - 
+
+
+
+#----------------------------------------------------------
+#Dialogue - 
+
+
+
+#----------------------------------------------------------
+#Dialogue - 
+
+
+
+#----------------------------------------------------------
+#Dialogue - 
+
+
+
+#----------------------------------------------------------
+#Dialogue - 
+
+
+
+#----------------------------------------------------------
+#Dialogue - 
+
+
+
+#----------------------------------------------------------
 
 
 
