@@ -1031,73 +1031,337 @@ There is an Old Chateau ahead. No one lives there now. They say it's haunted.
 
 
 #----------------------------------------------------------
-#Dialogue - 
+#Dialogue 38 - VS Seeker and Dowsing Machine Dialogue, skipped
+6:48:04
 
 
 
 #----------------------------------------------------------
-#Dialogue - 
+#Dialogue 39 - A Cyrus encounter in Mt. Coronet South
+6:59:23 
+
+<Cyrus> According to one theory, Mt. Coronet is where the Sinnoh region began.
+<Cyrus> ...In a newly created world... 
+<Cyrus> A world where only time flowed and space expanded... 
+<Cyrus> There should have been no strife.
+<Cyrus> But what became of that world? 
+<Cyrus> Because the human spirit is weak and incomplete, strife has spread... 
+<Cyrus> This world is being ruined by it... 
+<Cyrus> I find this state of affairs to be deplorable...
+
+#Cyrus tps out
 
 
 
 #----------------------------------------------------------
-#Dialogue - 
+#Dialogue 40 - Upon entering Hearthome City
+7:12:27
+
+#tp Beaunery and an idol in
+<???> Oh, thank goodness that you happened to be there! 
+<???> If it weren't for you, who knows how far away my BUNEARY could have run...
+<???> Baby Buneary, back into the Poké Ball you go!
+
+#tp out Buneary
+
+<Keira> I'm Keira! I'm a Pokémon Contest Judge. 
+<Keira> Be sure to drop by the Contest Hall so I can thank you properly!
+
+#tp Keira out
+
+
+#----------------------------------------------------------
+#Dialogue 41 - Hearthome Contest Hall
+7:40:10
+
+<Kiera> Wait! No! Really?! Johanna is your mom? 
+<Kiera> So you might be a Contest star?!
+
+<Mom> Oh, I don't know about that. 
+<Mom> I've never spoken to ' + q.player.username + ' about Contests. 
+<Mom> I'm surprised you two know each other, though.
+
+<Kiera> Oh, yes, that's right! I need to thank you for earlier. 
+<Kiera> Please take this Accessory.
+#playsound get_keyitem
+<Kiera> Put that Accessory on your Pokémon before a Contest. 
+<Kiera> It will lend a nice touch of sophistication and glamour. 
+<Kiera> I'm a Contest Judge, so come join us for a different kind of fun. 
+<Kiera> If you're unsure of yourself, we also offer practice sessions.
+<Kiera> OK, Johanna, I'll see you!
+
+#tp Kiera Out
+
+<Mom> Were you surprised to see me, ' + q.player.username + '? 
+<Mom> I got bored, so I came out to Hearthome for a little vacation. 
+<Mom> I'm just as surprised to see you here, my dear! 
+<Mom> But are you serious about entering Contests? 
+<Mom> Not dressed that way! When your Pokémon is all dressed up, you can't be dressed your usual way. 
+<Mom> Put this on for a little glamour.
+<Mom> I'm sure it will look good on you. 
+<Mom> After all, I chose it. Go enjoy the Contests, honey! 
+<Mom> Contests will give you a different look at the many charms of Pokémon. 
+<Mom> It should be an eye-opening experience for you. Bye now!
+
+#tp Mom out
 
 
 
 #----------------------------------------------------------
-#Dialogue - 
+#Dialogue 42 - Fantina in the Contest Hall
+7:42:16
+
+<???> Yes? I beg your pardon? 
+<???> Ah, oui, Contests you are here for? I hope very much you enjoy them. 
+<???> Incidentally, Fantina, the Gym Leader of Hearthome, is also a Contestant. 
+<???> She is, how do you say, très fantastique! 
+<Fantina> Fantina being myself, of course! 
+<Fantina> Mmm, let me see... You also seem to be très strong. 
+<Fantina> Enfin, so it shall be. I wait for you at the Gym!
+
+#tp Fantina out
+
+
+#----------------------------------------------------------
+#Dialogue 43 - Barry in Hearthome Gate Battle
+8:27:56 
+
+#Pre
+<Barry> Ta-daah! Kept me waiting again, ' + q.player.username + '! 
+<Barry> Let's see how much tougher you and I have gotten, right here and now! 
+<Barry> Hey, you're a Trainer now. You're expected to be ready for a battle. 
+<Barry> No whining! No waiting! Let's get the show started!
+
+#After
+<Barry> Waaah! What are you saying? I lost again?! 
+<Barry> It goes to show my surefire winning strategy doesn't work. 
+<Barry> Say, hey, ' + q.player.username + '. Remember what I told you before? 
+<Barry> Make sure all your attacks hit! Avoid every enemy attack! 
+<Barry> I thought that was a wicked strategy, but it doesn't work worth beans. 
+<Barry> I guess I have to grind it out and toughen up the team a bit at a time. 
+<Barry> Anyway! Where to next? The closest place is Solaceon Town, I think? 
+<Barry> That'll do! I'm off to Solaceon Town! 
+<Barry> See ya, ' + q.player.username + '! You'll be shocked by my growth the next time we meet!
+
+#tp Berry out
+
+#----------------------------------------------------------
+#Dialogue 44 - Soladeon Barry 
+8:52:08 
+
+<Barry> Yahoo!
+<Barry> Hey, ' + q.player.username + '! 
+<Barry> I got something cool. I'll show you as a special favor!
+<Barry> Huh? What the... What's this all about? 
+<Barry> ...I got some Seals, but I forgot to put them on. 
+<Barry> Oh, right. It's because I was at the ruins. The ruins here are cool. 
+<Barry> You have to check it out. I even found a Hidden Machine. 
+<Barry> It was Defog! Anyway, I'll battle you another time. See ya!
+
+#tp Barry out
+
+#----------------------------------------------------------
+#Dialogue 45 - Dawn and Wake outside of Veilstone Gym
+10:30:49
+
+<Dawn> ' + q.player.username + ', are you going to take the Gym challenge? 
+<Dawn> Gee, you keep getting tougher and tougher, don't you? 
+<Dawn> Me? Well, I went shopping at the department store, and... 
+<Dawn> I mean, well, of course I've been working on my Pokédex, but...
+
+#Wake spawns near gym entrance
+
+<???> The ring is my roiling sea. ♪ The towering waves shaped me. 
+<???> Crash! Crash! Crasher Wake! Crash! Crash! Crasher Wake! 
+<Crasher Wake> I'm the tidal wave of power to wash you away! 
+<Crasher Wake> Put out the fire, Crasher Wake! 
+<Crasher Wake> Run from electricity, Crasher Wake! 
+<Crasher Wake> Ah, ah, aaaah! The ring is my sea. ♪
+<Crasher Wake> Hello, friend and young lady! 
+<Crasher Wake> You're challenging the Gym Leader, are you? 
+<Crasher Wake> Let me tell you now, she's young, but she's a born genius. 
+<Crasher Wake> I tried training with her, and I was stunned by how tough she was!
+<Crasher Wake> Whoops! I'd better tell you who I am! 
+<Crasher Wake> I'm the triple-threat Gym Leader in Pokémon, wrestling, and song. 
+<Crasher Wake> I'm Crasher Wake of Pastoria Gym! We'll meet again!
+
+#tp Wake out
+<Dawn> ...
+<Dawn> So, uh, ' + q.player.username + '. Good luck on your Gym challenge.
+
+#Dawn tps out
+
+#----------------------------------------------------------
+#Dialogue 46 - Looker Game Corner
+10:33:03
+
+<Looker> Ah, it is you, yes. 
+<Looker> Examine, if you will, the reels. 
+<Looker> The Team Galactic logo, it is here. 
+<Looker> Further investigation is needed, and I am just the man to do it. 
+<Looker> Also, where the masses gather, so too does information. 
+<Looker> ...Ack. My streak is broken.
 
 
 
 #----------------------------------------------------------
-#Dialogue - 
+#Dialogue 47 - Dawn after beating Maylene
+10:54:47
+
+<Dawn> Hi, ' + q.player.username + '! 
+<Dawn> Please, can you help me? Some Team Galactic goons took my Pokédex away from me. 
+<Dawn> I need your help to get it back. 
+<Dawn> I'll be waiting in front of the warehouses. Please come!
+
+
+#----------------------------------------------------------
+#Dialogue 48 - Dawn and Veilstone Grunts guarding warehouse
+10:56:21 
+
+#Pre-battle
+<Dawn> Hi, ' + q.player.username + '! 
+<Dawn> Please, can you help me? Do you remember Team Galactic? 
+<Dawn> Those horrible people? They tried to steal Prof. Rowan's research results in Jubilife, remember? 
+<Dawn> I ran into them, and they took away my Pokédex. 
+<Dawn> Please, I need your help. Team up and battle with me!
+
+<Grunt 1> What? Now you've brought your buddy along so you can get your Pokédex back? 
+<Grunt 1> We'll be just as happy to send both of you crying home to your mommies!
+<Grunt 2> You're trying to get the Pokédex back from us? 
+<Grunt 2> Not when we, Team Galactic, can make so much better use of it! 
+<Grunt 2> But, OK, guarding the warehouse does get boring! 
+<Grunt 2> We'll take you on two-on-two!
+
+<Dawn> You and your Pokémon together with me and my Pokémon... 
+<Dawn> United like this, our dream team has no chance of losing! 
+<Dawn> I'm not letting those bad people get away with their dirty deeds!
+
+
+
+#Post-battle
+<Grunt 1> Aww, that stinks! Our Pokémon are chumps! 
+<Grunt 1> We should get new ones from headquarters. Humph! 
+<Grunt 1> Who cares about some Pokédex anyway? 
+<Grunt 1> Team Galactic's going to own all the Pokémon in the world... No, in the universe!
+<Grunt 1> There! Take it! Take your Pokédex!
+<Grunt 2> Those things we had in the warehouse've already been moved to Pastoria City anyway... 
+<Grunt 2> So, we'll say “You'll get yours!” And run like the grunts we are.
+
+#tp grunts out
+
+<Dawn> What's going on? 
+<Dawn> Why is Team Galactic out in the streets like they own the place?
+<Dawn> ' + q.player.username + ', thank you, sincerely. 
+<Dawn> I would've been lost without my Pokédex. 
+<Dawn> It's indispensable for helping Prof. Rowan with his studies. 
+<Dawn> So, ' + q.player.username + ', what are you going to do now? 
+<Dawn> I'm thinking of going to the Pokémon Mansion on Route 212. 
+<Dawn> I hear they show rare Pokémon to visitors there.
+
+#tp Looker in
+
+<Looker> Have no fear, I have come running. 
+<Looker> I heard of children feuding with the Team Galactic. 
+<Looker> It turns out, of course, to be you.
+
+<Dawn> Oh... It's that funny man from Jubilife...
+
+<Looker> You insult me to my face? How very uncouth of you.
+
+<Dawn> I'm terribly sorry. Team Galactic took my Pokédex, so I was very irritated... 
+<Dawn> I just blurted it out... 
+<Dawn> ...I should be going now. 
+<Dawn> Be wary of Team Galactic.
+
+#tp Dawn out
+
+<Looker> It is of no matter. 
+<Looker> Of more interest is the criminal behavior of the Team Galactic. 
+<Looker> They attempt to steal the belongings of a child? 
+<Looker> The scale of their criminality, it seems rather minuscule. 
+<Looker> The triviality of their action makes them more sinister, perhaps. 
+<Looker> Their warehouse needs investigation. 
+<Looker> Come with me, and we'll take a look!
+
+#tp Looker out
+
+#tp player into warehouse
+
+#tp a generic Looker in
+
+<Looker> Hmm... A key is necessary for us to go on. 
+<Looker> For the time being, we cannot give chase to those who run away.
+<Looker> Ah, this Hidden Machine... 
+<Looker> It is of the hidden move Fly. 
+<Looker> ' + q.player.username + ', this, you should be keeping. 
+<Looker> It will not do to leave this item here to be used by the Team Galactic.
+<Looker> So, we did not learn very much from this exercise... 
+<Looker> No matter. What concerns me is what I have overheard in the Game Corner. 
+<Looker> The Team Galactic has transported  something to Pastoria City. 
+<Looker> What they are up to, I do not know, but I have bad feelings about it.
+
+#Looker leaves when the player teleports out
+
+
+#----------------------------------------------------------
+#Dialogue 49 - Hotel Grand Lake lost key girl, tracks if door is open or not
+11:35:31
+
+
 
 
 
 #----------------------------------------------------------
-#Dialogue - 
+#Dialogue 50 - Pastoria Barry outside the gym battle
+13:27:26
 
+#Pre-battle
+<Barry> Whoops! 
+<Barry> Hehehe! I'm not always going to plow into you every time we meet! 
+<Barry> So how is it going, ' + q.player.username + '? 
+<Barry> Buffing up your Pokémon, eh? 
+<Barry> I'll test you and your Pokémon out to see how buff and tough you are!
 
+#Post-battle
+<Barry> Heh, yeah, maybe you did get a bit tougher since last time. 
+<Barry> That even shocked me a bit, so yeah, I got beat 'cause I was careless. 
+<Barry> Oh, yeah, I joined Mr. Wake as an apprentice! 
+<Barry> Like, I want my own theme song!
 
-#----------------------------------------------------------
-#Dialogue - 
-
-
-
-#----------------------------------------------------------
-#Dialogue - 
-
-
-
-#----------------------------------------------------------
-#Dialogue - 
-
-
-
-#----------------------------------------------------------
-#Dialogue - 
-
+#tp Barry out
 
 
 #----------------------------------------------------------
-#Dialogue - 
+#Dialogue 51 - Barry and Wake after beating gym
+13:48:40
 
+#Barry tps in
+<Barry> Oh, hey! You got the Gym Badge here, huh? 
+<Barry> What'd I tell you? Mr. Wake--I mean, the master--is pretty awesome, hey?
 
+#Wake tps out
+<Wake> What's this racket, then? 
+<Wake> Oh, it's you two.
 
-#----------------------------------------------------------
-#Dialogue - 
+<Barry> Oh, Master!
 
+<Wake> ...Listen, kid. I know your father. I won't deny that. 
+<Wake> But I don't recall ever taking you on as an apprentice. Not in the least.
+<Wake> Besides, you two don't need me. 
+<Wake> You can become strong on your own without being my apprentice.
 
+<Barry> It doesn't matter. I made you my master! 
+<Barry> I decided! But forget that! 
+<Barry> There's trouble brewing! 
+<Barry> There's a Team Galactic goon in front  of the Observatory Gate. 
+<Barry> He said something about using a bomb!
 
-#----------------------------------------------------------
-#Dialogue - 
+<Wake> WHAAAAT?! 
+<Wake> No one messes with Pastoria! Not on my watch!
 
+#Wake tps out
 
-
-#----------------------------------------------------------
-#Dialogue - 
-
+<Barry? ey! Master! Wait!
 
 
 #----------------------------------------------------------
