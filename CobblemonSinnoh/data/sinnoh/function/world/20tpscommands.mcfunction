@@ -13,16 +13,16 @@ execute if entity @p[x=1174,y=213,z=873,distance=..50] as @e[x=1174,y=213,z=873,
 #Ambient World Particles
 
 #R212 Rainy section
-execute as @a[x=1025,y=0,z=-335,dx=812,dy=260,dz=259] at @s run particle minecraft:rain ~ ~ ~ 20 20 20 1 1000 normal
+execute as @a[x=1025,y=64,z=-335,dx=812,dy=260,dz=259] at @s run particle minecraft:rain ~ ~ ~ 20 20 20 1 1000 normal
 
 #R216, Acuity Lakefront
-execute as @a[x=457,y=0,z=-3023,dx=654,dy=260,dz=389] at @s run particle minecraft:snowflake ~20 ~15 ~20 40 10 40 0 100 force @s
+execute as @a[x=457,y=76,z=-3023,dx=654,dy=260,dz=389] at @s run particle minecraft:snowflake ~20 ~15 ~20 40 10 40 0 100 force @s
 execute as @a[x=553,y=59,z=-3868,dx=313,dy=260,dz=143] at @s run particle minecraft:snowflake ~20 ~15 ~20 40 10 40 0 100 force @s
 execute as @a[x=553,y=76,z=-4157,dx=313,dy=262,dz=288] at @s run particle minecraft:snowflake ~20 ~15 ~20 40 10 40 0 100 force @s
 
 #R217, heavy snow
-execute as @a[x=457,y=0,z=-3724,dx=301,dy=260,dz=700] at @s run particle minecraft:snowflake ~20 ~15 ~20 40 10 40 0 100 force @s
-execute as @a[x=457,y=0,z=-3724,dx=301,dy=260,dz=700] at @s run particle minecraft:white_ash ~ ~ ~ 15 15 15 1 500 normal
+execute as @a[x=457,y=76,z=-3724,dx=301,dy=260,dz=700] at @s run particle minecraft:snowflake ~20 ~15 ~20 40 10 40 0 100 force @s
+execute as @a[x=457,y=76,z=-3724,dx=301,dy=260,dz=700] at @s run particle minecraft:white_ash ~ ~ ~ 15 15 15 1 500 normal
 
 #Snowpoint City
 execute as @a[x=867,y=72,z=-4157,dx=276,dy=260,dz=445] at @s run particle minecraft:snowflake ~20 ~15 ~20 40 10 40 0 25 force @s
