@@ -5,7 +5,7 @@
     {
       "aspects": [],
       "poser": "cobblemon:standard",
-      "model": "cobblemon:trainer.geo",
+      "model": "cobblemon:medium.geo",
       "texture": "cobblemon:textures/npcs/twin.png",
       "layers": []
     },
