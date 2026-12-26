@@ -107,7 +107,9 @@ execute as @s[x=-375,y=90,z=-1313,distance=..5] store result score @s Temp run t
 execute as @s[x=-375,y=90,z=-1313,distance=..5,scores={Temp=0}] run opendialogue floaroma_beauty3_interaction @s
 execute as @s[x=-375,y=90,z=-1313,distance=..5,scores={Temp=1..}] run opendialogue floaroma_beauty3_gracidea @s
 
-
+#Loto ID
+execute as @s[x=-409,y=18,z=-803,distance=..6,tag=LotoIDCooldown] run opendialogue lotoid_cooldown @s
+execute as @s[x=-409,y=18,z=-803,distance=..6,tag=!LotoIDCooldown] run opendialogue lotoid_interaction @s
 
 
 

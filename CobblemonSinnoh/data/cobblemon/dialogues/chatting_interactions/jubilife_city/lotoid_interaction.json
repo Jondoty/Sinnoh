@@ -1,0 +1,132 @@
+{
+    "speakers": {
+        "npc": {
+            "name": "Felicity",
+            "face": {
+                "type": "artificial",
+                "modelType": "npc",
+                "identifier": "cobblemon:lass",
+                "isLeftSide": true
+            }
+        }
+    },
+    "pages": [
+        {
+            "id": "greeting",
+            "speaker": "npc",
+            "lines": [
+                "This is the Pokémon Lottery Corner. I'm Felicity, your attendant today."
+            ],
+            "input": {
+                "type": "option",
+                "vertical": false,
+                "options": [
+                    {
+                        "text": "Next",
+                        "value": "next",
+                        "action": "q.dialogue.set_page('page2');"
+                    }
+                ]
+            }
+        },
+        {
+            "id": "page2",
+            "speaker": "npc",
+            "lines": [
+                "If your drawn number matches the ID No. of any of your Pokémon, you could win fabulous gifts."
+            ],
+            "input": {
+                "type": "option",
+                "vertical": false,
+                "options": [
+                    {
+                        "text": "Next",
+                        "value": "next",
+                        "action": "q.dialogue.set_page('page3');"
+                    }
+                ]
+            }
+        },
+    {
+      "id": "page3",
+      "speaker": "npc",
+      "lines": [
+        "Would you like to check today's lucky number?"
+      ],
+      "input": {
+        "type": "option",
+        "vertical": false,
+        "options": [
+          {
+            "text": "Yes",
+            "value": "yes",
+            "action": "q.dialogue.set_page('page4');"
+          },
+          {
+            "text": "No",
+            "value": "no",
+            "action": "q.dialogue.set_page('nothanks');"
+          }
+        ]
+      }
+    },
+    
+        {
+            "id": "page4",
+            "speaker": "npc",
+            "lines": [
+                "First, I'll look up today's Pokémon Lottery Corner lucky number. ..."
+            ],
+            "input": {
+                "type": "option",
+                "vertical": false,
+                "options": [
+                    {
+                        "text": "Next",
+                        "value": "next",
+                        "action": [
+                            "q.run_command('tag ' + q.player.username + ' add LotoIDCooldown');",
+                            "q.run_command('scoreboard players set @e[x=1385,y=61,z=-1662,dx=2,dy=4] rng 0');",
+                            "q.run_command('scoreboard players add @e[x=1385,y=61,z=-1662,dx=2,dy=4,sort=random,limit=1] rng 1');",
+                            "q.run_command('scoreboard players add @e[x=1385,y=61,z=-1662,dx=2,dy=4,sort=random,limit=1] rng 2');",
+                            "q.run_command('scoreboard players add @e[x=1385,y=61,z=-1662,dx=2,dy=4,sort=random,limit=1] rng 4');",
+                            "q.run_command('scoreboard players add @e[x=1385,y=61,z=-1662,dx=2,dy=4,sort=random,limit=1] rng 8');",
+                            "q.run_command('scoreboard players add @e[x=1385,y=61,z=-1662,dx=2,dy=4,sort=random,limit=1] rng 16');",
+                            "q.run_command('scoreboard players add @e[x=1385,y=61,z=-1662,dx=2,dy=4,sort=random,limit=1] rng 32');",
+                            "q.run_command('scoreboard players add @e[x=1385,y=61,z=-1662,dx=2,dy=4,sort=random,limit=1] rng 64');",
+                            "q.run_command('execute as ' + q.player.username + ' run scoreboard players operation @s rng = @e[x=1385,y=61,z=-1662,dy=3,type=armor_stand] rng');",
+
+                            "q.run_command('execute as ' + q.player.username + ' if entity @s[scores={rng=..40}] run opendialogue lotoid_nothing @s');",
+                            "q.run_command('execute as ' + q.player.username + ' if entity @s[scores={rng=41..44}] run opendialogue lotoid_masterball @s');",
+                            "q.run_command('execute as ' + q.player.username + ' if entity @s[scores={rng=45..54}] run opendialogue lotoid_maxrevive @s');",
+                            "q.run_command('execute as ' + q.player.username + ' if entity @s[scores={rng=55..74}] run opendialogue lotoid_expshare @s');",
+                            "q.run_command('execute as ' + q.player.username + ' if entity @s[scores={rng=75..99}] run opendialogue lotoid_ppup @s');",
+                            "q.run_command('execute as ' + q.player.username + ' if entity @s[scores={rng=100..}] run opendialogue lotoid_ultraball @s');"
+                        ]
+                    }
+                ]
+            }
+        },
+
+        {
+            "id": "nothanks",
+            "speaker": "npc",
+            "lines": [
+                "We look forward to seeing you again soon!"
+            ],
+            "input": {
+                "type": "option",
+                "vertical": false,
+                "options": [
+                    {
+                        "text": "Close",
+                        "value": "close",
+                        "action": [
+                            "q.dialogue.close();"
+                        ]
+                    }
+                ]
+            }
+        }
+    ]
+}
