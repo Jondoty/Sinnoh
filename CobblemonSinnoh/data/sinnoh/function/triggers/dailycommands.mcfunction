@@ -18,6 +18,7 @@ execute as @e[x=1389,y=62,z=-1662,dy=3,type=armor_stand,scores={WeekdayTrack=7}]
 
 
 #Removes item give tags, allowing daily use
+tag @s add MassageCooldown
 tag @s remove LotoIDCooldown
 tag @s remove ItemLoot80
 tag @s remove ItemLoot207
