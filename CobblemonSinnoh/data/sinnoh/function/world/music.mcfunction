@@ -15,7 +15,10 @@ execute unless entity @e[x=1389,y=62,z=-1662,dy=3,type=armor_stand,scores={DayTi
 #Entity/Item-based music
 
 
-
+#Riding a Bicycle
+execute as @s[nbt={Inventory:[{Slot:103b,components:{"minecraft:custom_name":'{"extra":[{"color":"red","italic":false,"text":"Bicycle"}],"text":""}'}}]}] run playsound bicycle record @s[scores={MusicCooldown=0,BattleStart=0,BattleEnd=0}] ~ ~ ~ 1 1 1
+execute as @s[nbt={Inventory:[{Slot:103b,components:{"minecraft:custom_name":'{"extra":[{"color":"red","italic":false,"text":"Bicycle"}],"text":""}'}}]}] run tag @s add CyclingMusic
+execute as @s[nbt={Inventory:[{Slot:103b,components:{"minecraft:custom_name":'{"extra":[{"color":"red","italic":false,"text":"Bicycle"}],"text":""}'}}]}] run scoreboard players set @s[scores={MusicCooldown=0,BattleStart=0,BattleEnd=0}] MusicCooldown 212
 
 
 
