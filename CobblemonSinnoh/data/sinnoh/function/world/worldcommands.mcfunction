@@ -167,6 +167,15 @@ execute as @a[x=-1348,y=-64,z=349,dx=1526,dy=383,dz=1399] run effect give @s min
 execute as @a[x=-1348,y=-100,z=349,dx=1526,dy=40,dz=1399] run tp @s -424.26 206.93 1353.95 538.50 17.55
 
 
+#Player on R212 mud, roll for sinking in mod
+execute as @a[x=1496,y=63,z=-310,dx=357,dy=5,dz=200] at @s if block ~ ~-1 ~ minecraft:muddy_mangrove_roots run scoreboard players operation @s steps += @s sprint
+execute as @a[x=1496,y=63,z=-310,dx=357,dy=5,dz=200] at @s if block ~ ~-1 ~ minecraft:muddy_mangrove_roots run scoreboard players set @s sprint 0
+execute as @a[x=1496,y=63,z=-310,dx=357,dy=5,dz=200,scores={steps=1000..}] at @s if block ~ ~-1 ~ minecraft:muddy_mangrove_roots run scoreboard players set @e[x=1385,y=61,z=-1662,dx=2,dy=4] rng 0
+execute as @a[x=1496,y=63,z=-310,dx=357,dy=5,dz=200,scores={steps=1000..}] at @s if block ~ ~-1 ~ minecraft:muddy_mangrove_roots run scoreboard players add @e[x=1385,y=61,z=-1662,dx=2,dy=4,sort=random,limit=1] rng 1
+execute as @a[x=1496,y=63,z=-310,dx=357,dy=5,dz=200,scores={steps=1000..}] at @s if block ~ ~-1 ~ minecraft:muddy_mangrove_roots run scoreboard players add @e[x=1385,y=61,z=-1662,dx=2,dy=4,sort=random,limit=1] rng 2
+execute as @a[x=1496,y=63,z=-310,dx=357,dy=5,dz=200,scores={steps=1000..}] at @s if block ~ ~-1 ~ minecraft:muddy_mangrove_roots run scoreboard players operation @s rng = @e[x=1385,y=61,z=-1662,dy=3,type=armor_stand] rng
+execute as @a[x=1496,y=63,z=-310,dx=357,dy=5,dz=200,scores={steps=1000..,rng=3}] at @s if block ~ ~-1 ~ minecraft:muddy_mangrove_roots run tp @s ~ ~-1 ~
+execute as @a[x=1496,y=63,z=-310,dx=357,dy=5,dz=200,scores={steps=1000..}] at @s if block ~ ~-1 ~ minecraft:muddy_mangrove_roots run scoreboard players set @s steps 0
 
 
 
