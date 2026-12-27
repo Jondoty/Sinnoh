@@ -47,4 +47,9 @@ execute if entity @a[x=27,y=90,z=-1317,distance=..50] if entity @e[x=27,y=90,z=-
 execute if entity @a[x=27,y=90,z=-1317,distance=..50] if entity @e[x=27,y=90,z=-1317,dy=3,type=cobblemon:pokemon,nbt={Pokemon:{Species:"cobblemon:drifloon"}}] unless entity @e[x=1389,y=62,z=-1662,dy=3,type=armor_stand,scores={WeekdayTrack=5}] run tp @e[x=27,y=90,z=-1317,dy=3,type=cobblemon:pokemon,nbt={Pokemon:{Species:"cobblemon:drifloon"}}] 10000000 -50000 -10000000
 
 
+#Returns player to lobby of Sunnyshore Gym if fallen
+execute as @a[x=3360,y=-7,z=-832,dx=79,dy=50,dz=263] at @s if block ~ ~-1 ~ minecraft:black_stained_glass run tp @s 3395 7 -586
+execute as @a[x=3360,y=-7,z=-832,dx=79,dy=50,dz=263] at @s if block ~ ~-1 ~ minecraft:black_concrete run tp @s 3401 7 -754
+
+
 #
