@@ -60,7 +60,10 @@
           {
             "text": "Next",
             "value": "next",
-            "action": "q.dialogue.set_page('page4');"
+            "action": [
+              "q.run_command('execute as ' + q.player.username + ' run function sinnoh:triggers/itemlootgive');",
+              "q.dialogue.set_page('page4');"
+            ]
           }
         ]
       }
@@ -87,7 +90,25 @@
       "id": "page5",
       "speaker": "npc",
       "lines": [
-        "Well, the move Skill Swap exchanges the user's ability with that of its target Pokémon. How you use Skill Swap is a measure of your expertise as a Trainer."
+        "Well, the move Skill Swap exchanges the user's ability with that of its target Pokémon. "
+      ],
+      "input": {
+        "type": "option",
+        "vertical": false,
+        "options": [
+          {
+            "text": "Next",
+            "value": "next",
+            "action": "q.dialogue.set_page('page6');"
+          }
+        ]
+      }
+    },
+    {
+      "id": "page6",
+      "speaker": "npc",
+      "lines": [
+        "How you use Skill Swap is a measure of your expertise as a Trainer."
       ],
       "input": {
         "type": "option",

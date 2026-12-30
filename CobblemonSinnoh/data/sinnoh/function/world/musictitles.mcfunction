@@ -147,7 +147,7 @@ execute as @s[x=2552,y=-3,z=-4173,dx=377,dy=61,dz=514] run tag @s add Indoors
 
 #Trophy Garden
 execute as @s[x=1187,y=59,z=-844,dx=93,dy=256,dz=165] unless entity @s[scores={Location=92}] run title @s actionbar {"text":"Trophy Garden"}
-execute as @s[x=1187,y=59,z=-844,dx=93,dy=256,dz=165] unless entity @s[scores={Location=92}] unless entity @s[tag=Cycling] run function sinnoh:triggers/stopsound
+execute as @s[x=1187,y=59,z=-844,dx=93,dy=256,dz=165] unless entity @s[scores={Location=31}] unless entity @s[scores={Location=92}] unless entity @s[tag=Cycling] run function sinnoh:triggers/stopsound
 execute as @s[x=1187,y=59,z=-844,dx=93,dy=256,dz=165] unless entity @s[scores={Location=92}] run scoreboard players set @s Location 92
 execute as @s[x=1187,y=59,z=-844,dx=93,dy=256,dz=165] run tag @s add Indoors
 
@@ -440,7 +440,7 @@ execute as @s[x=1025,y=0,z=-335,dx=812,dy=260,dz=259,tag=!Indoors] unless entity
 
 #Route 212 (north)
 execute as @s[x=1075,y=0,z=-871,dx=231,dy=260,dz=535,tag=!Indoors] unless entity @s[scores={Location=31}] run title @s actionbar {"text":"Route 212"}
-execute as @s[x=1075,y=0,z=-871,dx=231,dy=260,dz=535,tag=!Indoors] unless entity @s[scores={Location=31}] unless entity @s[tag=Cycling] run function sinnoh:triggers/stopsound
+execute as @s[x=1075,y=0,z=-871,dx=231,dy=260,dz=535,tag=!Indoors] unless entity @s[scores={Location=92}] unless entity @s[scores={Location=31}] unless entity @s[tag=Cycling] run function sinnoh:triggers/stopsound
 execute as @s[x=1075,y=0,z=-871,dx=231,dy=260,dz=535,tag=!Indoors] unless entity @s[scores={Location=31}] run scoreboard players set @s Location 31
 
 #Route 213

@@ -1,7 +1,7 @@
 {
   "speakers": {
     "npc": {
-      "name": "     ",
+      "name": "Riley",
       "face": {
         "type": "artificial",
         "modelType": "npc",
@@ -17,7 +17,7 @@
       "lines": [
         {
           "type": "expression",
-          "expression": "'...You are? OK, you're ' + q.player.username + '.';"
+          "expression": "'...You are? OK, you are ' + q.player.username + '.';"
         }
       ],
       "input": {
@@ -63,7 +63,10 @@
           {
             "text": "Next",
             "value": "next",
-            "action": "q.dialogue.set_page('page4');"
+            "action": [
+              "q.run_command('execute as ' + q.player.username + ' run function sinnoh:triggers/itemlootgive');",
+              "q.dialogue.set_page('page4');"
+            ]
           }
         ]
       }
@@ -72,7 +75,7 @@
       "id": "page4",
       "speaker": "npc",
       "lines": [
-        "That Hidden Machine contains the move Strength. To use it out of battle, you need the Mine Badge from Canalave Gym."
+        "That Hidden Machine contains the move Strength."
       ],
       "input": {
         "type": "option",
@@ -81,13 +84,31 @@
           {
             "text": "Next",
             "value": "next",
-            "action": "q.dialogue.set_page('page5');"
+            "action": "q.dialogue.set_page('page6');"
           }
         ]
       }
     },
     {
       "id": "page5",
+      "speaker": "npc",
+      "lines": [
+        "To use it out of battle, you need the Mine Badge from Canalave Gym."
+      ],
+      "input": {
+        "type": "option",
+        "vertical": false,
+        "options": [
+          {
+            "text": "Next",
+            "value": "next",
+            "action": "q.dialogue.set_page('page6');"
+          }
+        ]
+      }
+    },
+    {
+      "id": "page6",
       "speaker": "npc",
       "lines": [
         "I'll be training inside. You can join me if you'd like."
@@ -100,6 +121,8 @@
             "text": "Close",
             "value": "close",
             "action": [
+              "q.run_command('particle cloud -559 118 -3033 1 1 1 0.15 300');",
+              "q.run_command('tp @e[type=cobblemon:npc,x=-559,y=118,z=-3033,distance=..3] 10000000 -50000 -10000000');",
               "q.dialogue.close();"
             ]
           }

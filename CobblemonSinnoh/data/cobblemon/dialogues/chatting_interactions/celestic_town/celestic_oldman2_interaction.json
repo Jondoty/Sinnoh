@@ -76,8 +76,13 @@
         "vertical": false,
         "options": [
           {
-            "text": "Next",
-            "value": "next",
+            "text": "Yes",
+            "value": "yes",
+            "action": "q.dialogue.set_page('page6');"
+          },
+          {
+            "text": "No",
+            "value": "no",
             "action": "q.dialogue.set_page('page5');"
           }
         ]
@@ -87,16 +92,18 @@
       "id": "page5",
       "speaker": "npc",
       "lines": [
-        "No) Hahaha! Well, of course you wouldn't. It's a tale from so long ago. It's no wonder you weren't interested."
+        "Hahaha! Well, of course you wouldn't. It's a tale from so long ago. It's no wonder you weren't interested."
       ],
       "input": {
         "type": "option",
         "vertical": false,
         "options": [
           {
-            "text": "Next",
-            "value": "next",
-            "action": "q.dialogue.set_page('page6');"
+            "text": "Close",
+            "value": "close",
+            "action": [
+              "q.dialogue.close();"
+            ]
           }
         ]
       }
@@ -105,7 +112,61 @@
       "id": "page6",
       "speaker": "npc",
       "lines": [
-        "Yes) Mesprit is the legendary Pokémon that symbolizes the emotions. Beside it are also Uxie, “The Being of Knowledge,” and Azelf, “The Being of Willpower.” These three Pokémon are said to have strong and compassionate spirits. The power of their spirits maintains the natural balance of Sinnoh."
+        "Mesprit is the legendary Pokémon that symbolizes the emotions."
+      ],
+      "input": {
+        "type": "option",
+        "vertical": false,
+        "options": [
+          {
+            "text": "Next",
+            "value": "next",
+            "action": "q.dialogue.set_page('page7');"
+          }
+        ]
+      }
+    },
+    {
+      "id": "page7",
+      "speaker": "npc",
+      "lines": [
+        "Beside it are also Uxie, “The Being of Knowledge,” and Azelf, “The Being of Willpower.”"
+      ],
+      "input": {
+        "type": "option",
+        "vertical": false,
+        "options": [
+          {
+            "text": "Next",
+            "value": "next",
+            "action": "q.dialogue.set_page('page8');"
+          }
+        ]
+      }
+    },
+    {
+      "id": "page8",
+      "speaker": "npc",
+      "lines": [
+        "These three Pokémon are said to have strong and compassionate spirits."
+      ],
+      "input": {
+        "type": "option",
+        "vertical": false,
+        "options": [
+          {
+            "text": "Next",
+            "value": "next",
+            "action": "q.dialogue.set_page('page9');"
+          }
+        ]
+      }
+    },
+    {
+      "id": "page9",
+      "speaker": "npc",
+      "lines": [
+        "The power of their spirits maintains the natural balance of Sinnoh."
       ],
       "input": {
         "type": "option",

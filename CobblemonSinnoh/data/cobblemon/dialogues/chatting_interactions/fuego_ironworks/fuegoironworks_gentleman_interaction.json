@@ -1,7 +1,7 @@
 {
   "speakers": {
     "npc": {
-      "name": "     ",
+      "name": "Mr. Fuego",
       "face": {
         "type": "artificial",
         "modelType": "npc",
@@ -78,7 +78,10 @@
           {
             "text": "Next",
             "value": "next",
-            "action": "q.dialogue.set_page('page5');"
+            "action": [
+              "q.run_command('execute as ' + q.player.username + ' run function sinnoh:triggers/itemlootgive');",
+              "q.dialogue.set_page('page5');"
+            ]
           }
         ]
       }
@@ -87,7 +90,27 @@
       "id": "page5",
       "speaker": "npc",
       "lines": [
-        "My ironworks makes iron by removing impurities from iron ore. In the process, we find a variety of colored Shards. If you'd like, we can trade Star Pieces for these Shards."
+        "My ironworks makes iron by removing impurities from iron ore."
+      ],
+      "input": {
+        "type": "option",
+        "vertical": false,
+        "options": [
+          {
+            "text": "Next",
+            "value": "next",
+            "action": [
+              "q.dialogue.set_page('page6');"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "page6",
+      "speaker": "npc",
+      "lines": [
+        "In the process, we find a variety of colored Shards."
       ],
       "input": {
         "type": "option",

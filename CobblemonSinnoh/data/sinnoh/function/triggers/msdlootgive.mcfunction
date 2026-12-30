@@ -116,7 +116,7 @@ execute as @s[x=543,y=46,z=-2074,distance=..4,tag=!ItemLoot626] run tag @s add I
 
 execute as @s[x=539,y=48,z=-3390,distance=..4,tag=ItemLoot672] run tellraw @s {"text":"You've already claimed this loot!","italic":true,"color":"gray"}
 execute as @s[x=539,y=48,z=-3390,distance=..4,tag=!ItemLoot672] run give @s mega_showdown:icicle_plate
-execute as @s[x=539,y=48,z=-3390,distance=..4,tag=!ItemLoot672] run tellraw @s {"text":"You found an Icicle Plate!","italic":true,"color":"gray"}
+execute as @s[x=539,y=48,z=-3390,distance=..4,tag=!ItemLoot672] run tellraw @s {"text":"You received an Icicle Plate!","italic":true,"color":"gray"}
 execute as @s[x=539,y=48,z=-3390,distance=..4,tag=!ItemLoot672] run playsound minecraft:get_item ambient @s ~ ~ ~ 1 1 1
 execute as @s[x=539,y=48,z=-3390,distance=..4,tag=!ItemLoot672] run tag @s add ItemLoot672
 

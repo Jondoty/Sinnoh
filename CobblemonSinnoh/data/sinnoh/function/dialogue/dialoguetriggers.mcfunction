@@ -28,7 +28,8 @@ execute as @s[x=-700,y=68,z=-205,distance=..50,scores={StarterPick=0}] unless en
 
 
 
-
+#Iron Island, spawns in Riley giving Strength
+execute as @s[x=-563,y=113,z=-3017,distance=..15,tag=!Strength] unless entity @e[type=cobblemon:npc,x=-559,y=118,z=-3033,distance=..3] run npcspawnat -559 118 -3033 ironisland_riley
 
 
 

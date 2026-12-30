@@ -76,45 +76,10 @@
         "vertical": false,
         "options": [
           {
-            "text": "Next",
-            "value": "next",
-            "action": "q.dialogue.set_page('page5');"
-          }
-        ]
-      }
-    },
-    {
-      "id": "page5",
-      "speaker": "npc",
-      "lines": [
-        "The sunlight is bright in the day. How about a pair of BlackGlasses?"
-      ],
-      "input": {
-        "type": "option",
-        "vertical": false,
-        "options": [
-          {
-            "text": "Next",
-            "value": "next",
-            "action": "q.dialogue.set_page('page6');"
-          }
-        ]
-      }
-    },
-    {
-      "id": "page6",
-      "speaker": "npc",
-      "lines": [
-        "At night, reflect on what you've learned with the Wise Glasses."
-      ],
-      "input": {
-        "type": "option",
-        "vertical": false,
-        "options": [
-          {
             "text": "Close",
             "value": "close",
             "action": [
+              "q.run_command('execute as ' + q.player.username + ' run function sinnoh:triggers/itemlootgive');",
               "q.dialogue.close();"
             ]
           }

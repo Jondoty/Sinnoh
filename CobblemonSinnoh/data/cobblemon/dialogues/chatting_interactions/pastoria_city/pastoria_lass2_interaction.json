@@ -22,8 +22,13 @@
         "vertical": false,
         "options": [
           {
-            "text": "Next",
-            "value": "next",
+            "text": "Yes",
+            "value": "yes",
+            "action": "q.dialogue.set_page('page3');"
+          },
+          {
+            "text": "No",
+            "value": "no",
             "action": "q.dialogue.set_page('page2');"
           }
         ]
@@ -33,16 +38,18 @@
       "id": "page2",
       "speaker": "npc",
       "lines": [
-        "No) I see. Enjoy your Safari Game!"
+        "I see. Enjoy your Safari Game!"
       ],
       "input": {
         "type": "option",
         "vertical": false,
         "options": [
           {
-            "text": "Next",
-            "value": "next",
-            "action": "q.dialogue.set_page('page3');"
+            "text": "Close",
+            "value": "close",
+            "action": [
+              "q.dialogue.close();"
+            ]
           }
         ]
       }
@@ -51,7 +58,7 @@
       "id": "page3",
       "speaker": "npc",
       "lines": [
-        "Yes) When you enter the Great Marsh, you start with 30 Safari Balls."
+        "When you enter the Great Marsh, you start with 30 Safari Balls."
       ],
       "input": {
         "type": "option",
@@ -69,7 +76,7 @@
       "id": "page4",
       "speaker": "npc",
       "lines": [
-        "That's the only kind of Ball you're allowed to use in the Safari Game."
+        "That's the kind of Ball we recommend you use in the Safari Game."
       ],
       "input": {
         "type": "option",
@@ -87,7 +94,7 @@
       "id": "page5",
       "speaker": "npc",
       "lines": [
-        "The game is over when you run out of Safari Balls, or when you've walked 500 steps. Please do enjoy the untamed nature of the Great Marsh!"
+        "Please do enjoy the untamed nature of the Great Marsh!"
       ],
       "input": {
         "type": "option",

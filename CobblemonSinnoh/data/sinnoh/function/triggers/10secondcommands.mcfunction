@@ -49,7 +49,19 @@ execute if entity @a[x=27,y=90,z=-1317,distance=..50] if entity @e[x=27,y=90,z=-
 
 #Returns player to lobby of Sunnyshore Gym if fallen
 execute as @a[x=3360,y=-7,z=-832,dx=79,dy=50,dz=263] at @s if block ~ ~-1 ~ minecraft:black_stained_glass run tp @s 3395 7 -586
-execute as @a[x=3360,y=-7,z=-832,dx=79,dy=50,dz=263] at @s if block ~ ~-1 ~ minecraft:black_concrete run tp @s 3401 7 -754
+execute as @a[x=3360,y=-7,z=-832,dx=79,dy=50,dz=263] at @s if block ~ ~-1 ~ minecraft:black_concrete run tp @s 3395 7 -586
+
+
+#Updates the R212 Trophy Garden with daily species
+execute if entity @e[x=1389,y=62,z=-1662,dy=3,type=armor_stand,scores={WeekdayTrack=1}] run data modify block 1233 81 -738 DisplaySpecies set value ["cobblemon:azurill", "cobblemon:minun", "cobblemon:clefairy"]
+execute if entity @e[x=1389,y=62,z=-1662,dy=3,type=armor_stand,scores={WeekdayTrack=2}] run data modify block 1233 81 -738 DisplaySpecies set value ["cobblemon:plusle", "cobblemon:castform", "cobblemon:jigglypuff"]
+execute if entity @e[x=1389,y=62,z=-1662,dy=3,type=armor_stand,scores={WeekdayTrack=3}] run data modify block 1233 81 -738 DisplaySpecies set value ["cobblemon:eevee", "cobblemon:bonsly", "cobblemon:meowth"]
+execute if entity @e[x=1389,y=62,z=-1662,dy=3,type=armor_stand,scores={WeekdayTrack=4}] run data modify block 1233 81 -738 DisplaySpecies set value ["cobblemon:bonsly", "cobblemon:mimejr", "cobblemon:chansey"]
+execute if entity @e[x=1389,y=62,z=-1662,dy=3,type=armor_stand,scores={WeekdayTrack=5}] run data modify block 1233 81 -738 DisplaySpecies set value ["cobblemon:mimejr", "cobblemon:happiny", "cobblemon:ditto"]
+execute if entity @e[x=1389,y=62,z=-1662,dy=3,type=armor_stand,scores={WeekdayTrack=6}] run data modify block 1233 81 -738 DisplaySpecies set value ["cobblemon:happiny", "cobblemon:cleffa", "cobblemon:eevee"]
+execute if entity @e[x=1389,y=62,z=-1662,dy=3,type=armor_stand,scores={WeekdayTrack=7}] run data modify block 1233 81 -738 DisplaySpecies set value ["cobblemon:ditto", "cobblemon:marill", "cobblemon:igglybuff"]
+
+
 
 
 #

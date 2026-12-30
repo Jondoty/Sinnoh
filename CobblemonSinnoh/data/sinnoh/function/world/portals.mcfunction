@@ -281,11 +281,11 @@ execute as @s[x=-1131,y=70,z=-969,dx=3,dy=3] run tp @s -1129 22 -970
 
 
 #Gym
-#execute as @s[x=,y=,z=,dx=3,dy=3] run playsound door ambient @s ~ ~ ~ 1 1 1
-#execute as @s[x=,y=,z=,dx=3,dy=3] run tp @s -1119 70 -893
-#
-#execute as @s[x=-1122,y=70,z=-894,dx=6,dy=3] run playsound door ambient @s ~ ~ ~ 1 1 1
-#execute as @s[x=-1122,y=70,z=-894,dx=6,dy=3] run tp @s 
+execute as @s[x=432,y=-14,z=846,dx=3,dy=3] run playsound door ambient @s ~ ~ ~ 1 1 1
+execute as @s[x=432,y=-14,z=846,dx=3,dy=3] run tp @s -1119 70 -893
+
+execute as @s[x=-1122,y=70,z=-894,dx=6,dy=3] run playsound door ambient @s ~ ~ ~ 1 1 1
+execute as @s[x=-1122,y=70,z=-894,dx=6,dy=3] run tp @s 434 -14 845
 
 
 #NPC House, South of Gym
@@ -1148,6 +1148,8 @@ execute as @s[x=2118,y=68,z=-379,dx=3,dy=3] run tp @s 2120 48 -380
 
 #Great Marsh front gate
 execute as @s[x=2039,y=38,z=-436,dx=3,dy=3] run playsound door ambient @s ~ ~ ~ 1 1 1
+execute as @s[x=2039,y=38,z=-436,dx=3,dy=3] run clear @s cobblemon:safari_ball
+execute as @s[x=2039,y=38,z=-436,dx=3,dy=3] run tag @s remove MarshCooldown
 execute as @s[x=2039,y=38,z=-436,dx=3,dy=3] run tp @s 2041 69 -435
 
 execute as @s[x=2036,y=69,z=-436,dx=10,dy=3] run playsound door ambient @s ~ ~ ~ 1 1 1
@@ -1158,6 +1160,14 @@ execute as @s[x=2036,y=69,z=-436,dx=10,dy=3] run tp @s 2041 38 -437
 execute as @s[x=2036,y=69,z=-466,dx=10,dy=3] run playsound door ambient @s ~ ~ ~ 1 1 1
 execute as @s[x=2036,y=69,z=-466,dx=10,dy=3] run tp @s 2040 38 -454
 
+#Main entrance
+execute as @s[x=2039,y=38,z=-455,dx=3,dy=3,scores={Money=..499}] run tellraw @s {"text":"You need more money for the Safari!","italic":true,"color":"gray"}
+execute as @s[x=2039,y=38,z=-455,dx=3,dy=3,scores={Money=..499}] run tp @s 2041 69 -467
+
+execute as @s[x=2039,y=38,z=-455,dx=3,dy=3,scores={Money=500..},tag=!MarshCooldown] run give @s cobblemon:safari_ball 32
+execute as @s[x=2039,y=38,z=-455,dx=3,dy=3,scores={Money=500..},tag=!MarshCooldown] run tellraw @s {"text":"$500 has been deducted from your balance!","italic":true,"color":"gray"}
+execute as @s[x=2039,y=38,z=-455,dx=3,dy=3,scores={Money=500..},tag=!MarshCooldown] run tag @s add MarshCooldown
+execute as @s[x=2039,y=38,z=-455,dx=3,dy=3,scores={Money=500..},tag=!MarshCooldown] run scoreboard players remove @s Money 500
 execute as @s[x=2039,y=38,z=-455,dx=3,dy=3] run playsound door ambient @s ~ ~ ~ 1 1 1
 execute as @s[x=2039,y=38,z=-455,dx=3,dy=3] run tp @s 2041 69 -467
 
@@ -1667,8 +1677,12 @@ execute as @s[x=1046,y=79,z=-3987,dx=3,dy=3] run tp @s 1048 65 -3988
 execute as @s[x=969,y=47,z=-4087,dx=7,dy=3] run playsound door ambient @s ~ ~ ~ 1 1 1
 execute as @s[x=969,y=47,z=-4087,dx=7,dy=3] run tp @s 972 85 -4056
 
-execute as @s[x=968,y=85,z=-4057,dx=8,dy=3] run playsound door ambient @s ~ ~ ~ 1 1 1
-execute as @s[x=968,y=85,z=-4057,dx=8,dy=3] run tp @s 973 47 -4088
+
+execute as @s[x=968,y=85,z=-4057,dx=8,dy=3,tag=!PokemonLeague] run opendialogue snowpoint_acetrainerf2_interaction @s
+execute as @s[x=968,y=85,z=-4057,dx=8,dy=3,tag=!PokemonLeague] at @s run tp @s ~ ~ ~3
+
+execute as @s[x=968,y=85,z=-4057,dx=8,dy=3,tag=PokemonLeague] run playsound door ambient @s ~ ~ ~ 1 1 1
+execute as @s[x=968,y=85,z=-4057,dx=8,dy=3,tag=PokemonLeague] run tp @s 973 47 -4088
 
 
 #------------

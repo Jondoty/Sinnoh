@@ -33,7 +33,7 @@
       "id": "page2",
       "speaker": "npc",
       "lines": [
-        "Therefore, I have no need for a watch. Take this from me!"
+        "Therefore, I have no need for a watch."
       ],
       "input": {
         "type": "option",

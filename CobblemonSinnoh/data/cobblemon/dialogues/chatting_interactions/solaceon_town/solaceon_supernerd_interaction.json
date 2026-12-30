@@ -1,4 +1,14 @@
 {
+  "initializationAction": [
+  "v.day = math.floor((q.system_time_millis() - 21600000) / 86400000);",
+  "v.ids = q.array('turtwig', 'chimchar', 'piplup', 'starly', 'bidoof');",
+  "v.names = q.array('Turtwig', 'Chimchar', 'Piplup', 'Starly', 'Bidoof');",
+  "v.size = 5;",
+  "v.dex = q.player.pokedex();",
+  "v.i = math.mod(v.day * 7919 + 13, v.size);",
+  "v.found = -1;",
+  "loop(v.size, { (v.found < 0 && v.dex.has_seen(v.ids[v.i])) ? { v.found = v.i; }; v.i = math.mod(v.i + 1, v.size); });"
+],
   "speakers": {
     "npc": {
       "name": "     ",
@@ -87,7 +97,43 @@
       "id": "page5",
       "speaker": "npc",
       "lines": [
-        "%Pokemon%. I want you to bring me one. You must bring it today, or we're not gonna be able to run our main article. I'll pay you with a Heart Scale and some Poké Balls for it."
+        { "type": "expression", "expression": "v.names[v.found] + '. I want you to bring me one.';" }
+      ],
+      "input": {
+        "type": "option",
+        "vertical": false,
+        "options": [
+          {
+            "text": "Next",
+            "value": "next",
+            "action": "q.dialogue.set_page('page6');"
+          }
+        ]
+      }
+    },
+    {
+      "id": "page6",
+      "speaker": "npc",
+      "lines": [
+        "You must bring it today, or we're not gonna be able to run our main article."
+      ],
+      "input": {
+        "type": "option",
+        "vertical": false,
+        "options": [
+          {
+            "text": "Next",
+            "value": "next",
+            "action": "q.dialogue.set_page('page7');"
+          }
+        ]
+      }
+    },
+    {
+      "id": "page7",
+      "speaker": "npc",
+      "lines": [
+        "I'll pay you with some Poké Balls for it."
       ],
       "input": {
         "type": "option",
@@ -97,6 +143,12 @@
             "text": "Close",
             "value": "close",
             "action": [
+              "v.p = q.player.username();",
+              "q.run_command('execute store result score ' + v.p + ' Temp run teststore ' + v.p + ' party species=' + v.ids[v.found]);",
+              "q.run_command('execute as ' + v.p + ' if score @s Temp matches 1.. unless score @s NerdHave matches ' + v.day + ' run tag @s add supernerd_winner');",
+              "q.run_command('execute as ' + v.p + ' if entity @s[tag=supernerd_winner] run scoreboard players set @s NerdHave ' + v.day);",
+              "q.run_command('execute as ' + v.p + ' if entity @s[tag=supernerd_winner] run function sinnoh:triggers/itemlootgive');",
+              "q.run_command('execute as ' + v.p + ' run tag @s remove supernerd_winner');",
               "q.dialogue.close();"
             ]
           }

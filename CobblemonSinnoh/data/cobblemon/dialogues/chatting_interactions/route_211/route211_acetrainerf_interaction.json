@@ -15,7 +15,7 @@
       "id": "greeting",
       "speaker": "npc",
       "lines": [
-        "I'm strong! I'm strong! I'm strong! I'm strong! I'm strong! I'm strong! I'm strong! I'm strong! ...Am I really? No, I am strong! I'm strong! OK! I'm all good to go!"
+        "I'm strong! I'm strong! I'm strong! I'm strong! I'm strong! I'm strong! I'm strong! I'm strong!"
       ],
       "input": {
         "type": "option",
@@ -33,7 +33,7 @@
       "id": "page2",
       "speaker": "npc",
       "lines": [
-        "Wah! You startled me good! I think you'll understand what I was doing when you see this TM."
+        "...Am I really?"
       ],
       "input": {
         "type": "option",
@@ -51,7 +51,100 @@
       "id": "page3",
       "speaker": "npc",
       "lines": [
-        "Let me explain how that move works without getting too technical. Let's say your opponent raises its Defense using Harden. Your Pokémon can use Psych Up to get the same Defense boost as its foe. Basically, your Pokémon gets the same status boosts as its target."
+        "No, I am strong! I'm strong! OK! I'm all good to go!"
+      ],
+      "input": {
+        "type": "option",
+        "vertical": false,
+        "options": [
+          {
+            "text": "Next",
+            "value": "next",
+            "action": "q.dialogue.set_page('page4');"
+          }
+        ]
+      }
+    },
+    {
+      "id": "page4",
+      "speaker": "npc",
+      "lines": [
+        "Wah! You startled me good! I think you'll understand what I was doing when you see this TM."
+      ],
+      "input": {
+        "type": "option",
+        "vertical": false,
+        "options": [
+          {
+            "text": "Next",
+            "value": "next",
+            "action": [
+              "q.run_command('execute as ' + q.player.username + ' run function sinnoh:triggers/itemlootgive');",
+              "q.dialogue.set_page('page5');"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "page5",
+      "speaker": "npc",
+      "lines": [
+        "Let me explain how that move works without getting too technical."
+      ],
+      "input": {
+        "type": "option",
+        "vertical": false,
+        "options": [
+          {
+            "text": "Next",
+            "value": "next",
+            "action": "q.dialogue.set_page('page6');"
+          }
+        ]
+      }
+    },
+    {
+      "id": "page6",
+      "speaker": "npc",
+      "lines": [
+        "Let's say your opponent raises its Defense using Harden."
+      ],
+      "input": {
+        "type": "option",
+        "vertical": false,
+        "options": [
+          {
+            "text": "Next",
+            "value": "next",
+            "action": "q.dialogue.set_page('page7');"
+          }
+        ]
+      }
+    },
+    {
+      "id": "page7",
+      "speaker": "npc",
+      "lines": [
+        "Your Pokémon can use Psych Up to get the same Defense boost as its foe."
+      ],
+      "input": {
+        "type": "option",
+        "vertical": false,
+        "options": [
+          {
+            "text": "Next",
+            "value": "next",
+            "action": "q.dialogue.set_page('page8');"
+          }
+        ]
+      }
+    },
+    {
+      "id": "page8",
+      "speaker": "npc",
+      "lines": [
+        "Basically, your Pokémon gets the same status boosts as its target."
       ],
       "input": {
         "type": "option",

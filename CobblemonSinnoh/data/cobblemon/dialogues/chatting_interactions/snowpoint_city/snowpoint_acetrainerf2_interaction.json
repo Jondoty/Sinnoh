@@ -1,4 +1,5 @@
 {
+  "initializationAction": "(!q.player.has_tag('PokemonLeague')) ? { q.dialogue.set_page('page3'); };",
   "speakers": {
     "npc": {
       "name": "     ",
@@ -34,6 +35,26 @@
       "speaker": "npc",
       "lines": [
         "It pays homage to the Pokémon of rock, ice, and steel that shape the land. So it is told."
+      ],
+      "input": {
+        "type": "option",
+        "vertical": false,
+        "options": [
+          {
+            "text": "Close",
+            "value": "close",
+            "action": [
+              "q.dialogue.close();"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "page3",
+      "speaker": "npc",
+      "lines": [
+        "Only the chosen may enter the Snowpoint Temple. I'm sorry, but you will have to leave."
       ],
       "input": {
         "type": "option",

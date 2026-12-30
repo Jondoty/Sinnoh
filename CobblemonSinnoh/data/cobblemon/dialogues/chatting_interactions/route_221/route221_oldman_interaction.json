@@ -1,4 +1,8 @@
 {
+  "initializationAction": [
+      "v.day = math.floor((q.system_time_millis() - 21600000) / 86400000);",
+      "v.number = math.mod(v.day * 7919 + 13, 100) + 1;"
+  ],
   "speakers": {
     "npc": {
       "name": "     ",
@@ -15,7 +19,10 @@
       "id": "greeting",
       "speaker": "npc",
       "lines": [
-        "...I saw it! Today's number is %number!"
+        {
+          "type": "expression",
+          "expression": "'...I saw it! The number for today is ' + v.number + '!';"
+        }
       ],
       "input": {
         "type": "option",
@@ -33,7 +40,10 @@
       "id": "page2",
       "speaker": "npc",
       "lines": [
-        "Show me a Pokémon that's Lv. %number. If you can, I'll reward you."
+        {
+          "type": "expression",
+          "expression": "'Show me a Pokémon at Lv. ' + v.number + '. If you can, I will reward you.';"
+        }
       ],
       "input": {
         "type": "option",
@@ -43,6 +53,11 @@
             "text": "Close",
             "value": "close",
             "action": [
+              "v.p = q.player.username();",
+              "q.run_command('execute store result score ' + v.p + ' Temp run teststore ' + v.p + ' party level=' + v.number);",
+              "q.run_command('execute as ' + v.p + ' if score @s Temp matches 1.. unless score @s PokeHave matches ' + v.day + ' run tag @s add oldman_winner');",
+              "q.run_command('execute as ' + v.p + ' if entity @s[tag=oldman_winner] run scoreboard players set @s PokeHave ' + v.day);",
+              "q.run_command('execute as ' + v.p + ' if entity @s[tag=oldman_winner] run function sinnoh:triggers/itemlootgive');",
               "q.dialogue.close();"
             ]
           }

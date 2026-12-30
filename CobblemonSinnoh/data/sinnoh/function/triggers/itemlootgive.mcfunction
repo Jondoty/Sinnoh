@@ -82,23 +82,25 @@ execute as @s[x=162,y=67,z=58,distance=..4,tag=!ItemLoot15] run tellraw @s {"tex
 execute as @s[x=162,y=67,z=58,distance=..4,tag=!ItemLoot15] run playsound minecraft:get_item ambient @s ~ ~ ~ 1 1 1
 execute as @s[x=162,y=67,z=58,distance=..4,tag=!ItemLoot15] run tag @s add ItemLoot15
 
-execute as @s[x=146,y=48,z=47,distance=..4,tag=ItemLoot16] run tellraw @s {"text":"You've already claimed this loot!","italic":true,"color":"gray"}
+#Random number man, daily reward. Resets when the player has all three.
+
+execute as @s[x=146,y=48,z=47,distance=..4,tag=!ItemLoot18,tag=ItemLoot17] run give @s cobblemon:focus_sash
+execute as @s[x=146,y=48,z=47,distance=..4,tag=!ItemLoot18,tag=ItemLoot17] run tellraw @s {"text":"You found a Focus Sash!","italic":true,"color":"gray"}
+execute as @s[x=146,y=48,z=47,distance=..4,tag=!ItemLoot18,tag=ItemLoot17] run playsound minecraft:get_item ambient @s ~ ~ ~ 1 1 1
+execute as @s[x=146,y=48,z=47,distance=..4,tag=!ItemLoot18,tag=ItemLoot17] run tag @s add ItemLoot18
+
+execute as @s[x=146,y=48,z=47,distance=..4,tag=!ItemLoot17,tag=ItemLoot16] run give @s cobblemon:expert_belt
+execute as @s[x=146,y=48,z=47,distance=..4,tag=!ItemLoot17,tag=ItemLoot16] run tellraw @s {"text":"You found an Expert Belt!","italic":true,"color":"gray"}
+execute as @s[x=146,y=48,z=47,distance=..4,tag=!ItemLoot17,tag=ItemLoot16] run playsound minecraft:get_item ambient @s ~ ~ ~ 1 1 1
+execute as @s[x=146,y=48,z=47,distance=..4,tag=!ItemLoot17,tag=ItemLoot16] run tag @s add ItemLoot17
+
 execute as @s[x=146,y=48,z=47,distance=..4,tag=!ItemLoot16] run give @s cobblemon:black_belt
 execute as @s[x=146,y=48,z=47,distance=..4,tag=!ItemLoot16] run tellraw @s {"text":"You found a Black Belt!","italic":true,"color":"gray"}
 execute as @s[x=146,y=48,z=47,distance=..4,tag=!ItemLoot16] run playsound minecraft:get_item ambient @s ~ ~ ~ 1 1 1
 execute as @s[x=146,y=48,z=47,distance=..4,tag=!ItemLoot16] run tag @s add ItemLoot16
 
-execute as @s[x=146,y=48,z=47,distance=..4,tag=ItemLoot17] run tellraw @s {"text":"You've already claimed this loot!","italic":true,"color":"gray"}
-execute as @s[x=146,y=48,z=47,distance=..4,tag=!ItemLoot17] run give @s cobblemon:expert_belt
-execute as @s[x=146,y=48,z=47,distance=..4,tag=!ItemLoot17] run tellraw @s {"text":"You found an Expert Belt!","italic":true,"color":"gray"}
-execute as @s[x=146,y=48,z=47,distance=..4,tag=!ItemLoot17] run playsound minecraft:get_item ambient @s ~ ~ ~ 1 1 1
-execute as @s[x=146,y=48,z=47,distance=..4,tag=!ItemLoot17] run tag @s add ItemLoot17
+execute as @s[x=146,y=48,z=47,distance=..4] run tag @s remove oldman_winner
 
-execute as @s[x=146,y=48,z=47,distance=..4,tag=ItemLoot18] run tellraw @s {"text":"You've already claimed this loot!","italic":true,"color":"gray"}
-execute as @s[x=146,y=48,z=47,distance=..4,tag=!ItemLoot18] run give @s cobblemon:focus_sash
-execute as @s[x=146,y=48,z=47,distance=..4,tag=!ItemLoot18] run tellraw @s {"text":"You found a Focus Sash!","italic":true,"color":"gray"}
-execute as @s[x=146,y=48,z=47,distance=..4,tag=!ItemLoot18] run playsound minecraft:get_item ambient @s ~ ~ ~ 1 1 1
-execute as @s[x=146,y=48,z=47,distance=..4,tag=!ItemLoot18] run tag @s add ItemLoot18
 
 execute as @s[x=292,y=67,z=160,distance=..4,tag=ItemLoot19] run tellraw @s {"text":"You've already claimed this loot!","italic":true,"color":"gray"}
 execute as @s[x=292,y=67,z=160,distance=..4,tag=!ItemLoot19] run give @s cobblemon:max_revive
@@ -222,7 +224,7 @@ execute as @s[x=-813,y=68,z=-735,distance=..4,tag=!ItemLoot43] run tag @s add It
 
 execute as @s[x=-1026,y=48,z=-802,distance=..4,tag=ItemLoot44] run tellraw @s {"text":"You've already claimed this loot!","italic":true,"color":"gray"}
 execute as @s[x=-1026,y=48,z=-802,distance=..4,tag=!ItemLoot44] run givetm skillswap @s
-execute as @s[x=-1026,y=48,z=-802,distance=..4,tag=!ItemLoot44] run tellraw @s {"text":"You found the TM Skill Swap!","italic":true,"color":"gray"}
+execute as @s[x=-1026,y=48,z=-802,distance=..4,tag=!ItemLoot44] run tellraw @s {"text":"You received the TM Skill Swap!","italic":true,"color":"gray"}
 execute as @s[x=-1026,y=48,z=-802,distance=..4,tag=!ItemLoot44] run playsound minecraft:get_tm ambient @s ~ ~ ~ 1 1 1
 execute as @s[x=-1026,y=48,z=-802,distance=..4,tag=!ItemLoot44] run tag @s add ItemLoot44
 
@@ -649,7 +651,7 @@ execute as @s[x=-330,y=68,z=-1748,distance=..4,tag=!ItemLoot114] run tag @s add 
 
 execute as @s[x=-386,y=68,z=-1735,distance=..4,tag=ItemLoot115] run tellraw @s {"text":"You've already claimed this loot!","italic":true,"color":"gray"}
 execute as @s[x=-386,y=68,z=-1735,distance=..4,tag=!ItemLoot115] run scoreboard players add @s Money 6000
-execute as @s[x=-386,y=68,z=-1735,distance=..4,tag=!ItemLoot115] run tellraw @s {"text":"You found $6,000!","italic":true,"color":"gray"}
+execute as @s[x=-386,y=68,z=-1735,distance=..4,tag=!ItemLoot115] run tellraw @s {"text":"You received $6,000!","italic":true,"color":"gray"}
 execute as @s[x=-386,y=68,z=-1735,distance=..4,tag=!ItemLoot115] run playsound minecraft:get_item ambient @s ~ ~ ~ 1 1 1
 execute as @s[x=-386,y=68,z=-1735,distance=..4,tag=!ItemLoot115] run tag @s add ItemLoot115
 
@@ -877,7 +879,7 @@ execute as @s[x=748,y=79,z=-2006,distance=..4,tag=!ItemLoot158] run tag @s add I
 
 execute as @s[x=1000,y=106,z=-2053,distance=..4,tag=ItemLoot159] run tellraw @s {"text":"You've already claimed this loot!","italic":true,"color":"gray"}
 execute as @s[x=1000,y=106,z=-2053,distance=..4,tag=!ItemLoot159] run givetm psychup @s
-execute as @s[x=1000,y=106,z=-2053,distance=..4,tag=!ItemLoot159] run tellraw @s {"text":"You found the TM Psych Up!","italic":true,"color":"gray"}
+execute as @s[x=1000,y=106,z=-2053,distance=..4,tag=!ItemLoot159] run tellraw @s {"text":"You received the TM Psych Up!","italic":true,"color":"gray"}
 execute as @s[x=1000,y=106,z=-2053,distance=..4,tag=!ItemLoot159] run playsound minecraft:get_tm ambient @s ~ ~ ~ 1 1 1
 execute as @s[x=1000,y=106,z=-2053,distance=..4,tag=!ItemLoot159] run tag @s add ItemLoot159
 
@@ -1559,25 +1561,37 @@ execute as @s[x=2130,y=66,z=-323,distance=..4,tag=!ItemLoot279] run tellraw @s {
 execute as @s[x=2130,y=66,z=-323,distance=..4,tag=!ItemLoot279] run playsound minecraft:get_item ambient @s ~ ~ ~ 1 1 1
 execute as @s[x=2130,y=66,z=-323,distance=..4,tag=!ItemLoot279] run tag @s add ItemLoot279
 
-execute as @s[x=1920,y=48,z=-243,distance=..4,tag=ItemLoot282] run tellraw @s {"text":"You've already claimed this loot!","italic":true,"color":"gray"}
-execute as @s[x=1920,y=48,z=-243,distance=..4,tag=!ItemLoot282] run give @s cobblemon:occa_berry
-execute as @s[x=1920,y=48,z=-243,distance=..4,tag=!ItemLoot282] run give @s cobblemon:passho_berry
-execute as @s[x=1920,y=48,z=-243,distance=..4,tag=!ItemLoot282] run give @s cobblemon:wacan_berry
-execute as @s[x=1920,y=48,z=-243,distance=..4,tag=!ItemLoot282] run give @s cobblemon:rindo_berry
-execute as @s[x=1920,y=48,z=-243,distance=..4,tag=!ItemLoot282] run give @s cobblemon:yache_berry
-execute as @s[x=1920,y=48,z=-243,distance=..4,tag=!ItemLoot282] run give @s cobblemon:chople_berry
-execute as @s[x=1920,y=48,z=-243,distance=..4,tag=!ItemLoot282] run give @s cobblemon:kebia_berry
-execute as @s[x=1920,y=48,z=-243,distance=..4,tag=!ItemLoot282] run give @s cobblemon:shuca_berry
-execute as @s[x=1920,y=48,z=-243,distance=..4,tag=!ItemLoot282] run give @s cobblemon:coba_berry
-execute as @s[x=1920,y=48,z=-243,distance=..4,tag=!ItemLoot282] run give @s cobblemon:payapa_berry
-execute as @s[x=1920,y=48,z=-243,distance=..4,tag=!ItemLoot282] run give @s cobblemon:tanga_berry
-execute as @s[x=1920,y=48,z=-243,distance=..4,tag=!ItemLoot282] run give @s cobblemon:charti_berry
-execute as @s[x=1920,y=48,z=-243,distance=..4,tag=!ItemLoot282] run give @s cobblemon:kasib_berry
-execute as @s[x=1920,y=48,z=-243,distance=..4,tag=!ItemLoot282] run give @s cobblemon:haban_berry
-execute as @s[x=1920,y=48,z=-243,distance=..4,tag=!ItemLoot282] run give @s cobblemon:colbur_berry
-execute as @s[x=1920,y=48,z=-243,distance=..4,tag=!ItemLoot282] run give @s cobblemon:babiri_berry
-execute as @s[x=1920,y=48,z=-243,distance=..4,tag=!ItemLoot282] run give @s cobblemon:chilan_berry
-execute as @s[x=1920,y=48,z=-243,distance=..4,tag=!ItemLoot282] run tellraw @s {"text":"You found a bundle of Berries!","italic":true,"color":"gray"}
+execute as @s[x=1920,y=48,z=-243,distance=..4,tag=ItemLoot282] run tellraw @s {"text":"You've already claimed this loot today!","italic":true,"color":"gray"}
+
+execute as @s[x=1920,y=48,z=-243,distance=..4,tag=!ItemLoot282] run scoreboard players set @e[x=1385,y=61,z=-1662,dx=2,dy=4] rng 0
+execute as @s[x=1920,y=48,z=-243,distance=..4,tag=!ItemLoot282] run scoreboard players add @e[x=1385,y=61,z=-1662,dx=2,dy=4,sort=random,limit=1] rng 1
+execute as @s[x=1920,y=48,z=-243,distance=..4,tag=!ItemLoot282] run scoreboard players add @e[x=1385,y=61,z=-1662,dx=2,dy=4,sort=random,limit=1] rng 2
+execute as @s[x=1920,y=48,z=-243,distance=..4,tag=!ItemLoot282] run scoreboard players add @e[x=1385,y=61,z=-1662,dx=2,dy=4,sort=random,limit=1] rng 4
+execute as @s[x=1920,y=48,z=-243,distance=..4,tag=!ItemLoot282] run scoreboard players add @e[x=1385,y=61,z=-1662,dx=2,dy=4,sort=random,limit=1] rng 8
+execute as @s[x=1920,y=48,z=-243,distance=..4,tag=!ItemLoot282] run scoreboard players add @e[x=1385,y=61,z=-1662,dx=2,dy=4,sort=random,limit=1] rng 16
+execute as @s[x=1920,y=48,z=-243,distance=..4,tag=!ItemLoot282] run scoreboard players add @e[x=1385,y=61,z=-1662,dx=2,dy=4,sort=random,limit=1] rng 32
+execute as @s[x=1920,y=48,z=-243,distance=..4,tag=!ItemLoot282] run scoreboard players add @e[x=1385,y=61,z=-1662,dx=2,dy=4,sort=random,limit=1] rng 64
+execute as @s[x=1920,y=48,z=-243,distance=..4,tag=!ItemLoot282] run scoreboard players add @e[x=1385,y=61,z=-1662,dx=2,dy=4,sort=random,limit=1] rng 128
+execute as @s[x=1920,y=48,z=-243,distance=..4,tag=!ItemLoot282] run scoreboard players operation @s rng = @e[x=1385,y=61,z=-1662,dy=3,type=armor_stand] rng
+
+execute as @s[x=1920,y=48,z=-243,distance=..4,tag=!ItemLoot282,scores={rng=0..14}] run give @s cobblemon:occa_berry
+execute as @s[x=1920,y=48,z=-243,distance=..4,tag=!ItemLoot282,scores={rng=15..29}] run give @s cobblemon:passho_berry
+execute as @s[x=1920,y=48,z=-243,distance=..4,tag=!ItemLoot282,scores={rng=30..44}] run give @s cobblemon:wacan_berry
+execute as @s[x=1920,y=48,z=-243,distance=..4,tag=!ItemLoot282,scores={rng=45..59}] run give @s cobblemon:rindo_berry
+execute as @s[x=1920,y=48,z=-243,distance=..4,tag=!ItemLoot282,scores={rng=60..74}] run give @s cobblemon:yache_berry
+execute as @s[x=1920,y=48,z=-243,distance=..4,tag=!ItemLoot282,scores={rng=75..89}] run give @s cobblemon:chople_berry
+execute as @s[x=1920,y=48,z=-243,distance=..4,tag=!ItemLoot282,scores={rng=90..104}] run give @s cobblemon:kebia_berry
+execute as @s[x=1920,y=48,z=-243,distance=..4,tag=!ItemLoot282,scores={rng=105..119}] run give @s cobblemon:shuca_berry
+execute as @s[x=1920,y=48,z=-243,distance=..4,tag=!ItemLoot282,scores={rng=120..134}] run give @s cobblemon:coba_berry
+execute as @s[x=1920,y=48,z=-243,distance=..4,tag=!ItemLoot282,scores={rng=135..149}] run give @s cobblemon:payapa_berry
+execute as @s[x=1920,y=48,z=-243,distance=..4,tag=!ItemLoot282,scores={rng=150..164}] run give @s cobblemon:tanga_berry
+execute as @s[x=1920,y=48,z=-243,distance=..4,tag=!ItemLoot282,scores={rng=165..179}] run give @s cobblemon:charti_berry
+execute as @s[x=1920,y=48,z=-243,distance=..4,tag=!ItemLoot282,scores={rng=180..194}] run give @s cobblemon:kasib_berry
+execute as @s[x=1920,y=48,z=-243,distance=..4,tag=!ItemLoot282,scores={rng=195..209}] run give @s cobblemon:haban_berry
+execute as @s[x=1920,y=48,z=-243,distance=..4,tag=!ItemLoot282,scores={rng=210..224}] run give @s cobblemon:colbur_berry
+execute as @s[x=1920,y=48,z=-243,distance=..4,tag=!ItemLoot282,scores={rng=225..239}] run give @s cobblemon:babiri_berry
+execute as @s[x=1920,y=48,z=-243,distance=..4,tag=!ItemLoot282,scores={rng=240..}] run give @s cobblemon:chilan_berry
+execute as @s[x=1920,y=48,z=-243,distance=..4,tag=!ItemLoot282] run tellraw @s {"text":"You received a Berry!","italic":true,"color":"gray"}
 execute as @s[x=1920,y=48,z=-243,distance=..4,tag=!ItemLoot282] run playsound minecraft:get_berry ambient @s ~ ~ ~ 1 1 1
 execute as @s[x=1920,y=48,z=-243,distance=..4,tag=!ItemLoot282] run tag @s add ItemLoot282
 
@@ -1647,29 +1661,21 @@ execute as @s[x=1854,y=66,z=-533,distance=..4,tag=!ItemLoot300] run tellraw @s {
 execute as @s[x=1854,y=66,z=-533,distance=..4,tag=!ItemLoot300] run playsound minecraft:get_item ambient @s ~ ~ ~ 1 1 1
 execute as @s[x=1854,y=66,z=-533,distance=..4,tag=!ItemLoot300] run tag @s add ItemLoot300
 
-execute as @s[x=2074,y=66,z=-482,distance=..4,tag=ItemLoot301] run tellraw @s {"text":"You've already claimed this loot!","italic":true,"color":"gray"}
-execute as @s[x=2074,y=66,z=-482,distance=..4,tag=!ItemLoot301] run give @s minecraft:guster_pottery_sherd
-execute as @s[x=2074,y=66,z=-482,distance=..4,tag=!ItemLoot301] run tellraw @s {"text":"You found a Red Shard!","italic":true,"color":"gray"}
-execute as @s[x=2074,y=66,z=-482,distance=..4,tag=!ItemLoot301] run playsound minecraft:get_item ambient @s ~ ~ ~ 1 1 1
+execute as @s[x=2074,y=66,z=-482,distance=..4,tag=ItemLoot301] run tellraw @s {"text":"You've already claimed this loot today!","italic":true,"color":"gray"}
+
+execute as @s[x=2074,y=66,z=-482,distance=..4,tag=!ItemLoot301] run scoreboard players set @e[x=1385,y=61,z=-1662,dx=2,dy=4] rng 0
+execute as @s[x=2074,y=66,z=-482,distance=..4,tag=!ItemLoot301] run scoreboard players add @e[x=1385,y=61,z=-1662,dx=2,dy=4,sort=random,limit=1] rng 1
+execute as @s[x=2074,y=66,z=-482,distance=..4,tag=!ItemLoot301] run scoreboard players add @e[x=1385,y=61,z=-1662,dx=2,dy=4,sort=random,limit=1] rng 2
+execute as @s[x=2074,y=66,z=-482,distance=..4,tag=!ItemLoot301] run scoreboard players add @e[x=1385,y=61,z=-1662,dx=2,dy=4,sort=random,limit=1] rng 4
+execute as @s[x=2074,y=66,z=-482,distance=..4,tag=!ItemLoot301] run scoreboard players operation @s rng = @e[x=1385,y=61,z=-1662,dy=3,type=armor_stand] rng
+
+execute as @s[x=2074,y=66,z=-482,distance=..4,tag=!ItemLoot301,scores={rng=0..1}] run give @s guster_pottery_sherd
+execute as @s[x=2074,y=66,z=-482,distance=..4,tag=!ItemLoot301,scores={rng=2..3}] run give @s heart_pottery_sherd
+execute as @s[x=2074,y=66,z=-482,distance=..4,tag=!ItemLoot301,scores={rng=4..5}] run give @s heartbreak_pottery_sherd
+execute as @s[x=2074,y=66,z=-482,distance=..4,tag=!ItemLoot301,scores={rng=6..7}] run give @s howl_pottery_sherd
+execute as @s[x=2074,y=66,z=-482,distance=..4,tag=!ItemLoot301] run tellraw @s {"text":"You received a Shard!","italic":true,"color":"gray"}
+execute as @s[x=2074,y=66,z=-482,distance=..4,tag=!ItemLoot301] run playsound minecraft:get_berry ambient @s ~ ~ ~ 1 1 1
 execute as @s[x=2074,y=66,z=-482,distance=..4,tag=!ItemLoot301] run tag @s add ItemLoot301
-
-execute as @s[x=2074,y=66,z=-482,distance=..4,tag=ItemLoot302] run tellraw @s {"text":"You've already claimed this loot!","italic":true,"color":"gray"}
-execute as @s[x=2074,y=66,z=-482,distance=..4,tag=!ItemLoot302] run give @s minecraft:howl_pottery_sherd
-execute as @s[x=2074,y=66,z=-482,distance=..4,tag=!ItemLoot302] run tellraw @s {"text":"You found a Green Shard!","italic":true,"color":"gray"}
-execute as @s[x=2074,y=66,z=-482,distance=..4,tag=!ItemLoot302] run playsound minecraft:get_item ambient @s ~ ~ ~ 1 1 1
-execute as @s[x=2074,y=66,z=-482,distance=..4,tag=!ItemLoot302] run tag @s add ItemLoot302
-
-execute as @s[x=2074,y=66,z=-482,distance=..4,tag=ItemLoot303] run tellraw @s {"text":"You've already claimed this loot!","italic":true,"color":"gray"}
-execute as @s[x=2074,y=66,z=-482,distance=..4,tag=!ItemLoot303] run give @s minecraft:heart_pottery_sherd
-execute as @s[x=2074,y=66,z=-482,distance=..4,tag=!ItemLoot303] run tellraw @s {"text":"You found a Blue Shard!","italic":true,"color":"gray"}
-execute as @s[x=2074,y=66,z=-482,distance=..4,tag=!ItemLoot303] run playsound minecraft:get_item ambient @s ~ ~ ~ 1 1 1
-execute as @s[x=2074,y=66,z=-482,distance=..4,tag=!ItemLoot303] run tag @s add ItemLoot303
-
-execute as @s[x=2074,y=66,z=-482,distance=..4,tag=ItemLoot304] run tellraw @s {"text":"You've already claimed this loot!","italic":true,"color":"gray"}
-execute as @s[x=2074,y=66,z=-482,distance=..4,tag=!ItemLoot304] run give @s minecraft:heartbreak_pottery_sherd
-execute as @s[x=2074,y=66,z=-482,distance=..4,tag=!ItemLoot304] run tellraw @s {"text":"You found a Yellow Shard!","italic":true,"color":"gray"}
-execute as @s[x=2074,y=66,z=-482,distance=..4,tag=!ItemLoot304] run playsound minecraft:get_item ambient @s ~ ~ ~ 1 1 1
-execute as @s[x=2074,y=66,z=-482,distance=..4,tag=!ItemLoot304] run tag @s add ItemLoot304
 
 execute as @s[x=2154,y=66,z=-518,distance=..4,tag=ItemLoot305] run tellraw @s {"text":"You've already claimed this loot!","italic":true,"color":"gray"}
 execute as @s[x=2154,y=66,z=-518,distance=..4,tag=!ItemLoot305] run give @s minecraft:guster_pottery_sherd
@@ -2225,33 +2231,39 @@ execute as @s[x=1662,y=78,z=-2048,distance=..4,tag=!ItemLoot402] run tag @s add 
 
 execute as @s[x=1186,y=64,z=-2153,distance=..4,tag=Surf] run tellraw @s {"text":"You've already claimed this loot!","italic":true,"color":"gray"}
 execute as @s[x=1186,y=64,z=-2153,distance=..4,tag=!Surf] run givetm surf @s
-execute as @s[x=1186,y=64,z=-2153,distance=..4,tag=!Surf] run tellraw @s {"text":"You found the HM Surf!","italic":true,"color":"gray"}
+execute as @s[x=1186,y=64,z=-2153,distance=..4,tag=!Surf] run tellraw @s {"text":"You received the HM Surf!","italic":true,"color":"gray"}
 execute as @s[x=1186,y=64,z=-2153,distance=..4,tag=!Surf] run playsound minecraft:get_tm ambient @s ~ ~ ~ 1 1 1
 execute as @s[x=1186,y=64,z=-2153,distance=..4,tag=!Surf] run tag @s add Surf
 
 execute as @s[x=1231,y=88,z=-2003,distance=..4,tag=ItemLoot403] run tellraw @s {"text":"You've already claimed this loot!","italic":true,"color":"gray"}
 execute as @s[x=1231,y=88,z=-2003,distance=..4,tag=!ItemLoot403] run give @s cobblemon:great_ball
-execute as @s[x=1231,y=88,z=-2003,distance=..4,tag=!ItemLoot403] run tellraw @s {"text":"You found a Great Ball!","italic":true,"color":"gray"}
+execute as @s[x=1231,y=88,z=-2003,distance=..4,tag=!ItemLoot403] run tellraw @s {"text":"You received a Great Ball!","italic":true,"color":"gray"}
 execute as @s[x=1231,y=88,z=-2003,distance=..4,tag=!ItemLoot403] run playsound minecraft:get_item ambient @s ~ ~ ~ 1 1 1
 execute as @s[x=1231,y=88,z=-2003,distance=..4,tag=!ItemLoot403] run tag @s add ItemLoot403
 
-execute as @s[x=1121,y=76,z=-2138,distance=..4,tag=ItemLoot404] run tellraw @s {"text":"You've already claimed this loot!","italic":true,"color":"gray"}
-execute as @s[x=1121,y=76,z=-2138,distance=..4,tag=!ItemLoot404] run give @s cobblemon:choice_specs
-execute as @s[x=1121,y=76,z=-2138,distance=..4,tag=!ItemLoot404] run tellraw @s {"text":"You found Choice Specs!","italic":true,"color":"gray"}
-execute as @s[x=1121,y=76,z=-2138,distance=..4,tag=!ItemLoot404] run playsound minecraft:get_item ambient @s ~ ~ ~ 1 1 1
-execute as @s[x=1121,y=76,z=-2138,distance=..4,tag=!ItemLoot404] run tag @s add ItemLoot404
+execute if entity @e[x=1389,y=62,z=-1662,dy=3,type=armor_stand,scores={DayTime=23000..}] as @s[x=1121,y=76,z=-2138,distance=..4,tag=ItemLoot404] run tellraw @s {"text":"You've already claimed this loot!","italic":true,"color":"gray"}
+execute if entity @e[x=1389,y=62,z=-1662,dy=3,type=armor_stand,scores={DayTime=23000..}] as @s[x=1121,y=76,z=-2138,distance=..4,tag=!ItemLoot404] run give @s cobblemon:choice_specs
+execute if entity @e[x=1389,y=62,z=-1662,dy=3,type=armor_stand,scores={DayTime=23000..}] as @s[x=1121,y=76,z=-2138,distance=..4,tag=!ItemLoot404] run tellraw @s {"text":"You received Choice Specs!","italic":true,"color":"gray"}
+execute if entity @e[x=1389,y=62,z=-1662,dy=3,type=armor_stand,scores={DayTime=23000..}] as @s[x=1121,y=76,z=-2138,distance=..4,tag=!ItemLoot404] run playsound minecraft:get_item ambient @s ~ ~ ~ 1 1 1
+execute if entity @e[x=1389,y=62,z=-1662,dy=3,type=armor_stand,scores={DayTime=23000..}] as @s[x=1121,y=76,z=-2138,distance=..4,tag=!ItemLoot404] run tag @s add ItemLoot404
 
-execute as @s[x=1121,y=76,z=-2138,distance=..4,tag=ItemLoot405] run tellraw @s {"text":"You've already claimed this loot!","italic":true,"color":"gray"}
-execute as @s[x=1121,y=76,z=-2138,distance=..4,tag=!ItemLoot405] run give @s cobblemon:black_glasses
-execute as @s[x=1121,y=76,z=-2138,distance=..4,tag=!ItemLoot405] run tellraw @s {"text":"You found Black Glasses!","italic":true,"color":"gray"}
-execute as @s[x=1121,y=76,z=-2138,distance=..4,tag=!ItemLoot405] run playsound minecraft:get_item ambient @s ~ ~ ~ 1 1 1
-execute as @s[x=1121,y=76,z=-2138,distance=..4,tag=!ItemLoot405] run tag @s add ItemLoot405
+execute if entity @e[x=1389,y=62,z=-1662,dy=3,type=armor_stand,scores={DayTime=0..999}] as @s[x=1121,y=76,z=-2138,distance=..4,tag=ItemLoot404] run tellraw @s {"text":"You've already claimed this loot!","italic":true,"color":"gray"}
+execute if entity @e[x=1389,y=62,z=-1662,dy=3,type=armor_stand,scores={DayTime=0..999}] as @s[x=1121,y=76,z=-2138,distance=..4,tag=!ItemLoot404] run give @s cobblemon:choice_specs
+execute if entity @e[x=1389,y=62,z=-1662,dy=3,type=armor_stand,scores={DayTime=0..999}] as @s[x=1121,y=76,z=-2138,distance=..4,tag=!ItemLoot404] run tellraw @s {"text":"You received Choice Specs!","italic":true,"color":"gray"}
+execute if entity @e[x=1389,y=62,z=-1662,dy=3,type=armor_stand,scores={DayTime=0..999}] as @s[x=1121,y=76,z=-2138,distance=..4,tag=!ItemLoot404] run playsound minecraft:get_item ambient @s ~ ~ ~ 1 1 1
+execute if entity @e[x=1389,y=62,z=-1662,dy=3,type=armor_stand,scores={DayTime=0..999}] as @s[x=1121,y=76,z=-2138,distance=..4,tag=!ItemLoot404] run tag @s add ItemLoot404
 
-execute as @s[x=1121,y=76,z=-2138,distance=..4,tag=ItemLoot406] run tellraw @s {"text":"You've already claimed this loot!","italic":true,"color":"gray"}
-execute as @s[x=1121,y=76,z=-2138,distance=..4,tag=!ItemLoot406] run give @s cobblemon:wise_glasses
-execute as @s[x=1121,y=76,z=-2138,distance=..4,tag=!ItemLoot406] run tellraw @s {"text":"You found Wise Glasses!","italic":true,"color":"gray"}
-execute as @s[x=1121,y=76,z=-2138,distance=..4,tag=!ItemLoot406] run playsound minecraft:get_item ambient @s ~ ~ ~ 1 1 1
-execute as @s[x=1121,y=76,z=-2138,distance=..4,tag=!ItemLoot406] run tag @s add ItemLoot406
+execute if entity @e[x=1389,y=62,z=-1662,dy=3,type=armor_stand,scores={DayTime=1000..12999}] as @s[x=1121,y=76,z=-2138,distance=..4,tag=ItemLoot405] run tellraw @s {"text":"You've already claimed this loot!","italic":true,"color":"gray"}
+execute if entity @e[x=1389,y=62,z=-1662,dy=3,type=armor_stand,scores={DayTime=1000..12999}] as @s[x=1121,y=76,z=-2138,distance=..4,tag=!ItemLoot405] run give @s cobblemon:black_glasses
+execute if entity @e[x=1389,y=62,z=-1662,dy=3,type=armor_stand,scores={DayTime=1000..12999}] as @s[x=1121,y=76,z=-2138,distance=..4,tag=!ItemLoot405] run tellraw @s {"text":"You received Black Glasses!","italic":true,"color":"gray"}
+execute if entity @e[x=1389,y=62,z=-1662,dy=3,type=armor_stand,scores={DayTime=1000..12999}] as @s[x=1121,y=76,z=-2138,distance=..4,tag=!ItemLoot405] run playsound minecraft:get_item ambient @s ~ ~ ~ 1 1 1
+execute if entity @e[x=1389,y=62,z=-1662,dy=3,type=armor_stand,scores={DayTime=1000..12999}] as @s[x=1121,y=76,z=-2138,distance=..4,tag=!ItemLoot405] run tag @s add ItemLoot405
+
+execute if entity @e[x=1389,y=62,z=-1662,dy=3,type=armor_stand,scores={DayTime=13000..22999}] as @s[x=1121,y=76,z=-2138,distance=..4,tag=ItemLoot406] run tellraw @s {"text":"You've already claimed this loot!","italic":true,"color":"gray"}
+execute if entity @e[x=1389,y=62,z=-1662,dy=3,type=armor_stand,scores={DayTime=13000..22999}] as @s[x=1121,y=76,z=-2138,distance=..4,tag=!ItemLoot406] run give @s cobblemon:wise_glasses
+execute if entity @e[x=1389,y=62,z=-1662,dy=3,type=armor_stand,scores={DayTime=13000..22999}] as @s[x=1121,y=76,z=-2138,distance=..4,tag=!ItemLoot406] run tellraw @s {"text":"You received Wise Glasses!","italic":true,"color":"gray"}
+execute if entity @e[x=1389,y=62,z=-1662,dy=3,type=armor_stand,scores={DayTime=13000..22999}] as @s[x=1121,y=76,z=-2138,distance=..4,tag=!ItemLoot406] run playsound minecraft:get_item ambient @s ~ ~ ~ 1 1 1
+execute if entity @e[x=1389,y=62,z=-1662,dy=3,type=armor_stand,scores={DayTime=13000..22999}] as @s[x=1121,y=76,z=-2138,distance=..4,tag=!ItemLoot406] run tag @s add ItemLoot406
 
 #execute as @s[x=1143,y=76,z=-2005,distance=..4,tag=ItemLoot407] run tellraw @s {"text":"You've already claimed this loot!","italic":true,"color":"gray"}
 #execute as @s[x=1143,y=76,z=-2005,distance=..4,tag=!ItemLoot407] run give @s cobblemon:analog_watch
@@ -3178,11 +3190,11 @@ execute as @s[x=-567,y=89,z=-2960,distance=..4,tag=!ItemLoot564] run tag @s add 
 # execute as @s[x=,y=,z=,distance=..4,tag=!ItemLoot565] run playsound minecraft:get_item ambient @s ~ ~ ~ 1 1 1
 # execute as @s[x=,y=,z=,distance=..4,tag=!ItemLoot565] run tag @s add ItemLoot565
 
-execute as @s[x=-559,y=118,z=-3034,distance=..4,tag=Strength] run tellraw @s {"text":"You've already claimed this loot!","italic":true,"color":"gray"}
-execute as @s[x=-559,y=118,z=-3034,distance=..4,tag=!Strength] run givetm strength @s
-execute as @s[x=-559,y=118,z=-3034,distance=..4,tag=!Strength] run tellraw @s {"text":"You found the HM Strength!","italic":true,"color":"gray"}
-execute as @s[x=-559,y=118,z=-3034,distance=..4,tag=!Strength] run playsound minecraft:get_tm ambient @s ~ ~ ~ 1 1 1
-execute as @s[x=-559,y=118,z=-3034,distance=..4,tag=!Strength] run tag @s add Strength
+execute as @s[x=-559,y=118,z=-3033,distance=..7,tag=Strength] run tellraw @s {"text":"You've already claimed this loot!","italic":true,"color":"gray"}
+execute as @s[x=-559,y=118,z=-3033,distance=..7,tag=!Strength] run givetm strength @s
+execute as @s[x=-559,y=118,z=-3033,distance=..7,tag=!Strength] run tellraw @s {"text":"You received the HM Strength!","italic":true,"color":"gray"}
+execute as @s[x=-559,y=118,z=-3033,distance=..7,tag=!Strength] run playsound minecraft:get_tm ambient @s ~ ~ ~ 1 1 1
+execute as @s[x=-559,y=118,z=-3033,distance=..7,tag=!Strength] run tag @s add Strength
 
 execute as @s[x=-522,y=3,z=-3290,distance=..4,tag=ItemLoot566] run tellraw @s {"text":"You've already claimed this loot!","italic":true,"color":"gray"}
 execute as @s[x=-522,y=3,z=-3290,distance=..4,tag=!ItemLoot566] run give @s minecraft:heartbreak_pottery_sherd
@@ -3802,11 +3814,11 @@ execute as @s[x=571,y=78,z=-3352,distance=..4,tag=!ItemLoot669] run tag @s add I
 #execute as @s[x=621,y=78,z=-3399,distance=..4,tag=!ItemLoot670] run playsound minecraft:get_item ambient @s ~ ~ ~ 1 1 1
 #execute as @s[x=621,y=78,z=-3399,distance=..4,tag=!ItemLoot670] run tag @s add ItemLoot670
 
-execute as @s[x=561,y=78,z=-3421,distance=..4,tag=ItemLoot671] run tellraw @s {"text":"You've already claimed this loot!","italic":true,"color":"gray"}
-execute as @s[x=561,y=78,z=-3421,distance=..4,tag=!ItemLoot671] run givetm rockclimb @s
-execute as @s[x=561,y=78,z=-3421,distance=..4,tag=!ItemLoot671] run tellraw @s {"text":"You found the HM Rock Climb!","italic":true,"color":"gray"}
-execute as @s[x=561,y=78,z=-3421,distance=..4,tag=!ItemLoot671] run playsound minecraft:get_tm ambient @s ~ ~ ~ 1 1 1
-execute as @s[x=561,y=78,z=-3421,distance=..4,tag=!ItemLoot671] run tag @s add ItemLoot671
+execute as @s[x=561,y=78,z=-3421,distance=..4,tag=RockClimb] run tellraw @s {"text":"You've already claimed this loot!","italic":true,"color":"gray"}
+execute as @s[x=561,y=78,z=-3421,distance=..4,tag=!RockClimb] run givetm rockclimb @s
+execute as @s[x=561,y=78,z=-3421,distance=..4,tag=!RockClimb] run tellraw @s {"text":"You found the HM Rock Climb!","italic":true,"color":"gray"}
+execute as @s[x=561,y=78,z=-3421,distance=..4,tag=!RockClimb] run playsound minecraft:get_tm ambient @s ~ ~ ~ 1 1 1
+execute as @s[x=561,y=78,z=-3421,distance=..4,tag=!RockClimb] run tag @s add RockClimb
 
 execute as @s[x=684,y=78,z=-3466,distance=..4,tag=ItemLoot673] run tellraw @s {"text":"You've already claimed this loot!","italic":true,"color":"gray"}
 execute as @s[x=684,y=78,z=-3466,distance=..4,tag=!ItemLoot673] run give @s cobblemon:rare_candy
@@ -3891,7 +3903,6 @@ execute as @s[x=2962,y=34,z=-1344,distance=..4,tag=!ItemLoot687] run scoreboard 
 execute as @s[x=2962,y=34,z=-1344,distance=..4,tag=!ItemLoot687] run tellraw @s {"text":"You found $1,500!","italic":true,"color":"gray"}
 execute as @s[x=2962,y=34,z=-1344,distance=..4,tag=!ItemLoot687] run playsound minecraft:get_item ambient @s ~ ~ ~ 1 1 1
 execute as @s[x=2962,y=34,z=-1344,distance=..4,tag=!ItemLoot687] run tag @s add ItemLoot687
-
 
 advancement revoke @s only sinnoh:click/itemclick
 tag @s remove ItemLoot

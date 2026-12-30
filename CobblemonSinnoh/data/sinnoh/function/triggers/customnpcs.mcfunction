@@ -111,11 +111,15 @@ execute as @s[x=-375,y=90,z=-1313,distance=..5,scores={Temp=1..}] run opendialog
 execute as @s[x=-409,y=18,z=-803,distance=..6,tag=LotoIDCooldown] run opendialogue lotoid_cooldown @s
 execute as @s[x=-409,y=18,z=-803,distance=..6,tag=!LotoIDCooldown] run opendialogue lotoid_interaction @s
 
+#Celestic Town, glasses based on time of day
+execute as @s[x=1121,y=76,z=-2138,distance=..6] if entity @e[x=1389,y=62,z=-1662,dy=3,type=armor_stand,scores={DayTime=23000..}] run opendialogue celestic_supernerd_morning @s
+execute as @s[x=1121,y=76,z=-2138,distance=..6] if entity @e[x=1389,y=62,z=-1662,dy=3,type=armor_stand,scores={DayTime=0..999}] run opendialogue celestic_supernerd_morning @s
+execute as @s[x=1121,y=76,z=-2138,distance=..6] if entity @e[x=1389,y=62,z=-1662,dy=3,type=armor_stand,scores={DayTime=1000..12999}] run opendialogue celestic_supernerd_day @s
+execute as @s[x=1121,y=76,z=-2138,distance=..6] if entity @e[x=1389,y=62,z=-1662,dy=3,type=armor_stand,scores={DayTime=13000..22999}] run opendialogue celestic_supernerd_night @s
 
-
-
-
-
+#Route 221, random level map daily cooldown
+execute as @s[x=146,y=18,z=-803,distance=..6,tag=LevelManCooldown] run opendialogue lotoid_cooldown @s
+execute as @s[x=146,y=18,z=-803,distance=..6,tag=!LevelManCooldown] run opendialogue route221_oldman_interaction @s
 
 
 

@@ -23,6 +23,8 @@ tag @s remove LotoIDCooldown
 tag @s remove ItemLoot80
 tag @s remove ItemLoot207
 tag @s remove ItemLoot218
+tag @s remove ItemLoot282
+tag @s remove ItemLoot301
 
 
 

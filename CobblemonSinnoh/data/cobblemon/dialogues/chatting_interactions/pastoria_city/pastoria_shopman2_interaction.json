@@ -51,7 +51,25 @@
       "id": "page3",
       "speaker": "npc",
       "lines": [
-        "Which brings us to... All you can catch for just ¥500! Would you like to play a Safari Game?"
+        "Which brings us to... All you can catch for just $500! Would you like to play a Safari Game?"
+      ],
+      "input": {
+        "type": "option",
+        "vertical": false,
+        "options": [
+          {
+            "text": "Next",
+            "value": "next",
+            "action": "q.dialogue.set_page('page4');"
+          }
+        ]
+      }
+    },
+    {
+      "id": "page4",
+      "speaker": "npc",
+      "lines": [
+        "Just step on through the door!"
       ],
       "input": {
         "type": "option",
