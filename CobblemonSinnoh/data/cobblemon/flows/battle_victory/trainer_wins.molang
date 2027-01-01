@@ -1,0 +1,10 @@
+for_each(t.winner, c.player_winners, {
+    for_each(t.opponent, c.npcs, {
+        t.winner.player.data.beaten == 0 ? {
+            t.empty.0 = 0;
+            t.winner.player.data.beaten = t.empty;
+        };
+        q.set_variable(t.winner.player.data.beaten, t.opponent.npc.uuid, 1);
+        t.winner.player.save_data();
+    });
+});
