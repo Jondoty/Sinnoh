@@ -20,11 +20,17 @@
       "input": {
         "type": "option",
         "vertical": false,
-        "options": [
-          {
+        "options": [          {
+            "isVisible": "!q.player.has_tag('HeatranEncounter')",
             "text": "Next",
-            "value": "next",
+            "value": "no_move",
             "action": "q.dialogue.set_page('page2');"
+          },
+          {
+            "isVisible": "q.player.has_tag('HeatranEncounter')",
+            "text": "Next",
+            "value": "has_move",
+            "action": "q.dialogue.set_page('page5');"
           }
         ]
       }
@@ -52,6 +58,81 @@
       "speaker": "npc",
       "lines": [
         "Yeah, that outstanding documentary! I filmed that!"
+      ],
+      "input": {
+        "type": "option",
+        "vertical": false,
+        "options": [
+          {
+            "text": "Close",
+            "value": "close",
+            "action": [
+              "q.dialogue.close();"
+            ]
+          }
+        ]
+      }
+    },
+
+    {
+      "id": "page5",
+      "speaker": "npc",
+      "lines": [
+        "“The Eruption of Stark Mountain? The mystery of the fiery Pokémon asleep deep in the volcano!”"
+      ],
+      "input": {
+        "type": "option",
+        "vertical": false,
+        "options": [
+          {
+            "text": "Next",
+            "value": "next",
+            "action": "q.dialogue.set_page('page6');"
+          }
+        ]
+      }
+    },
+    {
+      "id": "page6",
+      "speaker": "npc",
+      "lines": [
+        "I was all set to produce that documentary, but it's a no go."
+      ],
+      "input": {
+        "type": "option",
+        "vertical": false,
+        "options": [
+          {
+            "text": "Next",
+            "value": "next",
+            "action": "q.dialogue.set_page('page7');"
+          }
+        ]
+      }
+    },
+    {
+      "id": "page7",
+      "speaker": "npc",
+      "lines": [
+        "There's not much of a show without capturing Heatran on film."
+      ],
+      "input": {
+        "type": "option",
+        "vertical": false,
+        "options": [
+          {
+            "text": "Next",
+            "value": "next",
+            "action": "q.dialogue.set_page('page8');"
+          }
+        ]
+      }
+    },
+    {
+      "id": "page8",
+      "speaker": "npc",
+      "lines": [
+        "Oh, well. The world's a huge place. There're plenty of other mysteries!"
       ],
       "input": {
         "type": "option",

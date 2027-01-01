@@ -17,7 +17,7 @@
       "lines": [
         {
           "type": "expression",
-          "expression": "'I came to see ' + q.player.username + ''s Catching Show with Daddy.';"
+          "expression": "'I came to see ' + q.player.username + 's Catching Show with Daddy.';"
         }
       ],
       "input": {

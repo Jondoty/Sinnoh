@@ -1,0 +1,557 @@
+{
+  "speakers": {
+    "npc": {
+      "name": "Item Expert",
+      "face": {
+        "type": "artificial",
+        "modelType": "npc",
+        "identifier": "cobblemon:biker",
+        "isLeftSide": true
+      }
+    }
+  },
+  "pages": [
+    {
+      "id": "greeting",
+      "speaker": "npc",
+      "lines": [
+        "I am the Item Expert! I have mastery in the way of items!"
+      ],
+      "input": {
+        "type": "option",
+        "vertical": false,
+        "options": [
+          {
+            "text": "Next",
+            "value": "next",
+            "action": "q.dialogue.set_page('page2');"
+          }
+        ]
+      }
+    },
+    {
+      "id": "page2",
+      "speaker": "npc",
+      "lines": [
+        "Your Pokémon... Do they hold items? The better the item they hold, the  stronger they become."
+      ],
+      "input": {
+        "type": "option",
+        "vertical": false,
+        "options": [
+          {
+            "text": "Next",
+            "value": "next",
+            "action": "q.dialogue.set_page('page4');"
+          }
+        ]
+      }
+    },
+    {
+      "id": "page4",
+      "speaker": "npc",
+      "lines": [
+        "There are items that are worthy of my recommendation. Care to know?"
+      ],
+      "input": {
+        "type": "option",
+        "vertical": false,
+        "options": [
+          {
+            "text": "Yes",
+            "value": "yes",
+            "action": "q.dialogue.set_page('page5');"
+          },
+          {
+            "text": "No",
+            "value": "no",
+            "action": "q.dialogue.set_page('end1');"
+          }
+        ]
+      }
+    },
+    {
+      "id": "page5",
+      "speaker": "npc",
+      "lines": [
+        "Which item would you like me to describe?"
+      ],
+      "input": {
+        "type": "option",
+        "vertical": true,
+        "options": [
+          {
+            "text": "Lum Berry",
+            "value": "lum_berry",
+            "action": "q.dialogue.set_page('lumberry1');"
+          },
+          {
+            "text": "Focus Sash",
+            "value": "focus_sash",
+            "action": "q.dialogue.set_page('focussash1');"
+          },
+          {
+            "text": "Expert Belt",
+            "value": "expert_belt",
+            "action": "q.dialogue.set_page('expertbelt1');"
+          },
+          {
+            "text": "Life Orb",
+            "value": "life_orb",
+            "action": "q.dialogue.set_page('lifeorb1');"
+          },
+          {
+            "text": "More >>",
+            "value": "more",
+            "action": "q.dialogue.set_page('page6');"
+          }
+        ]
+      }
+    },
+        {
+      "id": "page6",
+      "speaker": "npc",
+      "lines": [
+        "Which item would you like me to describe?"
+      ],
+      "input": {
+        "type": "option",
+        "vertical": true,
+        "options": [
+          {
+            "text": "Choice Scarf",
+            "value": "choice_scarf",
+            "action": "q.dialogue.set_page('choicescarf1');"
+          },
+          {
+            "text": "Choice Band",
+            "value": "choice_band",
+            "action": "q.dialogue.set_page('choiceband1');"
+          },
+          {
+            "text": "Choice Specs",
+            "value": "choice_specs",
+            "action": "q.dialogue.set_page('choicespecs1');"
+          },
+          {
+            "text": "Leftovers",
+            "value": "leftovers",
+            "action": "q.dialogue.set_page('leftovers1');"
+          },
+          {
+            "text": "<< Previous",
+            "value": "previous",
+            "action": "q.dialogue.set_page('page5');"
+          }
+        ]
+      }
+    },
+
+
+
+
+    {
+      "id": "lumberry1",
+      "speaker": "npc",
+      "lines": [
+        "Lum Berry! When held by a Pokémon, it instantly heals status problems."
+      ],
+      "input": {
+        "type": "option",
+        "vertical": false,
+        "options": [
+          {
+            "text": "Next",
+            "value": "next",
+            "action": "q.dialogue.set_page('lumberry2');"
+          }
+        ]
+      }
+    },
+    {
+      "id": "lumberry2",
+      "speaker": "npc",
+      "lines": [
+        "Like sleep, paralysis, confusion, that sort of thing."
+      ],
+      "input": {
+        "type": "option",
+        "vertical": false,
+        "options": [
+          {
+            "text": "Next",
+            "value": "next",
+            "action": "q.dialogue.set_page('lumberry3');"
+          }
+        ]
+      }
+    },
+    {
+      "id": "lumberry3",
+      "speaker": "npc",
+      "lines": [
+        "It's a berry, though, so it's gone if it's used."
+      ],
+      "input": {
+        "type": "option",
+        "vertical": false,
+        "options": [
+          {
+            "text": "Next",
+            "value": "next",
+            "action": "q.dialogue.set_page('page4');"
+          }
+        ]
+      }
+    },
+
+
+
+    {
+      "id": "focussash1",
+      "speaker": "npc",
+      "lines": [
+        "Focus Sash! This hold item will prevent a Pokémon with full HP from a one-hit KO."
+      ],
+      "input": {
+        "type": "option",
+        "vertical": false,
+        "options": [
+          {
+            "text": "Next",
+            "value": "next",
+            "action": "q.dialogue.set_page('focussash2');"
+          }
+        ]
+      }
+    },
+    {
+      "id": "focussash2",
+      "speaker": "npc",
+      "lines": [
+        "The holding Pokémon will survive an attack like that leaving just one HP."
+      ],
+      "input": {
+        "type": "option",
+        "vertical": false,
+        "options": [
+          {
+            "text": "Next",
+            "value": "next",
+            "action": "q.dialogue.set_page('focussash3');"
+          }
+        ]
+      }
+    },
+    {
+      "id": "focussash3",
+      "speaker": "npc",
+      "lines": [
+        "Being able to get one turn in has huge implications for battle strategists!"
+      ],
+      "input": {
+        "type": "option",
+        "vertical": false,
+        "options": [
+          {
+            "text": "Next",
+            "value": "next",
+            "action": "q.dialogue.set_page('page4');"
+          }
+        ]
+      }
+    },
+
+    
+
+    {
+      "id": "expertbelt1",
+      "speaker": "npc",
+      "lines": [
+        "Expert Belt! This hold item boosts the power of a super-effective move to 120%."
+      ],
+      "input": {
+        "type": "option",
+        "vertical": false,
+        "options": [
+          {
+            "text": "Next",
+            "value": "next",
+            "action": "q.dialogue.set_page('expertbelt2');"
+          }
+        ]
+      }
+    },
+    {
+      "id": "expertbelt2",
+      "speaker": "npc",
+      "lines": [
+        "It'd be useful for a Pokémon that knows different types of moves."
+      ],
+      "input": {
+        "type": "option",
+        "vertical": false,
+        "options": [
+          {
+            "text": "Next",
+            "value": "next",
+            "action": "q.dialogue.set_page('page4');"
+          }
+        ]
+      }
+    },
+
+    
+
+    {
+      "id": "lifeorb1",
+      "speaker": "npc",
+      "lines": [
+        "Life Orb! This hold item boosts the power of all the Pokémon's moves to 130%!"
+      ],
+      "input": {
+        "type": "option",
+        "vertical": false,
+        "options": [
+          {
+            "text": "Next",
+            "value": "next",
+            "action": "q.dialogue.set_page('lifeorb2');"
+          }
+        ]
+      }
+    },
+    {
+      "id": "lifeorb2",
+      "speaker": "npc",
+      "lines": [
+        "However! It also takes 10% of the holder's HP every time a move is used."
+      ],
+      "input": {
+        "type": "option",
+        "vertical": false,
+        "options": [
+          {
+            "text": "Next",
+            "value": "next",
+            "action": "q.dialogue.set_page('page4');"
+          }
+        ]
+      }
+    },
+
+    
+
+    {
+      "id": "choicescarf1",
+      "speaker": "npc",
+      "lines": [
+        "Choice Scarf! This hold item boosts the Speed of the Pokémon to 150%!"
+      ],
+      "input": {
+        "type": "option",
+        "vertical": false,
+        "options": [
+          {
+            "text": "Next",
+            "value": "next",
+            "action": "q.dialogue.set_page('choicescarf2');"
+          }
+        ]
+      }
+    },
+    {
+      "id": "choicescarf2",
+      "speaker": "npc",
+      "lines": [
+        "However, and beware of this, it will only allow one move to be used."
+      ],
+      "input": {
+        "type": "option",
+        "vertical": false,
+        "options": [
+          {
+            "text": "Next",
+            "value": "next",
+            "action": "q.dialogue.set_page('page4');"
+          }
+        ]
+      }
+    },
+
+    
+
+    {
+      "id": "choiceband1",
+      "speaker": "npc",
+      "lines": [
+        "Choice Band! This hold item boosts the Attack stat of the Pokémon to 150%."
+      ],
+      "input": {
+        "type": "option",
+        "vertical": false,
+        "options": [
+          {
+            "text": "Next",
+            "value": "next",
+            "action": "q.dialogue.set_page('choiceband2');"
+          }
+        ]
+      }
+    },
+    {
+      "id": "choiceband2",
+      "speaker": "npc",
+      "lines": [
+        "Beware, it has no effect on the Special Attack stat. Make no mistake of it."
+      ],
+      "input": {
+        "type": "option",
+        "vertical": false,
+        "options": [
+          {
+            "text": "Next",
+            "value": "next",
+            "action": "q.dialogue.set_page('page4');"
+          }
+        ]
+      }
+    },
+
+    
+
+    {
+      "id": "choicespecs1",
+      "speaker": "npc",
+      "lines": [
+        "Choice Specs! This hold item boosts the Special Attack stat of the Pokémon to 150%."
+      ],
+      "input": {
+        "type": "option",
+        "vertical": false,
+        "options": [
+          {
+            "text": "Next",
+            "value": "next",
+            "action": "q.dialogue.set_page('choicespecs2');"
+          }
+        ]
+      }
+    },
+    {
+      "id": "choicespecs2",
+      "speaker": "npc",
+      "lines": [
+        "Beware, it has no effect on the Attack stat. Make no mistake of it."
+      ],
+      "input": {
+        "type": "option",
+        "vertical": false,
+        "options": [
+          {
+            "text": "Next",
+            "value": "next",
+            "action": "q.dialogue.set_page('page4');"
+          }
+        ]
+      }
+    },
+
+
+
+    {
+      "id": "leftovers1",
+      "speaker": "npc",
+      "lines": [
+        "Leftovers! At the end of a turn, after both sides have made their moves, this hold item restores HP by about 6%."
+      ],
+      "input": {
+        "type": "option",
+        "vertical": false,
+        "options": [
+          {
+            "text": "Next",
+            "value": "next",
+            "action": "q.dialogue.set_page('leftovers2');"
+          }
+        ]
+      }
+    },
+    {
+      "id": "leftovers2",
+      "speaker": "npc",
+      "lines": [
+        "The recovered HP could well be the difference in a tight battle."
+      ],
+      "input": {
+        "type": "option",
+        "vertical": false,
+        "options": [
+          {
+            "text": "Next",
+            "value": "next",
+            "action": "q.dialogue.set_page('page4');"
+          }
+        ]
+      }
+    },
+
+
+    {
+      "id": "end1",
+      "speaker": "npc",
+      "lines": [
+        "There's a great variety of other items, of course."
+      ],
+      "input": {
+        "type": "option",
+        "vertical": false,
+        "options": [
+          {
+            "text": "Next",
+            "value": "next",
+            "action": "q.dialogue.set_page('end2');"
+          }
+        ]
+      }
+    },
+    {
+      "id": "end2",
+      "speaker": "npc",
+      "lines": [
+        "The kinds of items to be held will also depend on your battle strategy."
+      ],
+      "input": {
+        "type": "option",
+        "vertical": false,
+        "options": [
+          {
+            "text": "Next",
+            "value": "next",
+            "action": "q.dialogue.set_page('end3');"
+          }
+        ]
+      }
+    },
+    {
+      "id": "end3",
+      "speaker": "npc",
+      "lines": [
+        "All I can say in conclusion is that you'll never know until you try!"
+      ],
+      "input": {
+        "type": "option",
+        "vertical": false,
+        "options": [
+          {
+            "text": "Close",
+            "value": "close",
+            "action": [
+              "q.dialogue.close();"
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

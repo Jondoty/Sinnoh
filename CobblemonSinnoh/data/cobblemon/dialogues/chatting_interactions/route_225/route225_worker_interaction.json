@@ -1,4 +1,6 @@
 {
+
+"initializationAction": "(q.player.has_tag('ItemLoot495')) ? { q.dialogue.set_page('page2'); };",
   "speakers": {
     "npc": {
       "name": "     ",
@@ -24,7 +26,10 @@
           {
             "text": "Next",
             "value": "next",
-            "action": "q.dialogue.set_page('page2');"
+            "action": [
+              "q.run_command('execute as ' + q.player.username + ' run function sinnoh:triggers/itemlootgive');",
+              "q.dialogue.set_page('page2');"
+            ]
           }
         ]
       }

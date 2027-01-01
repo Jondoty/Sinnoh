@@ -1,4 +1,5 @@
 {
+"initializationAction": "(q.player.has_tag('ItemLoot484')) ? { q.dialogue.set_page('page4'); };",
   "speakers": {
     "npc": {
       "name": "     ",
@@ -22,8 +23,13 @@
         "vertical": false,
         "options": [
           {
-            "text": "Next",
-            "value": "next",
+            "text": "Yes",
+            "value": "yes",
+            "action": "q.dialogue.set_page('page3');"
+          },
+          {
+            "text": "No",
+            "value": "no",
             "action": "q.dialogue.set_page('page2');"
           }
         ]
@@ -33,16 +39,18 @@
       "id": "page2",
       "speaker": "npc",
       "lines": [
-        "No) Don't you like to fish?"
+        "Don't you like to fish?"
       ],
       "input": {
         "type": "option",
         "vertical": false,
         "options": [
           {
-            "text": "Next",
-            "value": "next",
-            "action": "q.dialogue.set_page('page3');"
+            "text": "Close",
+            "value": "close",
+            "action": [
+              "q.dialogue.close();"
+            ]
           }
         ]
       }
@@ -51,7 +59,7 @@
       "id": "page3",
       "speaker": "npc",
       "lines": [
-        "Yes) Hmm! We're of identical minds! Hmm! Take this Super Rod!"
+        "Hmm! We're of identical minds! Hmm! Take this Super Rod!"
       ],
       "input": {
         "type": "option",
@@ -60,7 +68,10 @@
           {
             "text": "Next",
             "value": "next",
-            "action": "q.dialogue.set_page('page4');"
+            "action": [
+              "q.run_command('execute as ' + q.player.username + ' run function sinnoh:triggers/itemlootgive');",
+              "q.dialogue.set_page('page4');"
+            ]
           }
         ]
       }

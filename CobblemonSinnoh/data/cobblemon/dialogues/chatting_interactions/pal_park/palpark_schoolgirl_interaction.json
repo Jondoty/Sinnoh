@@ -51,16 +51,18 @@
       "id": "page3",
       "speaker": "npc",
       "lines": [
-        "I've never seen some Pokémon. Would you show me if you had one?"
+        "I've never seen some Pokémon."
       ],
       "input": {
         "type": "option",
         "vertical": false,
         "options": [
           {
-            "text": "Next",
-            "value": "next",
-            "action": "q.dialogue.set_page('page4');"
+            "text": "Close",
+            "value": "close",
+            "action": [
+              "q.dialogue.close();"
+            ]
           }
         ]
       }
@@ -69,7 +71,7 @@
       "id": "page4",
       "speaker": "npc",
       "lines": [
-        "Let me see... A Pokémon that does nothing but eat and sleep."
+        " Would you show me if you had one? Let me see... A Pokémon that does nothing but eat and sleep."
       ],
       "input": {
         "type": "option",
