@@ -44,6 +44,11 @@ execute as @s[x=-563,y=113,z=-3017,distance=..15,tag=!Strength] unless entity @e
 
 #Legendaries
 
+#Gives player the Azure Flute loot once Pokemon League has been beaten
+execute as @p[x=-687,y=48,z=-30,distance=..30,tag=PokemonLeague] if block -687 48 -30 air positioned -687 48 -30 run function sinnoh:spawn/itemloot
+execute as @p[x=-687,y=48,z=-30,distance=..30,tag=!PokemonLeague] unless block -687 48 -30 air run kill @e[x=-687,y=48,z=-30,dy=3,type=interaction]
+execute as @p[x=-687,y=48,z=-30,distance=..30,tag=!PokemonLeague] unless block -687 48 -30 air run setblock -687 48 -30 air
+
 #Girtaina
 #Spawns portal on Spear Pillar
 execute as @s[x=1174,y=213,z=873,distance=..50,tag=!GiratinaEncounter] unless entity @e[x=1174,y=213,z=873,distance=..3,type=armor_stand] run summon minecraft:armor_stand 1174 213 873.0 {ShowArms:1b,Invisible:1b,ArmorItems:[{},{},{},{id:"iron_hoe",Count:1,components:{"minecraft:custom_model_data":1}}],ArmorDropChances:[0f,0f,0f,0f],DisabledSlots:4144959,Rotation:[90.0f,0.0f]}

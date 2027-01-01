@@ -1,4 +1,6 @@
 {
+  "escapeAction": [],
+  "initializationAction": "(q.player.has_tag('ItemLoot555')) ? { q.dialogue.set_page('page5'); };",
   "speakers": {
     "npc": {
       "name": "     ",
@@ -60,7 +62,10 @@
           {
             "text": "Next",
             "value": "next",
-            "action": "q.dialogue.set_page('page4');"
+            "action": [
+              "q.run_command('execute as ' + q.player.username + ' run function sinnoh:triggers/itemlootgive');",
+              "q.dialogue.set_page('page4');"
+            ]
           }
         ]
       }
@@ -78,7 +83,11 @@
           {
             "text": "Next",
             "value": "next",
-            "action": "q.dialogue.set_page('page5');"
+            "action": [
+              "q.run_command('execute as ' + q.player.username + ' run function sinnoh:triggers/itemlootgive');",
+              "q.run_command('execute as ' + q.player.username + ' run tag @s add ItemLoot555');",
+              "q.dialogue.set_page('page5');"
+            ]
           }
         ]
       }

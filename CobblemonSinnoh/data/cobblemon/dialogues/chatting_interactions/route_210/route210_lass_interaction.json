@@ -1,4 +1,5 @@
 {
+"initializationAction": "(q.player.has_tag('ItemLoot385')) ? { q.dialogue.set_page('page3'); };",
   "speakers": {
     "npc": {
       "name": "     ",

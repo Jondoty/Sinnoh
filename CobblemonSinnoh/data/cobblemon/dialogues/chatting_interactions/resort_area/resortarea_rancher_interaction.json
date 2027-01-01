@@ -33,16 +33,18 @@
       "id": "page2",
       "speaker": "npc",
       "lines": [
-        "I learn so much just sitting here. I absorb knowledge! I learned about the Pokétch app Marking Map, for instance."
+        "I learn so much just sitting here. I absorb knowledge!"
       ],
       "input": {
         "type": "option",
         "vertical": false,
         "options": [
           {
-            "text": "Next",
-            "value": "next",
-            "action": "q.dialogue.set_page('page3');"
+            "text": "Close",
+            "value": "close",
+            "action": [
+              "q.dialogue.close();"
+            ]
           }
         ]
       }
@@ -51,7 +53,7 @@
       "id": "page3",
       "speaker": "npc",
       "lines": [
-        "They say the Marking Map can track Pokémon that travel around."
+        "I learned about the Pokétch app Marking Map, for instance. They say the Marking Map can track Pokémon that travel around."
       ],
       "input": {
         "type": "option",

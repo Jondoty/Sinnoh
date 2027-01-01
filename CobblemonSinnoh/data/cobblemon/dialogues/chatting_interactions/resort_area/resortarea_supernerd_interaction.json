@@ -76,8 +76,13 @@
         "vertical": false,
         "options": [
           {
-            "text": "Next",
-            "value": "next",
+            "text": "Yes",
+            "value": "yes",
+            "action": "q.dialogue.set_page('page7');"
+          },
+          {
+            "text": "No",
+            "value": "no",
             "action": "q.dialogue.set_page('page5');"
           }
         ]
@@ -87,7 +92,7 @@
       "id": "page5",
       "speaker": "npc",
       "lines": [
-        "No) What, I still strike you as shady? I daresay I can't blame you, though. An offer to get a Villa for free... That does throw up red flags, I agree."
+        "What, I still strike you as shady? I daresay I can't blame you, though."
       ],
       "input": {
         "type": "option",
@@ -105,7 +110,7 @@
       "id": "page6",
       "speaker": "npc",
       "lines": [
-        "Yes) Whew, that's a load off my mind."
+        "An offer to get a Villa for free... That does throw up red flags, I agree."
       ],
       "input": {
         "type": "option",
@@ -114,7 +119,7 @@
           {
             "text": "Next",
             "value": "next",
-            "action": "q.dialogue.set_page('page7');"
+            "action": "q.dialogue.set_page('page8');"
           }
         ]
       }
@@ -123,7 +128,7 @@
       "id": "page7",
       "speaker": "npc",
       "lines": [
-        "The original owner was from Hoenn, see? The owner collected up all the rare stones of Sinnoh and went back home."
+        "Whew, that's a load off my mind."
       ],
       "input": {
         "type": "option",
@@ -141,7 +146,7 @@
       "id": "page8",
       "speaker": "npc",
       "lines": [
-        "I somehow got saddled with this place as if it were some gift. There's no figuring what rich folks will think of next."
+        "The original owner was from Hoenn, see? The owner collected up all the rare stones of Sinnoh and went back home."
       ],
       "input": {
         "type": "option",
@@ -157,6 +162,24 @@
     },
     {
       "id": "page9",
+      "speaker": "npc",
+      "lines": [
+        "I somehow got saddled with this place as if it were some gift. There's no figuring what rich folks will think of next."
+      ],
+      "input": {
+        "type": "option",
+        "vertical": false,
+        "options": [
+          {
+            "text": "Next",
+            "value": "next",
+            "action": "q.dialogue.set_page('page10');"
+          }
+        ]
+      }
+    },
+    {
+      "id": "page10",
       "speaker": "npc",
       "lines": [
         "Still, I thank you for helping me out. Go check it out, will you?"

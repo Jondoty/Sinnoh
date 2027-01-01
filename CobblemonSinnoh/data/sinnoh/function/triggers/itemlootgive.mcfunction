@@ -13,7 +13,7 @@ execute as @s[x=-733,y=68,z=36,distance=..4,tag=!ItemLoot1] run tag @s add ItemL
 execute as @s[x=-687,y=48,z=-30,distance=..4,tag=ItemLoot2] run tellraw @s {"text":"You've already claimed this loot!","italic":true,"color":"gray"}
 execute as @s[x=-687,y=48,z=-30,distance=..4,tag=!ItemLoot2] run function sinnoh:spawn/azureflute
 execute as @s[x=-687,y=48,z=-30,distance=..4,tag=!ItemLoot2] run tellraw @s {"text":"You found the Azure Flute!","italic":true,"color":"gray"}
-execute as @s[x=-687,y=48,z=-30,distance=..4,tag=!ItemLoot2] run playsound minecraft:get_item ambient @s ~ ~ ~ 1 1 1
+execute as @s[x=-687,y=48,z=-30,distance=..4,tag=!ItemLoot2] run playsound minecraft:get_keyitem ambient @s ~ ~ ~ 1 1 1
 execute as @s[x=-687,y=48,z=-30,distance=..4,tag=!ItemLoot2] run tag @s add ItemLoot2
 
 execute as @s[x=-555,y=68,z=-273,distance=..4,tag=ItemLoot3] run tellraw @s {"text":"You've already claimed this loot!","italic":true,"color":"gray"}
@@ -3130,11 +3130,11 @@ execute as @s[x=3221,y=66,z=-2946,distance=..4,tag=!ItemLoot554] run tellraw @s 
 execute as @s[x=3221,y=66,z=-2946,distance=..4,tag=!ItemLoot554] run playsound minecraft:get_item ambient @s ~ ~ ~ 1 1 1
 execute as @s[x=3221,y=66,z=-2946,distance=..4,tag=!ItemLoot554] run tag @s add ItemLoot554
 
-execute as @s[x=3136,y=66,z=-2877,distance=..4,tag=ItemLoot555] run tellraw @s {"text":"You've already claimed this loot!","italic":true,"color":"gray"}
-execute as @s[x=3136,y=66,z=-2877,distance=..4,tag=!ItemLoot555] run scoreboard players add @s Money 5000
-execute as @s[x=3136,y=66,z=-2877,distance=..4,tag=!ItemLoot555] run tellraw @s {"text":"You found $5,000!","italic":true,"color":"gray"}
-execute as @s[x=3136,y=66,z=-2877,distance=..4,tag=!ItemLoot555] run playsound minecraft:get_item ambient @s ~ ~ ~ 1 1 1
-execute as @s[x=3136,y=66,z=-2877,distance=..4,tag=!ItemLoot555] run tag @s add ItemLoot555
+execute as @s[x=3136,y=66,z=-2877,distance=..5,tag=ItemLoot555] run tellraw @s {"text":"You've already claimed this loot!","italic":true,"color":"gray"}
+execute as @s[x=3136,y=66,z=-2877,distance=..5,tag=!ItemLoot555] run scoreboard players add @s Money 5000
+execute as @s[x=3136,y=66,z=-2877,distance=..5,tag=!ItemLoot555] run tellraw @s {"text":"You received $5,000!","italic":true,"color":"gray"}
+execute as @s[x=3136,y=66,z=-2877,distance=..5,tag=!ItemLoot555] run playsound minecraft:get_item ambient @s ~ ~ ~ 1 1 1
+
 
 execute as @s[x=3216,y=66,z=-2834,distance=..4,tag=ItemLoot556] run tellraw @s {"text":"You've already claimed this loot!","italic":true,"color":"gray"}
 execute as @s[x=3216,y=66,z=-2834,distance=..4,tag=!ItemLoot556] run give @s cobblemon:protein

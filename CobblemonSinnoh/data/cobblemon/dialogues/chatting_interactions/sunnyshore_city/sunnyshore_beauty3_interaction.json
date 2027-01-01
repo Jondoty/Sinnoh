@@ -1,4 +1,5 @@
 {
+"initializationAction": "(q.player.has_tag('JuliaRibbons')) ? { q.dialogue.set_page('page7'); };",
   "speakers": {
     "npc": {
       "name": "     ",
