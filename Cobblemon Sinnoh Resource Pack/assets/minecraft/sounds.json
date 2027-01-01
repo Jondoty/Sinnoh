@@ -6,5 +6,109 @@
         "stream": true
       }
     ]
+  },
+  "arceus": {
+    "sounds": [
+      {
+        "name": "arceus",
+        "stream": true
+      }
+    ]
+  },
+  "azelf": {
+    "sounds": [
+      {
+        "name": "azelf",
+        "stream": true
+      }
+    ]
+  },
+  "cresselia": {
+    "sounds": [
+      {
+        "name": "cresselia",
+        "stream": true
+      }
+    ]
+  },
+  "darkrai": {
+    "sounds": [
+      {
+        "name": "darkrai",
+        "stream": true
+      }
+    ]
+  },
+  "dialgia": {
+    "sounds": [
+      {
+        "name": "dialgia",
+        "stream": true
+      }
+    ]
+  },
+  "giratina": {
+    "sounds": [
+      {
+        "name": "giratina",
+        "stream": true
+      }
+    ]
+  },
+  "heatran": {
+    "sounds": [
+      {
+        "name": "heatran",
+        "stream": true
+      }
+    ]
+  },
+  "mesprit": {
+    "sounds": [
+      {
+        "name": "mesprit",
+        "stream": true
+      }
+    ]
+  },
+  "palkia": {
+    "sounds": [
+      {
+        "name": "palkia",
+        "stream": true
+      }
+    ]
+  },
+  "regigigas": {
+    "sounds": [
+      {
+        "name": "regigigas",
+        "stream": true
+      }
+    ]
+  },
+  "rotom": {
+    "sounds": [
+      {
+        "name": "rotom",
+        "stream": true
+      }
+    ]
+  },
+  "shaymin": {
+    "sounds": [
+      {
+        "name": "shaymin",
+        "stream": true
+      }
+    ]
+  },
+  "uxie": {
+    "sounds": [
+      {
+        "name": "uxie",
+        "stream": true
+      }
+    ]
   }
 }
