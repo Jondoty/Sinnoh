@@ -1,5 +1,6 @@
 {
     "initializationAction": [
+        "t.beaten = 0; q.player.data.beaten != 0 ? { t.beaten = q.get_variable(q.player.data.beaten, q.npc.uuid); }; t.beaten == 1 ? { q.dialogue.set_page('beaten2'); } : { q.dialogue.set_page('greeting'); };"
     ],
     "escapeAction": [
         "q.dialogue.close();"
@@ -237,6 +238,245 @@
                     {
                         "text": "No",
                         "value": "no",
+                        "action": [
+                            "q.dialogue.close();"
+                        ]
+                    }
+                ]
+            }
+        },
+        {
+            "id": "beaten2",
+            "speaker": "npc",
+            "lines": [
+                "I am dumbfounded!"
+            ],
+            "input": {
+                "type": "option",
+                "vertical": false,
+                "options": [
+                    {
+                        "text": "Next",
+                        "value": "next",
+                        "action": "q.dialogue.set_page('beaten3');"
+                    }
+                ]
+            }
+        },
+        {
+            "id": "beaten3",
+            "speaker": "npc",
+            "lines": [
+                "So very, very strong!"
+            ],
+            "input": {
+                "type": "option",
+                "vertical": false,
+                "options": [
+                    {
+                        "text": "Next",
+                        "value": "next",
+                        "action": "q.dialogue.set_page('beaten4');"
+                    }
+                ]
+            }
+        },
+        {
+            "id": "beaten4",
+            "speaker": "npc",
+            "lines": [
+                "You, your Pokémon, so strong!"
+            ],
+            "input": {
+                "type": "option",
+                "vertical": false,
+                "options": [
+                    {
+                        "text": "Next",
+                        "value": "next",
+                        "action": "q.dialogue.set_page('beaten5');"
+                    }
+                ]
+            }
+        },
+        {
+            "id": "beaten5",
+            "speaker": "npc",
+            "lines": [
+                "Your power is admirable!"
+            ],
+            "input": {
+                "type": "option",
+                "vertical": false,
+                "options": [
+                    {
+                        "text": "Next",
+                        "value": "next",
+                        "action": "q.dialogue.set_page('beaten6');"
+                    }
+                ]
+            }
+        },
+        {
+            "id": "beaten5",
+            "speaker": "npc",
+            "lines": [
+                "I shall honor it with this Gym Badge!"
+            ],
+            "input": {
+                "type": "option",
+                "vertical": false,
+                "options": [
+                    {
+                        "text": "Next",
+                        "value": "next",
+                        "action": "q.dialogue.set_page('beaten6');"
+                    }
+                ]
+            }
+        },
+        {
+            "id": "beaten6",
+            "speaker": "npc",
+            "lines": [
+                "That Badge will let you use the hidden move Defog outside of battle. "
+            ],
+            "input": {
+                "type": "option",
+                "vertical": false,
+                "options": [
+                    {
+                        "text": "Next",
+                        "value": "next",
+                        "action": "q.dialogue.set_page('beaten7');"
+                    }
+                ]
+            }
+        },
+        {
+            "id": "beaten7",
+            "speaker": "npc",
+            "lines": [
+                "Also, you can make use of this Technical Machine. That is what I think."
+            ],
+            "input": {
+                "type": "option",
+                "vertical": false,
+                "options": [
+                    {
+                        "text": "Next",
+                        "value": "next",
+                        "action": [
+                            "q.run_command('execute as ' + q.player.username + ' run playsound minecraft:get_tm ambient @s ~ ~ ~ 1 1 1');",
+                            "q.dialogue.set_page('beaten8');"
+                        ]
+                    }
+                ]
+            }
+        },
+        {
+            "id": "beaten8",
+            "speaker": "npc",
+            "lines": [
+                "That TM... It contains Shadow Claw. "
+            ],
+            "input": {
+                "type": "option",
+                "vertical": false,
+                "options": [
+                    {
+                        "text": "Next",
+                        "value": "next",
+                        "action": "q.dialogue.set_page('beaten9');"
+                    }
+                ]
+            }
+        },
+        {
+            "id": "beaten9",
+            "speaker": "npc",
+            "lines": [
+                "A very startling move it is. Its hits turn critical often!"
+            ],
+            "input": {
+                "type": "option",
+                "vertical": false,
+                "options": [
+                    {
+                        "text": "Next",
+                        "value": "next",
+                        "action": "q.dialogue.set_page('beaten10');"
+                    }
+                ]
+            }
+        },
+        {
+            "id": "beaten10",
+            "speaker": "npc",
+            "lines": [
+                "Three Gym Badges... "
+            ],
+            "input": {
+                "type": "option",
+                "vertical": false,
+                "options": [
+                    {
+                        "text": "Next",
+                        "value": "next",
+                        "action": "q.dialogue.set_page('beaten11');"
+                    }
+                ]
+            }
+        },
+        {
+            "id": "beaten11",
+            "speaker": "npc",
+            "lines": [
+                "But you must not forget this. There are many other Trainers. "
+            ],
+            "input": {
+                "type": "option",
+                "vertical": false,
+                "options": [
+                    {
+                        "text": "Next",
+                        "value": "next",
+                        "action": "q.dialogue.set_page('beaten12');"
+                    }
+                ]
+            }
+        },
+        {
+            "id": "beaten12",
+            "speaker": "npc",
+            "lines": [
+                "Strong Trainers, too. There are many more in Sinnoh. "
+            ],
+            "input": {
+                "type": "option",
+                "vertical": false,
+                "options": [
+                    {
+                        "text": "Next",
+                        "value": "next",
+                        "action": "q.dialogue.set_page('beaten13');"
+                    }
+                ]
+            }
+        },
+        {
+            "id": "beaten13",
+            "speaker": "npc",
+            "lines": [
+                "Have patience! You must become stronger, one at a time."
+            ],
+            "input": {
+                "type": "option",
+                "vertical": false,
+                "options": [
+                    {
+                        "text": "Close",
+                        "value": "close",
                         "action": [
                             "q.dialogue.close();"
                         ]

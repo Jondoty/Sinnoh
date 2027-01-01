@@ -1,5 +1,6 @@
 {
     "initializationAction": [
+        "t.beaten = 0; q.player.data.beaten != 0 ? { t.beaten = q.get_variable(q.player.data.beaten, q.npc.uuid); }; t.beaten == 1 ? { q.dialogue.set_page('beaten2'); } : { q.dialogue.set_page('greeting'); };"
     ],
     "escapeAction": [
         "q.dialogue.close();"
@@ -147,6 +148,245 @@
                     {
                         "text": "No",
                         "value": "no",
+                        "action": [
+                            "q.dialogue.close();"
+                        ]
+                    }
+                ]
+            }
+        },
+        {
+            "id": "beaten2",
+            "speaker": "npc",
+            "lines": [
+                "You were strong enough to take down my prized team of Pokémon."
+            ],
+            "input": {
+                "type": "option",
+                "vertical": false,
+                "options": [
+                    {
+                        "text": "Next",
+                        "value": "next",
+                        "action": "q.dialogue.set_page('beaten3');"
+                    }
+                ]
+            }
+        },
+        {
+            "id": "beaten3",
+            "speaker": "npc",
+            "lines": [
+                "In recognition of that power, I give you this: the Mine Badge!"
+            ],
+            "input": {
+                "type": "option",
+                "vertical": false,
+                "options": [
+                    {
+                        "text": "Next",
+                        "value": "next",
+                        "action": "q.dialogue.set_page('beaten4');"
+                    }
+                ]
+            }
+        },
+        {
+            "id": "beaten4",
+            "speaker": "npc",
+            "lines": [
+                "Having the Mine Badge enables you to use the hidden move Strength anytime outside of battle."
+            ],
+            "input": {
+                "type": "option",
+                "vertical": false,
+                "options": [
+                    {
+                        "text": "Next",
+                        "value": "next",
+                        "action": "q.dialogue.set_page('beaten5');"
+                    }
+                ]
+            }
+        },
+        {
+            "id": "beaten5",
+            "speaker": "npc",
+            "lines": [
+                "Here!"
+            ],
+            "input": {
+                "type": "option",
+                "vertical": false,
+                "options": [
+                    {
+                        "text": "Next",
+                        "value": "next",
+                        "action": "q.dialogue.set_page('beaten6');"
+                    }
+                ]
+            }
+        },
+        {
+            "id": "beaten6",
+            "speaker": "npc",
+            "lines": [
+                "Take this, too!"
+            ],
+            "input": {
+                "type": "option",
+                "vertical": false,
+                "options": [
+                    {
+                        "text": "Next",
+                        "value": "next",
+                        "action": [
+                            "q.run_command('execute as ' + q.player.username + ' run playsound minecraft:get_tm ambient @s ~ ~ ~ 1 1 1');",
+                            "q.dialogue.set_page('beaten7');"
+                        ]
+                    }
+                ]
+            }
+        },
+        {
+            "id": "beaten7",
+            "speaker": "npc",
+            "lines": [
+                "That TM contains the move Flash Cannon."
+            ],
+            "input": {
+                "type": "option",
+                "vertical": false,
+                "options": [
+                    {
+                        "text": "Next",
+                        "value": "next",
+                        "action": "q.dialogue.set_page('beaten8');"
+                    }
+                ]
+            }
+        },
+        {
+            "id": "beaten8",
+            "speaker": "npc",
+            "lines": [
+                "If it hits, it may also lower the target's Special Defense."
+            ],
+            "input": {
+                "type": "option",
+                "vertical": false,
+                "options": [
+                    {
+                        "text": "Next",
+                        "value": "next",
+                        "action": "q.dialogue.set_page('beaten9');"
+                    }
+                ]
+            }
+        },
+        {
+            "id": "beaten9",
+            "speaker": "npc",
+            "lines": [
+                "Gwahahahaha!"
+            ],
+            "input": {
+                "type": "option",
+                "vertical": false,
+                "options": [
+                    {
+                        "text": "Next",
+                        "value": "next",
+                        "action": "q.dialogue.set_page('beaten10');"
+                    }
+                ]
+            }
+        },
+        {
+            "id": "beaten10",
+            "speaker": "npc",
+            "lines": [
+                "The Sinnoh region is vast!"
+            ],
+            "input": {
+                "type": "option",
+                "vertical": false,
+                "options": [
+                    {
+                        "text": "Next",
+                        "value": "next",
+                        "action": "q.dialogue.set_page('beaten11');"
+                    }
+                ]
+            }
+        },
+        {
+            "id": "beaten11",
+            "speaker": "npc",
+            "lines": [
+                "Tough Trainers like you and Barry crop up constantly to challenge the old guard!"
+            ],
+            "input": {
+                "type": "option",
+                "vertical": false,
+                "options": [
+                    {
+                        "text": "Next",
+                        "value": "next",
+                        "action": "q.dialogue.set_page('beaten12');"
+                    }
+                ]
+            }
+        },
+        {
+            "id": "beaten12",
+            "speaker": "npc",
+            "lines": [
+                "With more young Trainers like my son and you two taking charge, the future of Pokémon is bright!"
+            ],
+            "input": {
+                "type": "option",
+                "vertical": false,
+                "options": [
+                    {
+                        "text": "Next",
+                        "value": "next",
+                        "action": "q.dialogue.set_page('beaten13');"
+                    }
+                ]
+            }
+        },
+        {
+            "id": "beaten13",
+            "speaker": "npc",
+            "lines": [
+                "But I'm not stepping aside just yet!"
+            ],
+            "input": {
+                "type": "option",
+                "vertical": false,
+                "options": [
+                    {
+                        "text": "Next",
+                        "value": "next",
+                        "action": "q.dialogue.set_page('beaten14');"
+                    }
+                ]
+            }
+        },
+        {
+            "id": "beaten14",
+            "speaker": "npc",
+            "lines": [
+                "I merely need to rededicate myself to training on Iron Island."
+            ],
+            "input": {
+                "type": "option",
+                "vertical": false,
+                "options": [
+                    {
+                        "text": "Close",
+                        "value": "close",
                         "action": [
                             "q.dialogue.close();"
                         ]

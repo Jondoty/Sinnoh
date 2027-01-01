@@ -1,5 +1,6 @@
 {
     "initializationAction": [
+        "t.beaten = 0; q.player.data.beaten != 0 ? { t.beaten = q.get_variable(q.player.data.beaten, q.npc.uuid); }; t.beaten == 1 ? { q.dialogue.set_page('beaten2'); } : { q.dialogue.set_page('greeting'); };"
     ],
     "escapeAction": [
         "q.dialogue.close();"
@@ -147,6 +148,359 @@
                     {
                         "text": "No",
                         "value": "no",
+                        "action": [
+                            "q.dialogue.close();"
+                        ]
+                    }
+                ]
+            }
+        },
+        {
+            "id": "beaten2",
+            "speaker": "npc",
+            "lines": [
+                "...OK."
+            ],
+            "input": {
+                "type": "option",
+                "vertical": false,
+                "options": [
+                    {
+                        "text": "Next",
+                        "value": "next",
+                        "action": "q.dialogue.set_page('beaten3');"
+                    }
+                ]
+            }
+        },
+        {
+            "id": "beaten3",
+            "speaker": "npc",
+            "lines": [
+                "You win."
+            ],
+            "input": {
+                "type": "option",
+                "vertical": false,
+                "options": [
+                    {
+                        "text": "Next",
+                        "value": "next",
+                        "action": "q.dialogue.set_page('beaten4');"
+                    }
+                ]
+            }
+        },
+        {
+            "id": "beaten4",
+            "speaker": "npc",
+            "lines": [
+                "That was a tough loss."
+            ],
+            "input": {
+                "type": "option",
+                "vertical": false,
+                "options": [
+                    {
+                        "text": "Next",
+                        "value": "next",
+                        "action": "q.dialogue.set_page('beaten5');"
+                    }
+                ]
+            }
+        },
+        {
+            "id": "beaten5",
+            "speaker": "npc",
+            "lines": [
+                "I learned a lot from it."
+            ],
+            "input": {
+                "type": "option",
+                "vertical": false,
+                "options": [
+                    {
+                        "text": "Next",
+                        "value": "next",
+                        "action": "q.dialogue.set_page('beaten6');"
+                    }
+                ]
+            }
+        },
+        {
+            "id": "beaten6",
+            "speaker": "npc",
+            "lines": [
+                "Please, accept this Gym Badge."
+            ],
+            "input": {
+                "type": "option",
+                "vertical": false,
+                "options": [
+                    {
+                        "text": "Next",
+                        "value": "next",
+                        "action": "q.dialogue.set_page('beaten7');"
+                    }
+                ]
+            }
+        },
+        {
+            "id": "beaten7",
+            "speaker": "npc",
+            "lines": [
+                {
+                    "type": "expression",
+                    "expression": "q.player.username + ' received the Cobble Badge from Maylene.';"
+                }
+            ],
+            "input": {
+                "type": "option",
+                "vertical": false,
+                "options": [
+                    {
+                        "text": "Next",
+                        "value": "next",
+                        "action": "q.dialogue.set_page('beaten8');"
+                    }
+                ]
+            }
+        },
+        {
+            "id": "beaten8",
+            "speaker": "npc",
+            "lines": [
+                "Um..."
+            ],
+            "input": {
+                "type": "option",
+                "vertical": false,
+                "options": [
+                    {
+                        "text": "Next",
+                        "value": "next",
+                        "action": "q.dialogue.set_page('beaten9');"
+                    }
+                ]
+            }
+        },
+        {
+            "id": "beaten9",
+            "speaker": "npc",
+            "lines": [
+                "I should explain about that official Pokémon League Gym Badge."
+            ],
+            "input": {
+                "type": "option",
+                "vertical": false,
+                "options": [
+                    {
+                        "text": "Next",
+                        "value": "next",
+                        "action": "q.dialogue.set_page('beaten10');"
+                    }
+                ]
+            }
+        },
+        {
+            "id": "beaten10",
+            "speaker": "npc",
+            "lines": [
+                "With it, you can use the hidden move Fly outside of battle."
+            ],
+            "input": {
+                "type": "option",
+                "vertical": false,
+                "options": [
+                    {
+                        "text": "Next",
+                        "value": "next",
+                        "action": "q.dialogue.set_page('beaten11');"
+                    }
+                ]
+            }
+        },
+        {
+            "id": "beaten11",
+            "speaker": "npc",
+            "lines": [
+                "Oh, and please take this as well."
+            ],
+            "input": {
+                "type": "option",
+                "vertical": false,
+                "options": [
+                    {
+                        "text": "Next",
+                        "value": "next",
+                        "action": [
+                            "q.run_command('execute as ' + q.player.username + ' run playsound minecraft:get_tm ambient @s ~ ~ ~ 1 1 1');",
+                            "q.dialogue.set_page('beaten13');"
+                        ]
+                    }
+                ]
+            }
+        },
+        {
+            "id": "beaten13",
+            "speaker": "npc",
+            "lines": [
+                "That TM contains the move Drain Punch."
+            ],
+            "input": {
+                "type": "option",
+                "vertical": false,
+                "options": [
+                    {
+                        "text": "Next",
+                        "value": "next",
+                        "action": "q.dialogue.set_page('beaten14');"
+                    }
+                ]
+            }
+        },
+        {
+            "id": "beaten14",
+            "speaker": "npc",
+            "lines": [
+                "Um..."
+            ],
+            "input": {
+                "type": "option",
+                "vertical": false,
+                "options": [
+                    {
+                        "text": "Next",
+                        "value": "next",
+                        "action": "q.dialogue.set_page('beaten15');"
+                    }
+                ]
+            }
+        },
+        {
+            "id": "beaten15",
+            "speaker": "npc",
+            "lines": [
+                "That move inflicts damage, and it robs the target's HP."
+            ],
+            "input": {
+                "type": "option",
+                "vertical": false,
+                "options": [
+                    {
+                        "text": "Next",
+                        "value": "next",
+                        "action": "q.dialogue.set_page('beaten16');"
+                    }
+                ]
+            }
+        },
+        {
+            "id": "beaten16",
+            "speaker": "npc",
+            "lines": [
+                "Gee, I'm hungry..."
+            ],
+            "input": {
+                "type": "option",
+                "vertical": false,
+                "options": [
+                    {
+                        "text": "Next",
+                        "value": "next",
+                        "action": "q.dialogue.set_page('beaten17');"
+                    }
+                ]
+            }
+        },
+        {
+            "id": "beaten17",
+            "speaker": "npc",
+            "lines": [
+                "Oh, sorry, it's nothing."
+            ],
+            "input": {
+                "type": "option",
+                "vertical": false,
+                "options": [
+                    {
+                        "text": "Next",
+                        "value": "next",
+                        "action": "q.dialogue.set_page('beaten18');"
+                    }
+                ]
+            }
+        },
+        {
+            "id": "beaten18",
+            "speaker": "npc",
+            "lines": [
+                "I didn't say anything."
+            ],
+            "input": {
+                "type": "option",
+                "vertical": false,
+                "options": [
+                    {
+                        "text": "Next",
+                        "value": "next",
+                        "action": "q.dialogue.set_page('beaten19');"
+                    }
+                ]
+            }
+        },
+        {
+            "id": "beaten19",
+            "speaker": "npc",
+            "lines": [
+                {
+                    "type": "expression",
+                    "expression": "q.player.username + ' , I can not explain what it means to be strong.';"
+                }
+            ],
+            "input": {
+                "type": "option",
+                "vertical": false,
+                "options": [
+                    {
+                        "text": "Next",
+                        "value": "next",
+                        "action": "q.dialogue.set_page('beaten20');"
+                    }
+                ]
+            }
+        },
+        {
+            "id": "beaten20",
+            "speaker": "npc",
+            "lines": [
+                "I don't know how much effort goes into being strong..."
+            ],
+            "input": {
+                "type": "option",
+                "vertical": false,
+                "options": [
+                    {
+                        "text": "Next",
+                        "value": "next",
+                        "action": "q.dialogue.set_page('beaten21');"
+                    }
+                ]
+            }
+        },
+        {
+            "id": "beaten21",
+            "speaker": "npc",
+            "lines": [
+                "But being with Pokémon lets us keep making the effort, doesn't it?"
+            ],
+            "input": {
+                "type": "option",
+                "vertical": false,
+                "options": [
+                    {
+                        "text": "Close",
+                        "value": "close",
                         "action": [
                             "q.dialogue.close();"
                         ]

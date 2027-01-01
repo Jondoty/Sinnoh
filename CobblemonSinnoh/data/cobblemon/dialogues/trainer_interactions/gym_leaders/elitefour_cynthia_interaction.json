@@ -1,10 +1,8 @@
 {
     "initializationAction": [
-        "q.run_command('scoreboard players set ' + q.player.username + ' BattleStart 7');",
-        "q.run_command('execute as ' + q.player.username + ' run function sinnoh:triggers/stopsound');"
+        "t.beaten = 0; q.player.data.beaten != 0 ? { t.beaten = q.get_variable(q.player.data.beaten, q.npc.uuid); }; t.beaten == 1 ? { q.dialogue.set_page('beaten2'); } : { q.run_command('scoreboard players set ' + q.player.username + ' BattleStart 7'); q.run_command('execute as ' + q.player.username + ' run function sinnoh:triggers/stopsound'); };"
     ],
-    "escapeAction": [
-    ],
+    "escapeAction": [],
     "names": [
         "Cynthia"
     ],
@@ -215,6 +213,188 @@
                             "q.run_command('scoreboard players set ' + q.player.username + ' BattleStart 31');",
                             "q.run_command('execute as ' + q.player.username + ' run function sinnoh:triggers/stopsound');",
                             "v.battle = q.npc.start_battle(q.player);"
+                        ]
+                    }
+                ]
+            }
+        },
+        {
+            "id": "beaten2",
+            "speaker": "npc",
+            "lines": [
+                "That was excellent."
+            ],
+            "input": {
+                "type": "option",
+                "vertical": false,
+                "options": [
+                    {
+                        "text": "Next",
+                        "value": "next",
+                        "action": "q.dialogue.set_page('beaten3');"
+                    }
+                ]
+            }
+        },
+        {
+            "id": "beaten3",
+            "speaker": "npc",
+            "lines": [
+                "Truly, an outstanding battle."
+            ],
+            "input": {
+                "type": "option",
+                "vertical": false,
+                "options": [
+                    {
+                        "text": "Next",
+                        "value": "next",
+                        "action": "q.dialogue.set_page('beaten4');"
+                    }
+                ]
+            }
+        },
+        {
+            "id": "beaten4",
+            "speaker": "npc",
+            "lines": [
+                "You gave the support your Pokémon needed to maximize their power."
+            ],
+            "input": {
+                "type": "option",
+                "vertical": false,
+                "options": [
+                    {
+                        "text": "Next",
+                        "value": "next",
+                        "action": "q.dialogue.set_page('beaten5');"
+                    }
+                ]
+            }
+        },
+        {
+            "id": "beaten5",
+            "speaker": "npc",
+            "lines": [
+                "And you guided them with certainty to secure victory."
+            ],
+            "input": {
+                "type": "option",
+                "vertical": false,
+                "options": [
+                    {
+                        "text": "Next",
+                        "value": "next",
+                        "action": "q.dialogue.set_page('beaten6');"
+                    }
+                ]
+            }
+        },
+        {
+            "id": "beaten6",
+            "speaker": "npc",
+            "lines": [
+                "You have both passion and calculating coolness."
+            ],
+            "input": {
+                "type": "option",
+                "vertical": false,
+                "options": [
+                    {
+                        "text": "Next",
+                        "value": "next",
+                        "action": "q.dialogue.set_page('beaten7');"
+                    }
+                ]
+            }
+        },
+        {
+            "id": "beaten7",
+            "speaker": "npc",
+            "lines": [
+                "Together, you and your Pokémon  can overcome any challenge that may come your way."
+            ],
+            "input": {
+                "type": "option",
+                "vertical": false,
+                "options": [
+                    {
+                        "text": "Next",
+                        "value": "next",
+                        "action": "q.dialogue.set_page('beaten8');"
+                    }
+                ]
+            }
+        },
+        {
+            "id": "beaten8",
+            "speaker": "npc",
+            "lines": [
+                "Those are the impressions I got from our battle."
+            ],
+            "input": {
+                "type": "option",
+                "vertical": false,
+                "options": [
+                    {
+                        "text": "Next",
+                        "value": "next",
+                        "action": "q.dialogue.set_page('beaten9');"
+                    }
+                ]
+            }
+        },
+        {
+            "id": "beaten9",
+            "speaker": "npc",
+            "lines": [
+                "I'm glad I got to take part in the crowning of Sinnoh's new Champion!"
+            ],
+            "input": {
+                "type": "option",
+                "vertical": false,
+                "options": [
+                    {
+                        "text": "Next",
+                        "value": "next",
+                        "action": "q.dialogue.set_page('beaten10');"
+                    }
+                ]
+            }
+        },
+        {
+            "id": "beaten10",
+            "speaker": "npc",
+            "lines": [
+                "Come with me."
+            ],
+            "input": {
+                "type": "option",
+                "vertical": false,
+                "options": [
+                    {
+                        "text": "Next",
+                        "value": "next",
+                        "action": "q.dialogue.set_page('beaten11');"
+                    }
+                ]
+            }
+        },
+        {
+            "id": "beaten11",
+            "speaker": "npc",
+            "lines": [
+                "We'll take the lift."
+            ],
+            "input": {
+                "type": "option",
+                "vertical": false,
+                "options": [
+                    {
+                        "text": "Close",
+                        "value": "close",
+                        "action": [
+                            "q.dialogue.close();"
                         ]
                     }
                 ]

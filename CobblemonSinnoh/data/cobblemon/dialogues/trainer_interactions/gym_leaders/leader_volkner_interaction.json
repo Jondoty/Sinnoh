@@ -1,5 +1,6 @@
 {
     "initializationAction": [
+        "t.beaten = 0; q.player.data.beaten != 0 ? { t.beaten = q.get_variable(q.player.data.beaten, q.npc.uuid); }; t.beaten == 1 ? { q.dialogue.set_page('beaten2'); } : { q.dialogue.set_page('greeting'); };"
     ],
     "escapeAction": [
         "q.dialogue.close();"
@@ -183,6 +184,320 @@
                     {
                         "text": "No",
                         "value": "no",
+                        "action": [
+                            "q.dialogue.close();"
+                        ]
+                    }
+                ]
+            }
+        },
+        {
+            "id": "beaten2",
+            "speaker": "npc",
+            "lines": [
+                "...Hehehe."
+            ],
+            "input": {
+                "type": "option",
+                "vertical": false,
+                "options": [
+                    {
+                        "text": "Next",
+                        "value": "next",
+                        "action": "q.dialogue.set_page('beaten3');"
+                    }
+                ]
+            }
+        },
+        {
+            "id": "beaten3",
+            "speaker": "npc",
+            "lines": [
+                "Hahahah!"
+            ],
+            "input": {
+                "type": "option",
+                "vertical": false,
+                "options": [
+                    {
+                        "text": "Next",
+                        "value": "next",
+                        "action": "q.dialogue.set_page('beaten4');"
+                    }
+                ]
+            }
+        },
+        {
+            "id": "beaten4",
+            "speaker": "npc",
+            "lines": [
+                "...That was the most fun I've had in a battle since...I don't know when!"
+            ],
+            "input": {
+                "type": "option",
+                "vertical": false,
+                "options": [
+                    {
+                        "text": "Next",
+                        "value": "next",
+                        "action": "q.dialogue.set_page('beaten5');"
+                    }
+                ]
+            }
+        },
+        {
+            "id": "beaten5",
+            "speaker": "npc",
+            "lines": [
+                "It's also made me excited to know you and your team will keep battling to greater heights!"
+            ],
+            "input": {
+                "type": "option",
+                "vertical": false,
+                "options": [
+                    {
+                        "text": "Next",
+                        "value": "next",
+                        "action": "q.dialogue.set_page('beaten6');"
+                    }
+                ]
+            }
+        },
+        {
+            "id": "beaten6",
+            "speaker": "npc",
+            "lines": [
+                "This is your eighth Gym Badge."
+            ],
+            "input": {
+                "type": "option",
+                "vertical": false,
+                "options": [
+                    {
+                        "text": "Next",
+                        "value": "next",
+                        "action": "q.dialogue.set_page('beaten7');"
+                    }
+                ]
+            }
+        },
+        {
+            "id": "beaten7",
+            "speaker": "npc",
+            "lines": [
+                "You've earned this!"
+            ],
+            "input": {
+                "type": "option",
+                "vertical": false,
+                "options": [
+                    {
+                        "text": "Next",
+                        "value": "next",
+                        "action": "q.dialogue.set_page('beaten8');"
+                    }
+                ]
+            }
+        },
+        {
+            "id": "beaten8",
+            "speaker": "npc",
+            "lines": [
+                {
+                    "type": "expression",
+                    "expression": "q.player.username + ' received the Beacon Badge from Volkner.';"
+                }
+            ],
+            "input": {
+                "type": "option",
+                "vertical": false,
+                "options": [
+                    {
+                        "text": "Next",
+                        "value": "next",
+                        "action": "q.dialogue.set_page('beaten9');"
+                    }
+                ]
+            }
+        },
+        {
+            "id": "beaten9",
+            "speaker": "npc",
+            "lines": [
+                "That Beacon Badge lets you use the hidden move Waterfall even when you're not in a battle."
+            ],
+            "input": {
+                "type": "option",
+                "vertical": false,
+                "options": [
+                    {
+                        "text": "Next",
+                        "value": "next",
+                        "action": "q.dialogue.set_page('beaten10');"
+                    }
+                ]
+            }
+        },
+        {
+            "id": "beaten10",
+            "speaker": "npc",
+            "lines": [
+                "Waterfall happens to be key if you're going to the Pokémon League."
+            ],
+            "input": {
+                "type": "option",
+                "vertical": false,
+                "options": [
+                    {
+                        "text": "Next",
+                        "value": "next",
+                        "action": "q.dialogue.set_page('beaten11');"
+                    }
+                ]
+            }
+        },
+        {
+            "id": "beaten11",
+            "speaker": "npc",
+            "lines": [
+                "I want you to take this, too."
+            ],
+            "input": {
+                "type": "option",
+                "vertical": false,
+                "options": [
+                    {
+                        "text": "Next",
+                        "value": "next",
+                        "action": [
+                            "q.run_command('execute as ' + q.player.username + ' run playsound minecraft:get_tm ambient @s ~ ~ ~ 1 1 1');",
+                            "q.dialogue.set_page('beaten12');"
+                        ]
+                    }
+                ]
+            }
+        },
+        {
+            "id": "beaten12",
+            "speaker": "npc",
+            "lines": [
+                "What's inside that TM is the move Charge Beam."
+            ],
+            "input": {
+                "type": "option",
+                "vertical": false,
+                "options": [
+                    {
+                        "text": "Next",
+                        "value": "next",
+                        "action": "q.dialogue.set_page('beaten13');"
+                    }
+                ]
+            }
+        },
+        {
+            "id": "beaten13",
+            "speaker": "npc",
+            "lines": [
+                "It may raise Special Attack if it lands."
+            ],
+            "input": {
+                "type": "option",
+                "vertical": false,
+                "options": [
+                    {
+                        "text": "Next",
+                        "value": "next",
+                        "action": "q.dialogue.set_page('beaten14');"
+                    }
+                ]
+            }
+        },
+        {
+            "id": "beaten14",
+            "speaker": "npc",
+            "lines": [
+                "It's electrifying!"
+            ],
+            "input": {
+                "type": "option",
+                "vertical": false,
+                "options": [
+                    {
+                        "text": "Next",
+                        "value": "next",
+                        "action": "q.dialogue.set_page('beaten15');"
+                    }
+                ]
+            }
+        },
+        {
+            "id": "beaten15",
+            "speaker": "npc",
+            "lines": [
+                "Your next step is the Pokémon League challenge."
+            ],
+            "input": {
+                "type": "option",
+                "vertical": false,
+                "options": [
+                    {
+                        "text": "Next",
+                        "value": "next",
+                        "action": "q.dialogue.set_page('beaten16');"
+                    }
+                ]
+            }
+        },
+        {
+            "id": "beaten16",
+            "speaker": "npc",
+            "lines": [
+                "It's time for you to cross the sea and win your way through the gauntlet that is Victory Road."
+            ],
+            "input": {
+                "type": "option",
+                "vertical": false,
+                "options": [
+                    {
+                        "text": "Next",
+                        "value": "next",
+                        "action": "q.dialogue.set_page('beaten17');"
+                    }
+                ]
+            }
+        },
+        {
+            "id": "beaten17",
+            "speaker": "npc",
+            "lines": [
+                "Demonstrate to the Pokémon League your mastery of your team."
+            ],
+            "input": {
+                "type": "option",
+                "vertical": false,
+                "options": [
+                    {
+                        "text": "Next",
+                        "value": "next",
+                        "action": "q.dialogue.set_page('beaten18');"
+                    }
+                ]
+            }
+        },
+        {
+            "id": "beaten18",
+            "speaker": "npc",
+            "lines": [
+                "Against you, even the Elite Four will be pushed to fend off your challenge!"
+            ],
+            "input": {
+                "type": "option",
+                "vertical": false,
+                "options": [
+                    {
+                        "text": "Close",
+                        "value": "close",
                         "action": [
                             "q.dialogue.close();"
                         ]

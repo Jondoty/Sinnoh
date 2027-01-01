@@ -1,7 +1,6 @@
 {
     "initializationAction": [
-        "q.run_command('scoreboard players set ' + q.player.username + ' BattleStart 1');",
-        "q.run_command('execute as ' + q.player.username + ' run function sinnoh:triggers/stopsound');"
+        "t.beaten = 0; q.player.data.beaten != 0 ? { t.beaten = q.get_variable(q.player.data.beaten, q.npc.uuid); }; t.beaten == 1 ? { q.dialogue.set_page('beaten2'); } : { q.run_command('scoreboard players set ' + q.player.username + ' BattleStart 1'); q.run_command('execute as ' + q.player.username + ' run function sinnoh:triggers/stopsound'); };"
     ],
     "escapeAction": [
         "q.run_command('scoreboard players set ' + q.player.username + ' BattleStart 0');",
@@ -64,6 +63,44 @@
                         "action": [
                             "q.run_command('scoreboard players set ' + q.player.username + ' BattleStart 0');",
                             "q.run_command('execute as ' + q.player.username + ' run function sinnoh:triggers/stopsound');",
+                            "q.dialogue.close();"
+                        ]
+                    }
+                ]
+            }
+        },
+        {
+            "id": "beaten2",
+            "speaker": "npc",
+            "lines": [
+                "One day, people will run to the other side of the road when I walk by 'em."
+            ],
+            "input": {
+                "type": "option",
+                "vertical": false,
+                "options": [
+                    {
+                        "text": "Next",
+                        "value": "next",
+                        "action": "q.dialogue.set_page('beaten3');"
+                    }
+                ]
+            }
+        },
+        {
+            "id": "beaten3",
+            "speaker": "npc",
+            "lines": [
+                "It's a goal of mine I'm working on."
+            ],
+            "input": {
+                "type": "option",
+                "vertical": false,
+                "options": [
+                    {
+                        "text": "Close",
+                        "value": "close",
+                        "action": [
                             "q.dialogue.close();"
                         ]
                     }
