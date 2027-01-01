@@ -1,7 +1,11 @@
 {
+  "initializationAction": [
+    "(q.player.has_tag('Volkner')) ? { q.dialogue.set_page('page4'); };",
+    "(q.player.has_tag('ItemLoot426')) ? { q.dialogue.set_page('page9'); };"
+  ],
   "speakers": {
     "npc": {
-      "name": "     ",
+      "name": "Jasmine",
       "face": {
         "type": "artificial",
         "modelType": "npc",
@@ -40,18 +44,131 @@
         "vertical": false,
         "options": [
           {
-            "text": "Next",
-            "value": "next",
-            "action": "q.dialogue.set_page('page3');"
+            "text": "Close",
+            "value": "close",
+            "action": [
+              "q.dialogue.close();"
+            ]
           }
         ]
       }
     },
     {
-      "id": "page3",
+      "id": "page4",
       "speaker": "npc",
       "lines": [
-        "Oh, if you don't have the Gym Badge, you'll be forced to turn back."
+        "...Was that your friend? Seeing how you two got along made me happy somehow."
+      ],
+      "input": {
+        "type": "option",
+        "vertical": false,
+        "options": [
+          {
+            "text": "Next",
+            "value": "next",
+            "action": "q.dialogue.set_page('page5');"
+          }
+        ]
+      }
+    },
+    {
+      "id": "page5",
+      "speaker": "npc",
+      "lines": [
+        "It must be wonderful having a friend like that. A person that you can share anything and everything with."
+      ],
+      "input": {
+        "type": "option",
+        "vertical": false,
+        "options": [
+          {
+            "text": "Next",
+            "value": "next",
+            "action": "q.dialogue.set_page('page6');"
+          }
+        ]
+      }
+    },
+    {
+      "id": "page6",
+      "speaker": "npc",
+      "lines": [
+        "A person you can compete with without fighting. ...Um, it made me feel sort of warm seeing you two."
+      ],
+      "input": {
+        "type": "option",
+        "vertical": false,
+        "options": [
+          {
+            "text": "Next",
+            "value": "next",
+            "action": "q.dialogue.set_page('page7');"
+          }
+        ]
+      }
+    },
+    {
+      "id": "page7",
+      "speaker": "npc",
+      "lines": [
+        "It may seem odd, but I'd like you to have this as my thanks."
+      ],
+      "input": {
+        "type": "option",
+        "vertical": false,
+        "options": [
+          {
+            "text": "Next",
+            "value": "next",
+            "action": [
+              "q.run_command('execute as ' + q.player.username + ' run function sinnoh:triggers/itemlootgive');",
+              "q.dialogue.set_page('page8');"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "page8",
+      "speaker": "npc",
+      "lines": [
+        "This isn't much, but..."
+      ],
+      "input": {
+        "type": "option",
+        "vertical": false,
+        "options": [
+          {
+            "text": "Next",
+            "value": "next",
+            "action": "q.dialogue.set_page('page9');"
+          }
+        ]
+      }
+    },
+    {
+      "id": "page9",
+      "speaker": "npc",
+      "lines": [
+        "...That Hidden Machine... It contains Waterfall. If you use it, you can get to the Pokémon League."
+      ],
+      "input": {
+        "type": "option",
+        "vertical": false,
+        "options": [
+          {
+            "text": "Next",
+            "value": "next",
+            "action": "q.dialogue.set_page('page10');"
+          }
+        ]
+      }
+    },
+    {
+      "id": "page10",
+      "speaker": "npc",
+      "lines": [
+        "...Um... I... I don't know how I should say this, but good luck."
       ],
       "input": {
         "type": "option",

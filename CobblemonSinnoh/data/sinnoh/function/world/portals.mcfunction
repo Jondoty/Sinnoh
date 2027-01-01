@@ -1842,8 +1842,11 @@ execute as @s[x=3516,y=19,z=-1825,dz=13,dy=3] run tp @s 3551 95 -1749
 
 
 #1F to 1F Back 1 
-execute as @s[x=3578,y=11,z=-1712,dz=4,dy=3] run playsound door ambient @s ~ ~ ~ 1 1 1
-execute as @s[x=3578,y=11,z=-1712,dz=4,dy=3] run tp @s 3334 30 -1911
+execute as @s[x=3578,y=11,z=-1712,dz=4,dy=3,tag=!PokemonLeague] run opendialogue victoryroad_rancher_interaction @s
+execute as @s[x=3578,y=11,z=-1712,dz=4,dy=3,tag=!PokemonLeague] at @s run tp @s ~-8 ~ ~
+
+execute as @s[x=3578,y=11,z=-1712,dz=4,dy=3,tag=PokemonLeague] run playsound door ambient @s ~ ~ ~ 1 1 1
+execute as @s[x=3578,y=11,z=-1712,dz=4,dy=3,tag=PokemonLeague] run tp @s 3334 30 -1911
 
 execute as @s[x=3333,y=30,z=-1913,dz=5,dy=3] run playsound door ambient @s ~ ~ ~ 1 1 1
 execute as @s[x=3333,y=30,z=-1913,dz=5,dy=3] run tp @s 3577 11 -1710

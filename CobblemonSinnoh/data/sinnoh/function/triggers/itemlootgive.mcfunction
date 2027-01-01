@@ -2319,11 +2319,11 @@ execute as @s[x=3216,y=72,z=-537,distance=..4,tag=!ItemLoot415] run tellraw @s {
 execute as @s[x=3216,y=72,z=-537,distance=..4,tag=!ItemLoot415] run playsound minecraft:get_item ambient @s ~ ~ ~ 1 1 1
 execute as @s[x=3216,y=72,z=-537,distance=..4,tag=!ItemLoot415] run tag @s add ItemLoot415
 
-execute as @s[x=3066,y=72,z=-599,distance=..4,tag=ItemLoot416] run tellraw @s {"text":"You've already claimed this loot!","italic":true,"color":"gray"}
-execute as @s[x=3066,y=72,z=-599,distance=..4,tag=!ItemLoot416] run givetm fling @s
-execute as @s[x=3066,y=72,z=-599,distance=..4,tag=!ItemLoot416] run tellraw @s {"text":"You found the TM Fling!","italic":true,"color":"gray"}
-execute as @s[x=3066,y=72,z=-599,distance=..4,tag=!ItemLoot416] run playsound minecraft:get_tm ambient @s ~ ~ ~ 1 1 1
-execute as @s[x=3066,y=72,z=-599,distance=..4,tag=!ItemLoot416] run tag @s add ItemLoot416
+execute as @s[x=3066,y=72,z=-599,distance=..6,tag=ItemLoot416] run tellraw @s {"text":"You've already claimed this loot!","italic":true,"color":"gray"}
+execute as @s[x=3066,y=72,z=-599,distance=..6,tag=!ItemLoot416] run givetm fling @s
+execute as @s[x=3066,y=72,z=-599,distance=..6,tag=!ItemLoot416] run tellraw @s {"text":"You received the TM Fling!","italic":true,"color":"gray"}
+execute as @s[x=3066,y=72,z=-599,distance=..6,tag=!ItemLoot416] run playsound minecraft:get_tm ambient @s ~ ~ ~ 1 1 1
+execute as @s[x=3066,y=72,z=-599,distance=..6,tag=!ItemLoot416] run tag @s add ItemLoot416
 
 execute as @s[x=3228,y=72,z=-587,distance=..4,tag=ItemLoot417] run tellraw @s {"text":"You've already claimed this loot!","italic":true,"color":"gray"}
 execute as @s[x=3228,y=72,z=-587,distance=..4,tag=!ItemLoot417] run give @s cobblemon:carbos
@@ -2355,11 +2355,11 @@ execute as @s[x=3103,y=66,z=-539,distance=..4,tag=!ItemLoot421] run tellraw @s {
 execute as @s[x=3103,y=66,z=-539,distance=..4,tag=!ItemLoot421] run playsound minecraft:get_item ambient @s ~ ~ ~ 1 1 1
 execute as @s[x=3103,y=66,z=-539,distance=..4,tag=!ItemLoot421] run tag @s add ItemLoot421
 
-execute as @s[x=3140,y=48,z=-590,distance=..4,tag=ItemLoot422] run tellraw @s {"text":"You've already claimed this loot!","italic":true,"color":"gray"}
-execute as @s[x=3140,y=48,z=-590,distance=..4,tag=!ItemLoot422] run give @s cobblemon:net_ball
-execute as @s[x=3140,y=48,z=-590,distance=..4,tag=!ItemLoot422] run tellraw @s {"text":"You found a Net Ball!","italic":true,"color":"gray"}
-execute as @s[x=3140,y=48,z=-590,distance=..4,tag=!ItemLoot422] run playsound minecraft:get_item ambient @s ~ ~ ~ 1 1 1
-execute as @s[x=3140,y=48,z=-590,distance=..4,tag=!ItemLoot422] run tag @s add ItemLoot422
+execute as @s[x=3140,y=48,z=-590,distance=..6,tag=ItemLoot422] run tellraw @s {"text":"You've already claimed this loot!","italic":true,"color":"gray"}
+execute as @s[x=3140,y=48,z=-590,distance=..6,tag=!ItemLoot422] run give @s cobblemon:net_ball
+execute as @s[x=3140,y=48,z=-590,distance=..6,tag=!ItemLoot422] run tellraw @s {"text":"You received a Net Ball!","italic":true,"color":"gray"}
+execute as @s[x=3140,y=48,z=-590,distance=..6,tag=!ItemLoot422] run playsound minecraft:get_item ambient @s ~ ~ ~ 1 1 1
+execute as @s[x=3140,y=48,z=-590,distance=..6,tag=!ItemLoot422] run tag @s add ItemLoot422
 
 execute as @s[x=3191,y=72,z=-549,distance=..4,tag=ItemLoot423] run tellraw @s {"text":"You've already claimed this loot!","italic":true,"color":"gray"}
 execute as @s[x=3191,y=72,z=-549,distance=..4,tag=!ItemLoot423] run give @s cobblemon:quick_ball
@@ -2379,11 +2379,11 @@ execute as @s[x=3248,y=66,z=-556,distance=..4,tag=!ItemLoot425] run tellraw @s {
 execute as @s[x=3248,y=66,z=-556,distance=..4,tag=!ItemLoot425] run playsound minecraft:get_item ambient @s ~ ~ ~ 1 1 1
 execute as @s[x=3248,y=66,z=-556,distance=..4,tag=!ItemLoot425] run tag @s add ItemLoot425
 
-execute as @s[x=3469,y=66,z=-840,distance=..4,tag=ItemLoot426] run tellraw @s {"text":"You've already claimed this loot!","italic":true,"color":"gray"}
-execute as @s[x=3469,y=66,z=-840,distance=..4,tag=!ItemLoot426] run givetm waterfall @s
-execute as @s[x=3469,y=66,z=-840,distance=..4,tag=!ItemLoot426] run tellraw @s {"text":"You found the HM Waterfall!","italic":true,"color":"gray"}
-execute as @s[x=3469,y=66,z=-840,distance=..4,tag=!ItemLoot426] run playsound minecraft:get_tm ambient @s ~ ~ ~ 1 1 1
-execute as @s[x=3469,y=66,z=-840,distance=..4,tag=!ItemLoot426] run tag @s add ItemLoot426
+execute as @s[x=3469,y=66,z=-840,distance=..6,tag=ItemLoot426] run tellraw @s {"text":"You've already claimed this loot!","italic":true,"color":"gray"}
+execute as @s[x=3469,y=66,z=-840,distance=..6,tag=!ItemLoot426] run givetm waterfall @s
+execute as @s[x=3469,y=66,z=-840,distance=..6,tag=!ItemLoot426] run tellraw @s {"text":"You received the HM Waterfall!","italic":true,"color":"gray"}
+execute as @s[x=3469,y=66,z=-840,distance=..6,tag=!ItemLoot426] run playsound minecraft:get_tm ambient @s ~ ~ ~ 1 1 1
+execute as @s[x=3469,y=66,z=-840,distance=..6,tag=!ItemLoot426] run tag @s add ItemLoot426
 
 execute as @s[x=3474,y=66,z=-744,distance=..4,tag=ItemLoot427] run tellraw @s {"text":"You've already claimed this loot!","italic":true,"color":"gray"}
 execute as @s[x=3474,y=66,z=-744,distance=..4,tag=!ItemLoot427] run give @s cobblemon:carbos
