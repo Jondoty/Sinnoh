@@ -1,0 +1,85 @@
+{   
+    "speakers": {
+        "player": {
+         "face": "q.player.face(true);",
+         "name": {
+        "type": "expression",
+        "expression": "q.player.username"
+      }
+    }
+      },
+    "pages": [
+        {
+            "id": "greeting",
+            "speaker": "player",
+            "lines": [
+                "Where would you like to go?"
+            ],
+            "input": {
+                "type": "option",
+                "vertical": true,
+                "options": [
+                    {
+                        "text": "Area 1",
+                        "value": "area1",
+                        "action": [
+                            "q.run_command('execute as ' + q.player.username + ' run tp @s 2001 72 -940 0 13');",
+                            "q.dialogue.close();"
+                        ]
+                    },
+                    {
+                        "text": "Area 2",
+                        "value": "area2",
+                        "action": [
+                            "q.run_command('execute as ' + q.player.username + ' run tp @s 2046 72 -940 0 13');",
+                            "q.dialogue.close();"
+                        ]
+                    },
+                    {
+                        "text": "Area 3",
+                        "value": "area3",
+                        "action": [
+                            "q.run_command('execute as ' + q.player.username + ' run tp @s 2002 72 -694 0 13');",
+                            "q.dialogue.close();"
+                        ]
+                    },
+                    {
+                        "text": "Area 4",
+                        "value": "area4",
+                        "action": [
+                            "q.run_command('execute as ' + q.player.username + ' run tp @s 2046 72 -694 0 13');",
+                            "q.dialogue.close();"
+                        ]
+                    },
+                    {
+                        "text": "Quit",
+                        "value": "quit",
+                        "action": [
+                            "q.dialogue.close();"
+                        ]
+                    }
+                ]
+            }
+        },
+        {
+            "id": "page2",
+            "speaker": "player",
+            "lines": [
+                "It doesn't seem to work without the stones.."
+            ],
+            "input": {
+                "type": "option",
+                "vertical": false,
+                "options": [
+                    {
+                        "text": "Close",
+                        "value": "close",
+                        "action": [
+                            "q.dialogue.close();"
+                            ]
+                    }
+                ]
+            }
+        }
+        ]
+    }

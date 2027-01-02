@@ -66,6 +66,18 @@ execute as @s[x=2032,y=48,z=-454,distance=..7] run opendialogue greatmarsh_views
 execute as @s[x=2040,y=48,z=-454,distance=..7] run opendialogue greatmarsh_views @s
 execute as @s[x=2048,y=48,z=-454,distance=..7] run opendialogue greatmarsh_views @s
 
+#Great Marsh quick teleports
+#summon minecraft:interaction 2046 72 -548 {width:6,height:6,response:1,Tags:[NPCs]}
+execute as @s[x=2046,y=72,z=-548,distance=..10] run opendialogue greatmarsh56_travel @s
+execute as @s[x=2002,y=72,z=-548,distance=..10] run opendialogue greatmarsh56_travel @s
+
+execute as @s[x=2046,y=72,z=-701,distance=..10] run opendialogue greatmarsh34_travel @s
+execute as @s[x=2002,y=72,z=-701,distance=..10] run opendialogue greatmarsh34_travel @s
+
+execute as @s[x=2046,y=72,z=-947,distance=..10] run opendialogue greatmarsh12_travel @s
+execute as @s[x=2001,y=72,z=-947,distance=..10] run opendialogue greatmarsh12_travel @s
+
+
 
 
 #Legendaries, opens encounter boxes or dialogue
