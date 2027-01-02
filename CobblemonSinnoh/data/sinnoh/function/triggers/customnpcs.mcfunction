@@ -61,6 +61,10 @@ execute as @s[x=1502,y=47,z=-231,distance=..7,tag=BlueShardsHave] run opendialog
 execute as @s[x=1502,y=47,z=-231,distance=..7,tag=GreenShardsHave] run opendialogue route212_hiker_shardtrade @s
 
 
+#Great Marsh Binoculars
+execute as @s[x=2032,y=48,z=-454,distance=..7] run opendialogue greatmarsh_views @s
+execute as @s[x=2040,y=48,z=-454,distance=..7] run opendialogue greatmarsh_views @s
+execute as @s[x=2048,y=48,z=-454,distance=..7] run opendialogue greatmarsh_views @s
 
 
 

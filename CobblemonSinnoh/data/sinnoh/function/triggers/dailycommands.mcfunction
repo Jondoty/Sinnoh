@@ -42,6 +42,8 @@ execute as @e[x=1389,y=62,z=-1662,dy=3,type=armor_stand,scores={WeekdayTrack=6..
 
 
 #Rolls for new Great Marsh species
+scoreboard players set @e[x=1370,y=61,z=-1662,dx=5,dy=3] rng 0
+
 scoreboard players set @e[x=1385,y=61,z=-1662,dx=2,dy=4] rng 0
 scoreboard players add @e[x=1385,y=61,z=-1662,dx=2,dy=4,sort=random,limit=1] rng 1
 scoreboard players add @e[x=1385,y=61,z=-1662,dx=2,dy=4,sort=random,limit=1] rng 2
@@ -82,7 +84,7 @@ scoreboard players add @e[x=1385,y=61,z=-1662,dx=2,dy=4,sort=random,limit=1] rng
 scoreboard players add @e[x=1385,y=61,z=-1662,dx=2,dy=4,sort=random,limit=1] rng 2
 scoreboard players add @e[x=1385,y=61,z=-1662,dx=2,dy=4,sort=random,limit=1] rng 4
 scoreboard players add @e[x=1385,y=61,z=-1662,dx=2,dy=4,sort=random,limit=1] rng 8
-scoreboard players operation @e[x=1376,y=61,z=-1662,dy=3] rng = @e[x=1385,y=61,z=-1662,dy=3,type=armor_stand] rng
+scoreboard players operation @e[x=1375,y=61,z=-1662,dy=3] rng = @e[x=1385,y=61,z=-1662,dy=3,type=armor_stand] rng
 
 
 
