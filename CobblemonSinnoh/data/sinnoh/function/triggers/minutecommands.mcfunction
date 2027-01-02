@@ -48,4 +48,127 @@ execute unless entity @e[x=1389,y=62,z=-1662,dy=3,type=armor_stand,scores={DayTi
 execute unless entity @e[x=1389,y=62,z=-1662,dy=3,type=armor_stand,scores={DayTime=0..12000}] positioned 1254 66 -274 run kill @e[dy=3,type=interaction]
 execute unless entity @e[x=1389,y=62,z=-1662,dy=3,type=armor_stand,scores={DayTime=0..12000}] positioned 3128 72 -618 run kill @e[dy=3,type=interaction]
 
+
+
+#Rotates out the Great marsh specialty spawns if needed
+#Tags the player if they're in Pastoria or the Marsh to confirm
+tag @a[x=1825,y=59,z=-1019,dx=385,dy=260,dz=551] add MarshRolls
+tag @a[x=1837,y=0,z=-467,dx=373,dy=260,dz=392] add MarshRolls
+
+#If nearest player in the marsh is prior to the National Dex, adjust the score to be below 8 to limit species
+#execute positioned 2026 319 -590 if entity @a[tag=!PokemonLeague,sort=nearest,limit=1] run scoreboard players remove @e[x=1371,y=61,z=-1662,dy=3,scores={rng=8..}] rng 8
+
+
+#Area 1
+execute if entity @a[tag=MarshRolls] if entity @e[x=1370,y=61,z=-1662,dy=3,scores={rng=0}] run fillbiome 1825 64 -1019 2026 67 -799 sinnoh:marshspawn1
+execute if entity @a[tag=MarshRolls] if entity @e[x=1370,y=61,z=-1662,dy=3,scores={rng=1}] run fillbiome 1825 64 -1019 2026 67 -799 sinnoh:marshspawn2
+execute if entity @a[tag=MarshRolls] if entity @e[x=1370,y=61,z=-1662,dy=3,scores={rng=2}] run fillbiome 1825 64 -1019 2026 67 -799 sinnoh:marshspawn3
+execute if entity @a[tag=MarshRolls] if entity @e[x=1370,y=61,z=-1662,dy=3,scores={rng=3}] run fillbiome 1825 64 -1019 2026 67 -799 sinnoh:marshspawn4
+execute if entity @a[tag=MarshRolls] if entity @e[x=1370,y=61,z=-1662,dy=3,scores={rng=4}] run fillbiome 1825 64 -1019 2026 67 -799 sinnoh:marshspawn5
+execute if entity @a[tag=MarshRolls] if entity @e[x=1370,y=61,z=-1662,dy=3,scores={rng=5}] run fillbiome 1825 64 -1019 2026 67 -799 sinnoh:marshspawn6
+execute if entity @a[tag=MarshRolls] if entity @e[x=1370,y=61,z=-1662,dy=3,scores={rng=6}] run fillbiome 1825 64 -1019 2026 67 -799 sinnoh:marshspawn7
+execute if entity @a[tag=MarshRolls] if entity @e[x=1370,y=61,z=-1662,dy=3,scores={rng=7}] run fillbiome 1825 64 -1019 2026 67 -799 sinnoh:marshspawn8
+execute if entity @a[tag=MarshRolls] if entity @e[x=1370,y=61,z=-1662,dy=3,scores={rng=8}] run fillbiome 1825 64 -1019 2026 67 -799 sinnoh:marshspawn9
+execute if entity @a[tag=MarshRolls] if entity @e[x=1370,y=61,z=-1662,dy=3,scores={rng=9}] run fillbiome 1825 64 -1019 2026 67 -799 sinnoh:marshspawn10
+execute if entity @a[tag=MarshRolls] if entity @e[x=1370,y=61,z=-1662,dy=3,scores={rng=10}] run fillbiome 1825 64 -1019 2026 67 -799 sinnoh:marshspawn11
+execute if entity @a[tag=MarshRolls] if entity @e[x=1370,y=61,z=-1662,dy=3,scores={rng=11}] run fillbiome 1825 64 -1019 2026 67 -799 sinnoh:marshspawn12
+execute if entity @a[tag=MarshRolls] if entity @e[x=1370,y=61,z=-1662,dy=3,scores={rng=12}] run fillbiome 1825 64 -1019 2026 67 -799 sinnoh:marshspawn13
+execute if entity @a[tag=MarshRolls] if entity @e[x=1370,y=61,z=-1662,dy=3,scores={rng=13}] run fillbiome 1825 64 -1019 2026 67 -799 sinnoh:marshspawn14
+execute if entity @a[tag=MarshRolls] if entity @e[x=1370,y=61,z=-1662,dy=3,scores={rng=14}] run fillbiome 1825 64 -1019 2026 67 -799 sinnoh:marshspawn15
+execute if entity @a[tag=MarshRolls] if entity @e[x=1370,y=61,z=-1662,dy=3,scores={rng=15}] run fillbiome 1825 64 -1019 2026 67 -799 sinnoh:marshspawn16
+
+#Area 2
+execute if entity @a[tag=MarshRolls] if entity @e[x=1371,y=61,z=-1662,dy=3,scores={rng=0}] run fillbiome 2027 64 -1019 2210 67 -799 sinnoh:marshspawn1
+execute if entity @a[tag=MarshRolls] if entity @e[x=1371,y=61,z=-1662,dy=3,scores={rng=1}] run fillbiome 2027 64 -1019 2210 67 -799 sinnoh:marshspawn2
+execute if entity @a[tag=MarshRolls] if entity @e[x=1371,y=61,z=-1662,dy=3,scores={rng=2}] run fillbiome 2027 64 -1019 2210 67 -799 sinnoh:marshspawn3
+execute if entity @a[tag=MarshRolls] if entity @e[x=1371,y=61,z=-1662,dy=3,scores={rng=3}] run fillbiome 2027 64 -1019 2210 67 -799 sinnoh:marshspawn4
+execute if entity @a[tag=MarshRolls] if entity @e[x=1371,y=61,z=-1662,dy=3,scores={rng=4}] run fillbiome 2027 64 -1019 2210 67 -799 sinnoh:marshspawn5
+execute if entity @a[tag=MarshRolls] if entity @e[x=1371,y=61,z=-1662,dy=3,scores={rng=5}] run fillbiome 2027 64 -1019 2210 67 -799 sinnoh:marshspawn6
+execute if entity @a[tag=MarshRolls] if entity @e[x=1371,y=61,z=-1662,dy=3,scores={rng=6}] run fillbiome 2027 64 -1019 2210 67 -799 sinnoh:marshspawn7
+execute if entity @a[tag=MarshRolls] if entity @e[x=1371,y=61,z=-1662,dy=3,scores={rng=7}] run fillbiome 2027 64 -1019 2210 67 -799 sinnoh:marshspawn8
+execute if entity @a[tag=MarshRolls] if entity @e[x=1371,y=61,z=-1662,dy=3,scores={rng=8}] run fillbiome 2027 64 -1019 2210 67 -799 sinnoh:marshspawn9
+execute if entity @a[tag=MarshRolls] if entity @e[x=1371,y=61,z=-1662,dy=3,scores={rng=9}] run fillbiome 2027 64 -1019 2210 67 -799 sinnoh:marshspawn10
+execute if entity @a[tag=MarshRolls] if entity @e[x=1371,y=61,z=-1662,dy=3,scores={rng=10}] run fillbiome 2027 64 -1019 2210 67 -799 sinnoh:marshspawn11
+execute if entity @a[tag=MarshRolls] if entity @e[x=1371,y=61,z=-1662,dy=3,scores={rng=11}] run fillbiome 2027 64 -1019 2210 67 -799 sinnoh:marshspawn12
+execute if entity @a[tag=MarshRolls] if entity @e[x=1371,y=61,z=-1662,dy=3,scores={rng=12}] run fillbiome 2027 64 -1019 2210 67 -799 sinnoh:marshspawn13
+execute if entity @a[tag=MarshRolls] if entity @e[x=1371,y=61,z=-1662,dy=3,scores={rng=13}] run fillbiome 2027 64 -1019 2210 67 -799 sinnoh:marshspawn14
+execute if entity @a[tag=MarshRolls] if entity @e[x=1371,y=61,z=-1662,dy=3,scores={rng=14}] run fillbiome 2027 64 -1019 2210 67 -799 sinnoh:marshspawn15
+execute if entity @a[tag=MarshRolls] if entity @e[x=1371,y=61,z=-1662,dy=3,scores={rng=15}] run fillbiome 2027 64 -1019 2210 67 -799 sinnoh:marshspawn16
+
+#Area 3
+execute if entity @a[tag=MarshRolls] if entity @e[x=1372,y=61,z=-1662,dy=3,scores={rng=0}] run fillbiome 1825 64 -798 2026 67 -590 sinnoh:marshspawn1
+execute if entity @a[tag=MarshRolls] if entity @e[x=1372,y=61,z=-1662,dy=3,scores={rng=1}] run fillbiome 1825 64 -798 2026 67 -590 sinnoh:marshspawn2
+execute if entity @a[tag=MarshRolls] if entity @e[x=1372,y=61,z=-1662,dy=3,scores={rng=2}] run fillbiome 1825 64 -798 2026 67 -590 sinnoh:marshspawn3
+execute if entity @a[tag=MarshRolls] if entity @e[x=1372,y=61,z=-1662,dy=3,scores={rng=3}] run fillbiome 1825 64 -798 2026 67 -590 sinnoh:marshspawn4
+execute if entity @a[tag=MarshRolls] if entity @e[x=1372,y=61,z=-1662,dy=3,scores={rng=4}] run fillbiome 1825 64 -798 2026 67 -590 sinnoh:marshspawn5
+execute if entity @a[tag=MarshRolls] if entity @e[x=1372,y=61,z=-1662,dy=3,scores={rng=5}] run fillbiome 1825 64 -798 2026 67 -590 sinnoh:marshspawn6
+execute if entity @a[tag=MarshRolls] if entity @e[x=1372,y=61,z=-1662,dy=3,scores={rng=6}] run fillbiome 1825 64 -798 2026 67 -590 sinnoh:marshspawn7
+execute if entity @a[tag=MarshRolls] if entity @e[x=1372,y=61,z=-1662,dy=3,scores={rng=7}] run fillbiome 1825 64 -798 2026 67 -590 sinnoh:marshspawn8
+execute if entity @a[tag=MarshRolls] if entity @e[x=1372,y=61,z=-1662,dy=3,scores={rng=8}] run fillbiome 1825 64 -798 2026 67 -590 sinnoh:marshspawn9
+execute if entity @a[tag=MarshRolls] if entity @e[x=1372,y=61,z=-1662,dy=3,scores={rng=9}] run fillbiome 1825 64 -798 2026 67 -590 sinnoh:marshspawn10
+execute if entity @a[tag=MarshRolls] if entity @e[x=1372,y=61,z=-1662,dy=3,scores={rng=10}] run fillbiome 1825 64 -798 2026 67 -590 sinnoh:marshspawn11
+execute if entity @a[tag=MarshRolls] if entity @e[x=1372,y=61,z=-1662,dy=3,scores={rng=11}] run fillbiome 1825 64 -798 2026 67 -590 sinnoh:marshspawn12
+execute if entity @a[tag=MarshRolls] if entity @e[x=1372,y=61,z=-1662,dy=3,scores={rng=12}] run fillbiome 1825 64 -798 2026 67 -590 sinnoh:marshspawn13
+execute if entity @a[tag=MarshRolls] if entity @e[x=1372,y=61,z=-1662,dy=3,scores={rng=13}] run fillbiome 1825 64 -798 2026 67 -590 sinnoh:marshspawn14
+execute if entity @a[tag=MarshRolls] if entity @e[x=1372,y=61,z=-1662,dy=3,scores={rng=14}] run fillbiome 1825 64 -798 2026 67 -590 sinnoh:marshspawn15
+execute if entity @a[tag=MarshRolls] if entity @e[x=1372,y=61,z=-1662,dy=3,scores={rng=15}] run fillbiome 1825 64 -798 2026 67 -590 sinnoh:marshspawn16
+
+#Area 4
+execute if entity @a[tag=MarshRolls] if entity @e[x=1373,y=61,z=-1662,dy=3,scores={rng=0}] run fillbiome 2027 64 -798 2210 67 -590 sinnoh:marshspawn1
+execute if entity @a[tag=MarshRolls] if entity @e[x=1373,y=61,z=-1662,dy=3,scores={rng=1}] run fillbiome 2027 64 -798 2210 67 -590 sinnoh:marshspawn2
+execute if entity @a[tag=MarshRolls] if entity @e[x=1373,y=61,z=-1662,dy=3,scores={rng=2}] run fillbiome 2027 64 -798 2210 67 -590 sinnoh:marshspawn3
+execute if entity @a[tag=MarshRolls] if entity @e[x=1373,y=61,z=-1662,dy=3,scores={rng=3}] run fillbiome 2027 64 -798 2210 67 -590 sinnoh:marshspawn4
+execute if entity @a[tag=MarshRolls] if entity @e[x=1373,y=61,z=-1662,dy=3,scores={rng=4}] run fillbiome 2027 64 -798 2210 67 -590 sinnoh:marshspawn5
+execute if entity @a[tag=MarshRolls] if entity @e[x=1373,y=61,z=-1662,dy=3,scores={rng=5}] run fillbiome 2027 64 -798 2210 67 -590 sinnoh:marshspawn6
+execute if entity @a[tag=MarshRolls] if entity @e[x=1373,y=61,z=-1662,dy=3,scores={rng=6}] run fillbiome 2027 64 -798 2210 67 -590 sinnoh:marshspawn7
+execute if entity @a[tag=MarshRolls] if entity @e[x=1373,y=61,z=-1662,dy=3,scores={rng=7}] run fillbiome 2027 64 -798 2210 67 -590 sinnoh:marshspawn8
+execute if entity @a[tag=MarshRolls] if entity @e[x=1373,y=61,z=-1662,dy=3,scores={rng=8}] run fillbiome 2027 64 -798 2210 67 -590 sinnoh:marshspawn9
+execute if entity @a[tag=MarshRolls] if entity @e[x=1373,y=61,z=-1662,dy=3,scores={rng=9}] run fillbiome 2027 64 -798 2210 67 -590 sinnoh:marshspawn10
+execute if entity @a[tag=MarshRolls] if entity @e[x=1373,y=61,z=-1662,dy=3,scores={rng=10}] run fillbiome 2027 64 -798 2210 67 -590 sinnoh:marshspawn11
+execute if entity @a[tag=MarshRolls] if entity @e[x=1373,y=61,z=-1662,dy=3,scores={rng=11}] run fillbiome 2027 64 -798 2210 67 -590 sinnoh:marshspawn12
+execute if entity @a[tag=MarshRolls] if entity @e[x=1373,y=61,z=-1662,dy=3,scores={rng=12}] run fillbiome 2027 64 -798 2210 67 -590 sinnoh:marshspawn13
+execute if entity @a[tag=MarshRolls] if entity @e[x=1373,y=61,z=-1662,dy=3,scores={rng=13}] run fillbiome 2027 64 -798 2210 67 -590 sinnoh:marshspawn14
+execute if entity @a[tag=MarshRolls] if entity @e[x=1373,y=61,z=-1662,dy=3,scores={rng=14}] run fillbiome 2027 64 -798 2210 67 -590 sinnoh:marshspawn15
+execute if entity @a[tag=MarshRolls] if entity @e[x=1373,y=61,z=-1662,dy=3,scores={rng=15}] run fillbiome 2027 64 -798 2210 67 -590 sinnoh:marshspawn16
+
+#Area 5
+execute if entity @a[tag=MarshRolls] if entity @e[x=1374,y=61,z=-1662,dy=3,scores={rng=0}] run fillbiome 1825 64 -589 2026 67 -468 sinnoh:marshspawn1
+execute if entity @a[tag=MarshRolls] if entity @e[x=1374,y=61,z=-1662,dy=3,scores={rng=1}] run fillbiome 1825 64 -589 2026 67 -468 sinnoh:marshspawn2
+execute if entity @a[tag=MarshRolls] if entity @e[x=1374,y=61,z=-1662,dy=3,scores={rng=2}] run fillbiome 1825 64 -589 2026 67 -468 sinnoh:marshspawn3
+execute if entity @a[tag=MarshRolls] if entity @e[x=1374,y=61,z=-1662,dy=3,scores={rng=3}] run fillbiome 1825 64 -589 2026 67 -468 sinnoh:marshspawn4
+execute if entity @a[tag=MarshRolls] if entity @e[x=1374,y=61,z=-1662,dy=3,scores={rng=4}] run fillbiome 1825 64 -589 2026 67 -468 sinnoh:marshspawn5
+execute if entity @a[tag=MarshRolls] if entity @e[x=1374,y=61,z=-1662,dy=3,scores={rng=5}] run fillbiome 1825 64 -589 2026 67 -468 sinnoh:marshspawn6
+execute if entity @a[tag=MarshRolls] if entity @e[x=1374,y=61,z=-1662,dy=3,scores={rng=6}] run fillbiome 1825 64 -589 2026 67 -468 sinnoh:marshspawn7
+execute if entity @a[tag=MarshRolls] if entity @e[x=1374,y=61,z=-1662,dy=3,scores={rng=7}] run fillbiome 1825 64 -589 2026 67 -468 sinnoh:marshspawn8
+execute if entity @a[tag=MarshRolls] if entity @e[x=1374,y=61,z=-1662,dy=3,scores={rng=8}] run fillbiome 1825 64 -589 2026 67 -468 sinnoh:marshspawn9
+execute if entity @a[tag=MarshRolls] if entity @e[x=1374,y=61,z=-1662,dy=3,scores={rng=9}] run fillbiome 1825 64 -589 2026 67 -468 sinnoh:marshspawn10
+execute if entity @a[tag=MarshRolls] if entity @e[x=1374,y=61,z=-1662,dy=3,scores={rng=10}] run fillbiome 1825 64 -589 2026 67 -468 sinnoh:marshspawn11
+execute if entity @a[tag=MarshRolls] if entity @e[x=1374,y=61,z=-1662,dy=3,scores={rng=11}] run fillbiome 1825 64 -589 2026 67 -468 sinnoh:marshspawn12
+execute if entity @a[tag=MarshRolls] if entity @e[x=1374,y=61,z=-1662,dy=3,scores={rng=12}] run fillbiome 1825 64 -589 2026 67 -468 sinnoh:marshspawn13
+execute if entity @a[tag=MarshRolls] if entity @e[x=1374,y=61,z=-1662,dy=3,scores={rng=13}] run fillbiome 1825 64 -589 2026 67 -468 sinnoh:marshspawn14
+execute if entity @a[tag=MarshRolls] if entity @e[x=1374,y=61,z=-1662,dy=3,scores={rng=14}] run fillbiome 1825 64 -589 2026 67 -468 sinnoh:marshspawn15
+execute if entity @a[tag=MarshRolls] if entity @e[x=1374,y=61,z=-1662,dy=3,scores={rng=15}] run fillbiome 1825 64 -589 2026 67 -468 sinnoh:marshspawn16
+
+#Area 6
+execute if entity @a[tag=MarshRolls] if entity @e[x=1375,y=61,z=-1662,dy=3,scores={rng=0}] run fillbiome 2027 64 -589 2210 67 -468 sinnoh:marshspawn1
+execute if entity @a[tag=MarshRolls] if entity @e[x=1375,y=61,z=-1662,dy=3,scores={rng=1}] run fillbiome 2027 64 -589 2210 67 -468 sinnoh:marshspawn2
+execute if entity @a[tag=MarshRolls] if entity @e[x=1375,y=61,z=-1662,dy=3,scores={rng=2}] run fillbiome 2027 64 -589 2210 67 -468 sinnoh:marshspawn3
+execute if entity @a[tag=MarshRolls] if entity @e[x=1375,y=61,z=-1662,dy=3,scores={rng=3}] run fillbiome 2027 64 -589 2210 67 -468 sinnoh:marshspawn4
+execute if entity @a[tag=MarshRolls] if entity @e[x=1375,y=61,z=-1662,dy=3,scores={rng=4}] run fillbiome 2027 64 -589 2210 67 -468 sinnoh:marshspawn5
+execute if entity @a[tag=MarshRolls] if entity @e[x=1375,y=61,z=-1662,dy=3,scores={rng=5}] run fillbiome 2027 64 -589 2210 67 -468 sinnoh:marshspawn6
+execute if entity @a[tag=MarshRolls] if entity @e[x=1375,y=61,z=-1662,dy=3,scores={rng=6}] run fillbiome 2027 64 -589 2210 67 -468 sinnoh:marshspawn7
+execute if entity @a[tag=MarshRolls] if entity @e[x=1375,y=61,z=-1662,dy=3,scores={rng=7}] run fillbiome 2027 64 -589 2210 67 -468 sinnoh:marshspawn8
+execute if entity @a[tag=MarshRolls] if entity @e[x=1375,y=61,z=-1662,dy=3,scores={rng=8}] run fillbiome 2027 64 -589 2210 67 -468 sinnoh:marshspawn9
+execute if entity @a[tag=MarshRolls] if entity @e[x=1375,y=61,z=-1662,dy=3,scores={rng=9}] run fillbiome 2027 64 -589 2210 67 -468 sinnoh:marshspawn10
+execute if entity @a[tag=MarshRolls] if entity @e[x=1375,y=61,z=-1662,dy=3,scores={rng=10}] run fillbiome 2027 64 -589 2210 67 -468 sinnoh:marshspawn11
+execute if entity @a[tag=MarshRolls] if entity @e[x=1375,y=61,z=-1662,dy=3,scores={rng=11}] run fillbiome 2027 64 -589 2210 67 -468 sinnoh:marshspawn12
+execute if entity @a[tag=MarshRolls] if entity @e[x=1375,y=61,z=-1662,dy=3,scores={rng=12}] run fillbiome 2027 64 -589 2210 67 -468 sinnoh:marshspawn13
+execute if entity @a[tag=MarshRolls] if entity @e[x=1375,y=61,z=-1662,dy=3,scores={rng=13}] run fillbiome 2027 64 -589 2210 67 -468 sinnoh:marshspawn14
+execute if entity @a[tag=MarshRolls] if entity @e[x=1375,y=61,z=-1662,dy=3,scores={rng=14}] run fillbiome 2027 64 -589 2210 67 -468 sinnoh:marshspawn15
+execute if entity @a[tag=MarshRolls] if entity @e[x=1375,y=61,z=-1662,dy=3,scores={rng=15}] run fillbiome 2027 64 -589 2210 67 -468 sinnoh:marshspawn16
+
+
+tag @a[tag=MarshRolls] remove MarshRolls
+
+
 #

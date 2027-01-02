@@ -1,0 +1,296 @@
+{
+    "enabled": true,
+    "neededInstalledMods": [],
+    "neededUninstalledMods": [],
+    "spawns": [
+        {
+            "id": "tangela-1",
+            "pokemon": "tangela",
+            "type": "pokemon",
+            "context": "grounded",
+            "bucket": "common",
+            "level": "26-31",
+            "weight": 10,
+            "condition": {
+                "neededNearbyBlocks": [
+                    "minecraft:short_grass"
+                ],
+                "minX": 1825, "maxX": 2210, "minZ": -1019, "maxZ": -468, "minY": 59, "maxY": 319,
+                "biomes": [
+                    "sinnoh:marshspawn1"
+                ]
+            }
+        },
+        {
+            "id": "yanma-1",
+            "pokemon": "yanma",
+            "type": "pokemon",
+            "context": "grounded",
+            "bucket": "common",
+            "level": "26-31",
+            "weight": 10,
+            "condition": {
+                "neededNearbyBlocks": [
+                    "minecraft:short_grass"
+                ],
+                "minX": 1825, "maxX": 2210, "minZ": -1019, "maxZ": -468, "minY": 59, "maxY": 319,
+                "biomes": [
+                    "sinnoh:marshspawn2"
+                ]
+            }
+        },
+        {
+            "id": "quagsire-1",
+            "pokemon": "quagsire",
+            "type": "pokemon",
+            "context": "grounded",
+            "bucket": "common",
+            "level": "26-31",
+            "weight": 10,
+            "condition": {
+                "neededNearbyBlocks": [
+                    "minecraft:short_grass"
+                ],
+                "minX": 1825, "maxX": 2210, "minZ": -1019, "maxZ": -468, "minY": 59, "maxY": 319,
+                "biomes": [
+                    "sinnoh:marshspawn3"
+                ]
+            }
+        },
+        {
+            "id": "tropius-1",
+            "pokemon": "tropius",
+            "type": "pokemon",
+            "context": "grounded",
+            "bucket": "common",
+            "level": "26-31",
+            "weight": 10,
+            "condition": {
+                "neededNearbyBlocks": [
+                    "minecraft:short_grass"
+                ],
+                "minX": 1825, "maxX": 2210, "minZ": -1019, "maxZ": -468, "minY": 59, "maxY": 319,
+                "biomes": [
+                    "sinnoh:marshspawn4"
+                ]
+            }
+        },
+        {
+            "id": "skorupi-1",
+            "pokemon": "skorupi",
+            "type": "pokemon",
+            "context": "grounded",
+            "bucket": "common",
+            "level": "26-31",
+            "weight": 10,
+            "condition": {
+                "neededNearbyBlocks": [
+                    "minecraft:short_grass"
+                ],
+                "minX": 1825, "maxX": 2210, "minZ": -1019, "maxZ": -468, "minY": 59, "maxY": 319,
+                "biomes": [
+                    "sinnoh:marshspawn5"
+                ]
+            }
+        },
+        {
+            "id": "croagunk-1",
+            "pokemon": "croagunk",
+            "type": "pokemon",
+            "context": "grounded",
+            "bucket": "common",
+            "level": "26-31",
+            "weight": 10,
+            "condition": {
+                "neededNearbyBlocks": [
+                    "minecraft:short_grass"
+                ],
+                "minX": 1825, "maxX": 2210, "minZ": -1019, "maxZ": -468, "minY": 59, "maxY": 319,
+                "biomes": [
+                    "sinnoh:marshspawn6"
+                ]
+            }
+        },
+        {
+            "id": "carnivine-1",
+            "pokemon": "carnivine",
+            "type": "pokemon",
+            "context": "grounded",
+            "bucket": "common",
+            "level": "26-31",
+            "weight": 10,
+            "condition": {
+                "neededNearbyBlocks": [
+                    "minecraft:short_grass"
+                ],
+                "minX": 1825, "maxX": 2210, "minZ": -1019, "maxZ": -468, "minY": 59, "maxY": 319,
+                "biomes": [
+                    "sinnoh:marshspawn7"
+                ]
+            }
+        },
+        {
+            "id": "wooper-1",
+            "pokemon": "wooper",
+            "type": "pokemon",
+            "context": "grounded",
+            "bucket": "common",
+            "level": "26-31",
+            "weight": 10,
+            "condition": {
+                "neededNearbyBlocks": [
+                    "minecraft:short_grass"
+                ],
+                "minX": 1825, "maxX": 2210, "minZ": -1019, "maxZ": -468, "minY": 59, "maxY": 319,
+                "biomes": [
+                    "sinnoh:marshspawn8"
+                ]
+            }
+        },
+
+        {
+            "id": "paras-1",
+            "pokemon": "paras",
+            "type": "pokemon",
+            "context": "grounded",
+            "bucket": "common",
+            "level": "26-31",
+            "weight": 10,
+            "condition": {
+                "neededNearbyBlocks": [
+                    "minecraft:short_grass"
+                ],
+                "minX": 1825, "maxX": 2210, "minZ": -1019, "maxZ": -468, "minY": 59, "maxY": 319,
+                "biomes": [
+                    "sinnoh:marshspawn9"
+                ]
+            }
+        },
+        {
+            "id": "exeggcute-1",
+            "pokemon": "exeggcute",
+            "type": "pokemon",
+            "context": "grounded",
+            "bucket": "common",
+            "level": "26-31",
+            "weight": 10,
+            "condition": {
+                "neededNearbyBlocks": [
+                    "minecraft:short_grass"
+                ],
+                "minX": 1825, "maxX": 2210, "minZ": -1019, "maxZ": -468, "minY": 59, "maxY": 319,
+                "biomes": [
+                    "sinnoh:marshspawn10"
+                ]
+            }
+        },
+        {
+            "id": "kangaskhan-1",
+            "pokemon": "kangaskhan",
+            "type": "pokemon",
+            "context": "grounded",
+            "bucket": "common",
+            "level": "26-31",
+            "weight": 10,
+            "condition": {
+                "neededNearbyBlocks": [
+                    "minecraft:short_grass"
+                ],
+                "minX": 1825, "maxX": 2210, "minZ": -1019, "maxZ": -468, "minY": 59, "maxY": 319,
+                "biomes": [
+                    "sinnoh:marshspawn11"
+                ]
+            }
+        },
+        {
+            "id": "shroomish-1",
+            "pokemon": "shroomish",
+            "type": "pokemon",
+            "context": "grounded",
+            "bucket": "common",
+            "level": "26-31",
+            "weight": 10,
+            "condition": {
+                "neededNearbyBlocks": [
+                    "minecraft:short_grass"
+                ],
+                "minX": 1825, "maxX": 2210, "minZ": -1019, "maxZ": -468, "minY": 59, "maxY": 319,
+                "biomes": [
+                    "sinnoh:marshspawn12"
+                ]
+            }
+        },
+        {
+            "id": "gulpin-1",
+            "pokemon": "gulpin",
+            "type": "pokemon",
+            "context": "grounded",
+            "bucket": "common",
+            "level": "26-31",
+            "weight": 10,
+            "condition": {
+                "neededNearbyBlocks": [
+                    "minecraft:short_grass"
+                ],
+                "minX": 1825, "maxX": 2210, "minZ": -1019, "maxZ": -468, "minY": 59, "maxY": 319,
+                "biomes": [
+                    "sinnoh:marshspawn13"
+                ]
+            }
+        },
+        {
+            "id": "kecleon-1",
+            "pokemon": "kecleon",
+            "type": "pokemon",
+            "context": "grounded",
+            "bucket": "common",
+            "level": "26-31",
+            "weight": 10,
+            "condition": {
+                "neededNearbyBlocks": [
+                    "minecraft:short_grass"
+                ],
+                "minX": 1825, "maxX": 2210, "minZ": -1019, "maxZ": -468, "minY": 59, "maxY": 319,
+                "biomes": [
+                    "sinnoh:marshspawn14"
+                ]
+            }
+        },
+        {
+            "id": "drapion-1",
+            "pokemon": "drapion",
+            "type": "pokemon",
+            "context": "grounded",
+            "bucket": "common",
+            "level": "26-31",
+            "weight": 10,
+            "condition": {
+                "neededNearbyBlocks": [
+                    "minecraft:short_grass"
+                ],
+                "minX": 1825, "maxX": 2210, "minZ": -1019, "maxZ": -468, "minY": 59, "maxY": 319,
+                "biomes": [
+                    "sinnoh:marshspawn15"
+                ]
+            }
+        },
+        {
+            "id": "toxicroak-1",
+            "pokemon": "toxicroak",
+            "type": "pokemon",
+            "context": "grounded",
+            "bucket": "common",
+            "level": "26-31",
+            "weight": 10,
+            "condition": {
+                "neededNearbyBlocks": [
+                    "minecraft:short_grass"
+                ],
+                "minX": 1825, "maxX": 2210, "minZ": -1019, "maxZ": -468, "minY": 59, "maxY": 319,
+                "biomes": [
+                    "sinnoh:marshspawn16"
+                ]
+            }
+        }
+    ]
+}
